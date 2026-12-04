@@ -1,0 +1,1386 @@
+{
+ "fecha": "2026-12-03",
+ "embudo": [
+  {
+   "paso": "Entradas descargadas (todas las versiones, ambos feeds)",
+   "n": 2713
+  },
+  {
+   "paso": "Licitaciones únicas (deduplicado por id)",
+   "n": 2577
+  },
+  {
+   "paso": "Publicadas ese día (primer DOC_CN en perfil)",
+   "n": 193
+  },
+  {
+   "paso": "Casos límite de fecha (DOC_CN repetido o solo PIN) revisados",
+   "n": 146
+  },
+  {
+   "paso": "Temática web/software/IA (CPV 72/48 o palabras clave)",
+   "n": 45
+  },
+  {
+   "paso": "Con importe sin IVA < 70.000 € (candidatas revisadas)",
+   "n": 22
+  },
+  {
+   "paso": "INCLUIDAS tras revisión manual con evidencia",
+   "n": 22
+  }
+ ],
+ "resumen": "El 2026-12-03 se publicaron **22 licitaciones** de desarrollo web, software o IA con presupuesto base de licitación inferior a 70.000 € sin IVA, por un total de 795.346,84 € sin IVA. Por origen: 0 de perfiles de PLACSP y 22 de plataformas autonómicas agregadas. El primer cierre es el 2026-12-03. De 22 candidatas, **22 están sin revisar** y se incluyen por defecto (ejecución automática: pueden contener falsos positivos), 0 excluidas con evidencia y 23 temáticas quedaron fuera por importe. Extracción pendiente en: AT26285, OTU/2026/485, 2026KOES0041, SG/SB-24/26: X2026005460, 1789/2026, AZPILUR19/2026, SU270000SO2026077, 172(1)/2026, SA-2027-12, 84/26, 30-2026, EJIE-2026-155, CIRE-2027-2, 2026/10645, CONSER-0341/2026, 2026/179-7016, SER_OBE_2026_0031, 2026CONTR007, EJIE-2026-147, 595K, CONSUB-0325/2026, 78GO-73S-2026. Encaje con Impulsax: pendiente 22 (AT26285, OTU/2026/485, 2026KOES0041, SG/SB-24/26: X2026005460, 1789/2026, AZPILUR19/2026, SU270000SO2026077, 172(1)/2026, SA-2027-12, 84/26, 30-2026, EJIE-2026-155, CIRE-2027-2, 2026/10645, CONSER-0341/2026, 2026/179-7016, SER_OBE_2026_0031, 2026CONTR007, EJIE-2026-147, 595K, CONSUB-0325/2026, 78GO-73S-2026).",
+ "metodologia": {
+  "Fuentes": {
+   "Feed PLACSP (perfiles)": "Sindicación 643, licitacionesPerfilesContratanteCompleto3: ZIP mensual (y siguiente, parcial) + feed vivo como respaldo. Cabecera Accept: application/atom+xml y User-Agent de navegador (sin ello el WAF devuelve 'Request Rejected').",
+   "Feed plataformas autonómicas": "Sindicación 1044, PlataformasAgregadasSinMenores (Cataluña, Euskadi, Madrid, Andalucía, Galicia, Navarra, La Rioja…).",
+   "Contratos menores": "No se mezclan: la sindicación 1143 queda fuera y en 643/1044 se descarta el procedimiento 6.",
+   "TED/DOUE": "No aplica: por debajo de 70.000 € no hay obligación de publicar en el DOUE (los umbrales armonizados son muy superiores), salvo que el valor estimado con prórrogas supere el umbral (caso de 006_26001719, que por eso se anuncia también en el DOUE). Todo contrato del sector público español sale en PLACSP o en su plataforma autonómica, agregada en 1044.",
+   "Caché": "data/raw/ (ZIPs y páginas .atom). Descargas secuenciales con pausa; no se repite lo ya descargado."
+  },
+  "Reglas": {
+   "Fecha de publicación": "Primer DOC_CN del medio 'Perfil del contratante' (si no hay, el primer DOC_CN). Un DOC_CN repetido ese día (las autonómicas lo reemiten al actualizar) no cuenta como publicación nueva; esos casos límite se revisaron uno a uno.",
+   "Deduplicación": "Por <id> de entrada, con la versión de <updated> más reciente (se conserva también la primera).",
+   "Temática": "CPV 72* o 48*, o palabras clave en título, descripción y lotes (castellano, catalán, gallego y euskera). Después, revisión manual de cada candidata con evidencia: config/decisiones.json.",
+   "Importe": "Presupuesto base de licitación sin IVA < 70.000 €. Si otro criterio (con IVA o valor estimado) cambiaría el resultado, se indica en la columna de notas.",
+   "Clasificación": "Solo INCLUIDA o EXCLUIDA. Ante duda razonable, se incluye.",
+   "Extracción": "Texto de los PDF con PyMuPDF y marcas de página. Los 4 bloques se validan con pydantic (src/extract_pliegos.py) según prompts/extraccion_pliego.md. Sin dato: 'No consta en pliegos'.",
+   "Cruces": "Baremo frente a AwardingCriteria y cierre frente a TenderSubmissionDeadlinePeriod del feed, anotados en cada licitación."
+  },
+  "Cobertura": {
+   "Contraste con el buscador web": "No se contrastó (no hay listado del buscador web guardado).",
+   "Última actualización vista en el feed placsp": "2026-11-30T20:07:41.554+01:00 (NO cubre el día completo: se reprocesará)",
+   "Última actualización vista en el feed agregadas": "2026-12-03T18:41:56.664+01:00 (NO cubre el día completo: se reprocesará)"
+  }
+ },
+ "cobertura": {},
+ "incluidas": [
+  {
+   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20858268",
+   "expediente": "78GO-73S-2026",
+   "organo": "Gobierno Vasco-Director/a del Instituto de la Memoria, la Convivencia y los Derechos Humanos",
+   "titulo": "Digitalización de expedientes del fondo del Archivo Histórico Provincial de Gipuzkoa",
+   "link": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso758235/es_doc/index.html",
+   "cpv": [
+    "79811000"
+   ],
+   "procedimiento": "Otros",
+   "tipo_contrato": "Servicios",
+   "fuente": "agregadas",
+   "provincia": null,
+   "importe_sin_iva": 59977.0,
+   "importe_con_iva": null,
+   "valor_estimado": 59977.0,
+   "cierre_fecha": "2026-11-23",
+   "cierre_hora": "12:00:00",
+   "clasificacion": "INCLUIDA",
+   "motivo": "Sin revisar (inclusión por defecto). Revisar: primer anuncio (DOC_CN) del 2026-11-06: posible actualización, no publicación nueva; plazo del feed (2026-11-23) ya vencido",
+   "evidencia": "",
+   "criterio_cambia": [],
+   "extraccion": {
+    "expediente": "78GO-73S-2026",
+    "estado_extraccion": "pendiente de extracción",
+    "que_piden": {
+     "resumen": "Digitalización de expedientes del fondo del Archivo Histórico Provincial de Gipuzkoa",
+     "citas": []
+    },
+    "cuanto_pagan": {
+     "importe_sin_iva": 59977.0,
+     "importe_con_iva": null,
+     "valor_estimado": 59977.0,
+     "duracion": "8 meses",
+     "prorrogas": "No consta en pliegos",
+     "forma_pago": "No consta en pliegos",
+     "lotes": null,
+     "discrepancias_feed": null,
+     "citas": []
+    },
+    "baremo": {
+     "criterios": [],
+     "formula_precio": "No consta en pliegos",
+     "variables_formula": null,
+     "anormalidad": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "cierre": {
+     "fecha": "2026-11-23",
+     "hora": "12:00",
+     "lugar": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "encaje": null,
+    "notas": "Datos del feed CODICE; pendiente de leer los pliegos."
+   }
+  },
+  {
+   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/21055376",
+   "expediente": "AT26285",
+   "organo": "Reus Serveis Municipals, S.A.",
+   "titulo": "L'objecte és la contractació d’un software de gestió documental (plataforma) que permeti gestionar tota la documentació en matèria de PRL d’aquelles empreses que desenvolupen activitats a les instal·lacions d’Aigües de Reus, d’acord al que preveu RD 171/2004 pel que es desenvolupa l’article 24 de la Llei 31/1995 de Prevenció de Riscos Laborals en matèria de Coordinació d’Activitats Empresarials.",
+   "link": "https://contractaciopublica.cat/ca/detall-publicacio/a0d96cd7-053d-4792-a0ee-2b28d53c1f15/300959632",
+   "cpv": [
+    "72212311"
+   ],
+   "procedimiento": "Otros",
+   "tipo_contrato": "Servicios",
+   "fuente": "agregadas",
+   "provincia": null,
+   "importe_sin_iva": 58917.31,
+   "importe_con_iva": null,
+   "valor_estimado": 58917.31,
+   "cierre_fecha": "2026-12-18",
+   "cierre_hora": "14:00:00",
+   "clasificacion": "INCLUIDA",
+   "motivo": "Sin revisar (inclusión por defecto)",
+   "evidencia": "",
+   "criterio_cambia": [],
+   "extraccion": {
+    "expediente": "AT26285",
+    "estado_extraccion": "pendiente de extracción",
+    "que_piden": {
+     "resumen": "L'objecte és la contractació d’un software de gestió documental (plataforma) que permeti gestionar tota la documentació en matèria de PRL d’aquelles empreses que desenvolupen activitats a les instal·lacions d’Aigües de Reus, d’acord al que preveu RD 171/2004 pel que es desenvolupa l’article 24 de la Llei 31/1995 de Prevenció de Riscos Laborals en matèria de Coordinació d’Activitats Empresarials.",
+     "citas": []
+    },
+    "cuanto_pagan": {
+     "importe_sin_iva": 58917.31,
+     "importe_con_iva": null,
+     "valor_estimado": 58917.31,
+     "duracion": "3 años",
+     "prorrogas": "No consta en pliegos",
+     "forma_pago": "No consta en pliegos",
+     "lotes": null,
+     "discrepancias_feed": null,
+     "citas": []
+    },
+    "baremo": {
+     "criterios": [],
+     "formula_precio": "No consta en pliegos",
+     "variables_formula": null,
+     "anormalidad": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "cierre": {
+     "fecha": "2026-12-18",
+     "hora": "14:00",
+     "lugar": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "encaje": null,
+    "notas": "Datos del feed CODICE; pendiente de leer los pliegos."
+   }
+  },
+  {
+   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/21055287",
+   "expediente": "EJIE-2026-155",
+   "organo": "EJIE, S.A. - Sociedad Informática del Gobierno Vasco-Director General, Presidente, Vicepresidente del Consejo de Administración o Consejo de Administraci",
+   "titulo": "Suministro de Licencias de cursos de idiomas y servicios asociados para la Plataforma de Aprendizaje Permanente del Portal HIRU.EUS, 2027",
+   "link": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso768400/es_doc/index.html",
+   "cpv": [
+    "48740000"
+   ],
+   "procedimiento": "Abierto simplificado",
+   "tipo_contrato": "Suministros",
+   "fuente": "agregadas",
+   "provincia": null,
+   "importe_sin_iva": 55000.0,
+   "importe_con_iva": null,
+   "valor_estimado": 55000.0,
+   "cierre_fecha": "2026-12-22",
+   "cierre_hora": "10:00:00",
+   "clasificacion": "INCLUIDA",
+   "motivo": "Sin revisar (inclusión por defecto)",
+   "evidencia": "",
+   "criterio_cambia": [],
+   "extraccion": {
+    "expediente": "EJIE-2026-155",
+    "estado_extraccion": "pendiente de extracción",
+    "que_piden": {
+     "resumen": "Suministro de Licencias de cursos de idiomas y servicios asociados para la Plataforma de Aprendizaje Permanente del Portal HIRU.EUS, 2027",
+     "citas": []
+    },
+    "cuanto_pagan": {
+     "importe_sin_iva": 55000.0,
+     "importe_con_iva": null,
+     "valor_estimado": 55000.0,
+     "duracion": "7 meses",
+     "prorrogas": "No consta en pliegos",
+     "forma_pago": "No consta en pliegos",
+     "lotes": null,
+     "discrepancias_feed": null,
+     "citas": []
+    },
+    "baremo": {
+     "criterios": [],
+     "formula_precio": "No consta en pliegos",
+     "variables_formula": null,
+     "anormalidad": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "cierre": {
+     "fecha": "2026-12-22",
+     "hora": "10:00",
+     "lugar": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "encaje": null,
+    "notas": "Datos del feed CODICE; pendiente de leer los pliegos."
+   }
+  },
+  {
+   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/21055517",
+   "expediente": "SU270000SO2026077",
+   "organo": "Universitat Politècnica de Catalunya",
+   "titulo": "Subministrament i instal·lació de robots i equips auxiliars per a la docència de la Facultat d’Informàtica de Barcelona (FIB) de la Universitat Politècnica de Catalunya (UPC)",
+   "link": "https://contractaciopublica.cat/ca/detall-publicacio/eef6c1ae-3663-4002-9f8b-32b22e2ce4df/300959483",
+   "cpv": [
+    "42997300"
+   ],
+   "procedimiento": "Abierto simplificado",
+   "tipo_contrato": "Suministros",
+   "fuente": "agregadas",
+   "provincia": null,
+   "importe_sin_iva": 53000.0,
+   "importe_con_iva": null,
+   "valor_estimado": 53000.0,
+   "cierre_fecha": "2026-12-18",
+   "cierre_hora": "13:00:00",
+   "clasificacion": "INCLUIDA",
+   "motivo": "Sin revisar (inclusión por defecto)",
+   "evidencia": "",
+   "criterio_cambia": [],
+   "extraccion": {
+    "expediente": "SU270000SO2026077",
+    "estado_extraccion": "pendiente de extracción",
+    "que_piden": {
+     "resumen": "Subministrament i instal·lació de robots i equips auxiliars per a la docència de la Facultat d’Informàtica de Barcelona (FIB) de la Universitat Politècnica de Catalunya (UPC)",
+     "citas": []
+    },
+    "cuanto_pagan": {
+     "importe_sin_iva": 53000.0,
+     "importe_con_iva": null,
+     "valor_estimado": 53000.0,
+     "duracion": "6 meses",
+     "prorrogas": "No consta en pliegos",
+     "forma_pago": "No consta en pliegos",
+     "lotes": null,
+     "discrepancias_feed": null,
+     "citas": []
+    },
+    "baremo": {
+     "criterios": [],
+     "formula_precio": "No consta en pliegos",
+     "variables_formula": null,
+     "anormalidad": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "cierre": {
+     "fecha": "2026-12-18",
+     "hora": "13:00",
+     "lugar": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "encaje": null,
+    "notas": "Datos del feed CODICE; pendiente de leer los pliegos."
+   }
+  },
+  {
+   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/21045253",
+   "expediente": "30-2026",
+   "organo": "Fundació Institut Hospital del Mar d'Investigacions Mèdiques",
+   "titulo": "Disseny, desenvolupament, implantació i posada en funcionament d'una nova plataforma web institucional moderna, accessible, escalable, multidioma i orientada a l'usuari, per a la comunicació i difusió de l'activitat científica de l'HMRIB. Inclou discovery, arquitectura de la informació, disseny UX/UI, desenvolupament del CMS, continguts, migració, integracions, formació i suport postllançament.",
+   "link": "https://contractaciopublica.cat/ca/detall-publicacio/6c9622e9-9368-4d4f-9058-e2f9a3945cc5/300960933",
+   "cpv": [
+    "72413000"
+   ],
+   "procedimiento": "Abierto simplificado",
+   "tipo_contrato": "Servicios",
+   "fuente": "agregadas",
+   "provincia": null,
+   "importe_sin_iva": 49500.0,
+   "importe_con_iva": null,
+   "valor_estimado": 54450.0,
+   "cierre_fecha": "2026-12-18",
+   "cierre_hora": "23:59:59",
+   "clasificacion": "INCLUIDA",
+   "motivo": "Sin revisar (inclusión por defecto)",
+   "evidencia": "",
+   "criterio_cambia": [],
+   "extraccion": {
+    "expediente": "30-2026",
+    "estado_extraccion": "pendiente de extracción",
+    "que_piden": {
+     "resumen": "Disseny, desenvolupament, implantació i posada en funcionament d'una nova plataforma web institucional moderna, accessible, escalable, multidioma i orientada a l'usuari, per a la comunicació i difusió de l'activitat científica de l'HMRIB. Inclou discovery, arquitectura de la informació, disseny UX/UI, desenvolupament del CMS, continguts, migració, integracions, formació i suport postllançament.",
+     "citas": []
+    },
+    "cuanto_pagan": {
+     "importe_sin_iva": 49500.0,
+     "importe_con_iva": null,
+     "valor_estimado": 54450.0,
+     "duracion": "9 meses",
+     "prorrogas": "No consta en pliegos",
+     "forma_pago": "No consta en pliegos",
+     "lotes": null,
+     "discrepancias_feed": null,
+     "citas": []
+    },
+    "baremo": {
+     "criterios": [],
+     "formula_precio": "No consta en pliegos",
+     "variables_formula": null,
+     "anormalidad": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "cierre": {
+     "fecha": "2026-12-18",
+     "hora": "23:59",
+     "lugar": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "encaje": null,
+    "notas": "Datos del feed CODICE; pendiente de leer los pliegos."
+   }
+  },
+  {
+   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/21055311",
+   "expediente": "2026/10645",
+   "organo": "Ajuntament de Calonge i Sant Antoni",
+   "titulo": "Contractació per al subministrament per a la renovació de les llicències de la plataforma de ciberseguretat Cynet 360 AutoXDR.",
+   "link": "https://contractaciopublica.cat/ca/detall-publicacio/9623e9cc-7c0f-4cbd-9d34-eb7590fa689c/300960057",
+   "cpv": [
+    "48730000",
+    "48760000"
+   ],
+   "procedimiento": "Otros",
+   "tipo_contrato": "Suministros",
+   "fuente": "agregadas",
+   "provincia": null,
+   "importe_sin_iva": 49270.0,
+   "importe_con_iva": null,
+   "valor_estimado": 49270.0,
+   "cierre_fecha": "2026-12-18",
+   "cierre_hora": "23:59:59",
+   "clasificacion": "INCLUIDA",
+   "motivo": "Sin revisar (inclusión por defecto)",
+   "evidencia": "",
+   "criterio_cambia": [],
+   "extraccion": {
+    "expediente": "2026/10645",
+    "estado_extraccion": "pendiente de extracción",
+    "que_piden": {
+     "resumen": "Contractació per al subministrament per a la renovació de les llicències de la plataforma de ciberseguretat Cynet 360 AutoXDR.",
+     "citas": []
+    },
+    "cuanto_pagan": {
+     "importe_sin_iva": 49270.0,
+     "importe_con_iva": null,
+     "valor_estimado": 49270.0,
+     "duracion": "3 años",
+     "prorrogas": "No consta en pliegos",
+     "forma_pago": "No consta en pliegos",
+     "lotes": null,
+     "discrepancias_feed": null,
+     "citas": []
+    },
+    "baremo": {
+     "criterios": [],
+     "formula_precio": "No consta en pliegos",
+     "variables_formula": null,
+     "anormalidad": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "cierre": {
+     "fecha": "2026-12-18",
+     "hora": "23:59",
+     "lugar": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "encaje": null,
+    "notas": "Datos del feed CODICE; pendiente de leer los pliegos."
+   }
+  },
+  {
+   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/21055323",
+   "expediente": "2026/179-7016",
+   "organo": "Diputació de Lleida",
+   "titulo": "Servei de redacció de l’estratègia industrial compartida (Horitzó 2030) i el Pla d’Acció 2027-2028 de la demarcació de Lleida mitjançant la prestació dels serveis professionals necessaris per realitzar la diagnosi col·laborativa i l’estudi de viabilitat tècnica i econòmica de la disponibilitat d’una estratègia industrial pròpia del territori, i definir de forma col·laborativa, segons la metodologia de l’Agenda Compartida, una estratègia industrial a 2030 (eixos, objectius i línies d’acció), la seva cartera de projectes i actuacions i el full de ruta d’implementació, en forma de Plans d’acció bianuals.",
+   "link": "https://contractaciopublica.cat/ca/detall-publicacio/54a83601-c159-471e-ba76-89b3a8d4800c/300947829",
+   "cpv": [
+    "71241000",
+    "79419000",
+    "79411000",
+    "72220000",
+    "79311400",
+    "79411100"
+   ],
+   "procedimiento": "Abierto",
+   "tipo_contrato": "Servicios",
+   "fuente": "agregadas",
+   "provincia": null,
+   "importe_sin_iva": 48742.4,
+   "importe_con_iva": null,
+   "valor_estimado": 48742.4,
+   "cierre_fecha": "2026-12-18",
+   "cierre_hora": "23:59:59",
+   "clasificacion": "INCLUIDA",
+   "motivo": "Sin revisar (inclusión por defecto)",
+   "evidencia": "",
+   "criterio_cambia": [],
+   "extraccion": {
+    "expediente": "2026/179-7016",
+    "estado_extraccion": "pendiente de extracción",
+    "que_piden": {
+     "resumen": "Servei de redacció de l’estratègia industrial compartida (Horitzó 2030) i el Pla d’Acció 2027-2028 de la demarcació de Lleida mitjançant la prestació dels serveis professionals necessaris per realitzar la diagnosi col·laborativa i l’estudi de viabilitat tècnica i econòmica de la disponibilitat d’una estratègia industrial pròpia del territori, i definir de forma col·laborativa, segons la metodologia de l’Agenda Compartida, una estratègia industrial a 2030 (eixos, objectius i línies d’acció), la seva cartera de projectes i actuacions i el full de ruta d’implementació, en forma de Plans d’acció bianuals.",
+     "citas": []
+    },
+    "cuanto_pagan": {
+     "importe_sin_iva": 48742.4,
+     "importe_con_iva": null,
+     "valor_estimado": 48742.4,
+     "duracion": "5 meses",
+     "prorrogas": "No consta en pliegos",
+     "forma_pago": "No consta en pliegos",
+     "lotes": null,
+     "discrepancias_feed": null,
+     "citas": []
+    },
+    "baremo": {
+     "criterios": [],
+     "formula_precio": "No consta en pliegos",
+     "variables_formula": null,
+     "anormalidad": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "cierre": {
+     "fecha": "2026-12-18",
+     "hora": "23:59",
+     "lugar": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "encaje": null,
+    "notas": "Datos del feed CODICE; pendiente de leer los pliegos."
+   }
+  },
+  {
+   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/21055420",
+   "expediente": "2026KOES0041",
+   "organo": "IZFE - Sociedad Foral de Servicios Informáticos-Dirección General",
+   "titulo": "Mantenimiento y soporte del producto Easyvista Service Manager / Service Apps",
+   "link": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso768221/es_doc/index.html",
+   "cpv": [
+    "72267000"
+   ],
+   "procedimiento": "Abierto",
+   "tipo_contrato": "Servicios",
+   "fuente": "agregadas",
+   "provincia": null,
+   "importe_sin_iva": 48000.0,
+   "importe_con_iva": null,
+   "valor_estimado": 48000.0,
+   "cierre_fecha": "2026-12-18",
+   "cierre_hora": "13:00:00",
+   "clasificacion": "INCLUIDA",
+   "motivo": "Sin revisar (inclusión por defecto)",
+   "evidencia": "",
+   "criterio_cambia": [],
+   "extraccion": {
+    "expediente": "2026KOES0041",
+    "estado_extraccion": "pendiente de extracción",
+    "que_piden": {
+     "resumen": "Mantenimiento y soporte del producto Easyvista Service Manager / Service Apps",
+     "citas": []
+    },
+    "cuanto_pagan": {
+     "importe_sin_iva": 48000.0,
+     "importe_con_iva": null,
+     "valor_estimado": 48000.0,
+     "duracion": "1 años",
+     "prorrogas": "No consta en pliegos",
+     "forma_pago": "No consta en pliegos",
+     "lotes": null,
+     "discrepancias_feed": null,
+     "citas": []
+    },
+    "baremo": {
+     "criterios": [],
+     "formula_precio": "No consta en pliegos",
+     "variables_formula": null,
+     "anormalidad": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "cierre": {
+     "fecha": "2026-12-18",
+     "hora": "13:00",
+     "lugar": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "encaje": null,
+    "notas": "Datos del feed CODICE; pendiente de leer los pliegos."
+   }
+  },
+  {
+   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/21055377",
+   "expediente": "OTU/2026/485",
+   "organo": "Ajuntament de Sabadell",
+   "titulo": "L'objecte del contracte és la renovació i nova subscripció de llicències AEC per tal de dibuixar, modelar i mesurar els projectes que s’elaboren des del Servei d'Obres Públiques, Parcs i Jardins, les quals es van contractar l’any 2019 i 2023.",
+   "link": "https://contractaciopublica.cat/ca/detall-publicacio/a40f6a49-fefe-456b-acbc-fedefc963596/300958434",
+   "cpv": [
+    "48000000"
+   ],
+   "procedimiento": "Abierto simplificado",
+   "tipo_contrato": "Suministros",
+   "fuente": "agregadas",
+   "provincia": null,
+   "importe_sin_iva": 46478.88,
+   "importe_con_iva": null,
+   "valor_estimado": 46478.88,
+   "cierre_fecha": "2026-12-18",
+   "cierre_hora": "23:59:00",
+   "clasificacion": "INCLUIDA",
+   "motivo": "Sin revisar (inclusión por defecto)",
+   "evidencia": "",
+   "criterio_cambia": [],
+   "extraccion": {
+    "expediente": "OTU/2026/485",
+    "estado_extraccion": "pendiente de extracción",
+    "que_piden": {
+     "resumen": "L'objecte del contracte és la renovació i nova subscripció de llicències AEC per tal de dibuixar, modelar i mesurar els projectes que s’elaboren des del Servei d'Obres Públiques, Parcs i Jardins, les quals es van contractar l’any 2019 i 2023.",
+     "citas": []
+    },
+    "cuanto_pagan": {
+     "importe_sin_iva": 46478.88,
+     "importe_con_iva": null,
+     "valor_estimado": 46478.88,
+     "duracion": "3 años",
+     "prorrogas": "No consta en pliegos",
+     "forma_pago": "No consta en pliegos",
+     "lotes": null,
+     "discrepancias_feed": null,
+     "citas": []
+    },
+    "baremo": {
+     "criterios": [],
+     "formula_precio": "No consta en pliegos",
+     "variables_formula": null,
+     "anormalidad": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "cierre": {
+     "fecha": "2026-12-18",
+     "hora": "23:59",
+     "lugar": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "encaje": null,
+    "notas": "Datos del feed CODICE; pendiente de leer los pliegos."
+   }
+  },
+  {
+   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20972060",
+   "expediente": "2026CONTR007",
+   "organo": "Agencia de Desarrollo del Bidasoa, S.A.-Consejo de Administración",
+   "titulo": "Contratación de los servicios de consultoría especializada para el desarrollo del programa Bidasoa Digitala para la Agencia de Desarrollo del Bidasoa, S.A. (Bidasoa activa - Bidasoa bizirik).",
+   "link": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso762225/es_doc/index.html",
+   "cpv": [
+    "72000000"
+   ],
+   "procedimiento": "Abierto",
+   "tipo_contrato": "Servicios",
+   "fuente": "agregadas",
+   "provincia": null,
+   "importe_sin_iva": 45000.0,
+   "importe_con_iva": null,
+   "valor_estimado": 135000.0,
+   "cierre_fecha": "2026-12-10",
+   "cierre_hora": "23:59:00",
+   "clasificacion": "INCLUIDA",
+   "motivo": "Sin revisar (inclusión por defecto). Revisar: primer anuncio (DOC_CN) del 2026-11-20: posible actualización, no publicación nueva",
+   "evidencia": "",
+   "criterio_cambia": [
+    "valor_estimado"
+   ],
+   "extraccion": {
+    "expediente": "2026CONTR007",
+    "estado_extraccion": "pendiente de extracción",
+    "que_piden": {
+     "resumen": "Contratación de los servicios de consultoría especializada para el desarrollo del programa Bidasoa Digitala para la Agencia de Desarrollo del Bidasoa, S.A. (Bidasoa activa - Bidasoa bizirik).",
+     "citas": []
+    },
+    "cuanto_pagan": {
+     "importe_sin_iva": 45000.0,
+     "importe_con_iva": null,
+     "valor_estimado": 135000.0,
+     "duracion": "1 años",
+     "prorrogas": "No consta en pliegos",
+     "forma_pago": "No consta en pliegos",
+     "lotes": null,
+     "discrepancias_feed": null,
+     "citas": []
+    },
+    "baremo": {
+     "criterios": [],
+     "formula_precio": "No consta en pliegos",
+     "variables_formula": null,
+     "anormalidad": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "cierre": {
+     "fecha": "2026-12-10",
+     "hora": "23:59",
+     "lugar": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "encaje": null,
+    "notas": "Datos del feed CODICE; pendiente de leer los pliegos."
+   }
+  },
+  {
+   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/21055450",
+   "expediente": "SG/SB-24/26: X2026005460",
+   "organo": "Ajuntament de Vilassar de Mar",
+   "titulo": "Subministrament d’equipament informàtic i perifèrics per a les dependències i llocs de treball de l’Ajuntament de Vilassar de Mar, dividit en cinc lots.",
+   "link": "https://contractaciopublica.cat/ca/detall-publicacio/6cf32222-0f92-4802-8234-77169ecfa980/300959436",
+   "cpv": [
+    "30214000",
+    "30213100",
+    "30231300",
+    "30232110"
+   ],
+   "procedimiento": "Otros",
+   "tipo_contrato": "Suministros",
+   "fuente": "agregadas",
+   "provincia": null,
+   "importe_sin_iva": 43600.0,
+   "importe_con_iva": null,
+   "valor_estimado": 43600.0,
+   "cierre_fecha": "2026-12-11",
+   "cierre_hora": "14:00:00",
+   "clasificacion": "INCLUIDA",
+   "motivo": "Sin revisar (inclusión por defecto)",
+   "evidencia": "",
+   "criterio_cambia": [],
+   "extraccion": {
+    "expediente": "SG/SB-24/26: X2026005460",
+    "estado_extraccion": "pendiente de extracción",
+    "que_piden": {
+     "resumen": "Subministrament d’equipament informàtic i perifèrics per a les dependències i llocs de treball de l’Ajuntament de Vilassar de Mar, dividit en cinc lots.",
+     "citas": []
+    },
+    "cuanto_pagan": {
+     "importe_sin_iva": 43600.0,
+     "importe_con_iva": null,
+     "valor_estimado": 43600.0,
+     "duracion": "20 días",
+     "prorrogas": "No consta en pliegos",
+     "forma_pago": "No consta en pliegos",
+     "lotes": null,
+     "discrepancias_feed": null,
+     "citas": []
+    },
+    "baremo": {
+     "criterios": [],
+     "formula_precio": "No consta en pliegos",
+     "variables_formula": null,
+     "anormalidad": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "cierre": {
+     "fecha": "2026-12-11",
+     "hora": "14:00",
+     "lugar": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "encaje": null,
+    "notas": "Datos del feed CODICE; pendiente de leer los pliegos."
+   }
+  },
+  {
+   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/21055316",
+   "expediente": "CONSER-0341/2026",
+   "organo": "Ajuntament de Reus",
+   "titulo": "L'objecte de la present contractació és la prestació dels serveis educatius durant el període lectiu del curs 2025/2026 per a dur a terme activitats extraescolars, concretament activitats extraescolars esportives per alumnat de primària i secundària (Lot 1) i activitats extraescolars de competències digitals per alumnat de primària (Lot 2). \n\nLes activitats es desenvoluparan principalment en els equipaments dels centres educatius implicats i/o en els diferents espais municipals, segonsproposta que presentarà l’empresa adjudicatària, i s’aprovi en el sí de la Comissió Operativa del Pla Educatiu d’Entorn (PEE), sempre que es consideri el lloc més adequat pel correcte desenvolupament dels tallers.",
+   "link": "https://contractaciopublica.cat/ca/detall-publicacio/a575abca-4ef0-48b7-94e1-12d63273c85a/300958885",
+   "cpv": [
+    "80000000"
+   ],
+   "procedimiento": "Otros",
+   "tipo_contrato": "Servicios",
+   "fuente": "agregadas",
+   "provincia": null,
+   "importe_sin_iva": 37600.0,
+   "importe_con_iva": null,
+   "valor_estimado": 37600.0,
+   "cierre_fecha": "2026-12-18",
+   "cierre_hora": "23:59:00",
+   "clasificacion": "INCLUIDA",
+   "motivo": "Sin revisar (inclusión por defecto)",
+   "evidencia": "",
+   "criterio_cambia": [],
+   "extraccion": {
+    "expediente": "CONSER-0341/2026",
+    "estado_extraccion": "pendiente de extracción",
+    "que_piden": {
+     "resumen": "L'objecte de la present contractació és la prestació dels serveis educatius durant el període lectiu del curs 2025/2026 per a dur a terme activitats extraescolars, concretament activitats extraescolars esportives per alumnat de primària i secundària (Lot 1) i activitats extraescolars de competències digitals per alumnat de primària (Lot 2). \n\nLes activitats es desenvoluparan principalment en els equipaments dels centres educatius implicats i/o en els diferents espais municipals, segonsproposta que presentarà l’empresa adjudicatària, i s’aprovi en el sí de la Comissió Operativa del Pla Educatiu d’Entorn (PEE), sempre que es consideri el lloc més adequat pel correcte desenvolupament dels tallers.",
+     "citas": []
+    },
+    "cuanto_pagan": {
+     "importe_sin_iva": 37600.0,
+     "importe_con_iva": null,
+     "valor_estimado": 37600.0,
+     "duracion": "10 meses",
+     "prorrogas": "No consta en pliegos",
+     "forma_pago": "No consta en pliegos",
+     "lotes": null,
+     "discrepancias_feed": null,
+     "citas": []
+    },
+    "baremo": {
+     "criterios": [],
+     "formula_precio": "No consta en pliegos",
+     "variables_formula": null,
+     "anormalidad": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "cierre": {
+     "fecha": "2026-12-18",
+     "hora": "23:59",
+     "lugar": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "encaje": null,
+    "notas": "Datos del feed CODICE; pendiente de leer los pliegos."
+   }
+  },
+  {
+   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/21055467",
+   "expediente": "1789/2026",
+   "organo": "Consell Comarcal de la Cerdanya",
+   "titulo": "L’objecte del contracte és la contractació del servei per a la REDACCIÓ DEL\nPROJECTE BÀSIC I D’EXECUCIÓ, DEL PROJECTE D’ACTIVITAT, LA DIRECCIÓ\nD’OBRA, LA COORDINACIÓ DE SEGURETAT I SALUT, I LA TRAMITACIÓ DE\nLLICÈNCIES I AMBIENTALS per a la NOVA DEIXALLERIA COMARCAL DE LA\nCERDANYA, situada al carrer Escadarcs, s/n, del Polígon Industrial \"El Mallol\" de\nPuigcerdà (parcel·la de ref. cadastral 1877804DG1917N0001XR).\nL’actuació respon a la necessitat del Consell Comarcal de la Cerdanya de dotar la\ncomarca d'una instal·lació de Deixalleria Mitjana moderna, accessible i adaptada a la\nnormativa ambiental vigent, d'acord amb les directrius del Decret 55/2019 i la Guia de\nl'Agència de Residus de Catalunya (ARC).\nL’obra té com a objectius principals 3 punts concrets:\n1. Adequació i urbanització de la parcel·la exterior (3.342,84 m²).\n2. Rehabilitació i adequació integral de la nau industrial existent (394,50 m²).\n 3. Tramitació ambiental, llicències i legalització.",
+   "link": "https://contractaciopublica.cat/ca/detall-publicacio/427ad8e8-5b2b-402f-a61d-73fd9684f7e4/300958286",
+   "cpv": [
+    "71247000",
+    "71242000",
+    "71240000",
+    "71317210",
+    "71245000"
+   ],
+   "procedimiento": "Abierto simplificado",
+   "tipo_contrato": "Servicios",
+   "fuente": "agregadas",
+   "provincia": null,
+   "importe_sin_iva": 36040.0,
+   "importe_con_iva": null,
+   "valor_estimado": 36040.0,
+   "cierre_fecha": "2026-12-18",
+   "cierre_hora": "23:59:59",
+   "clasificacion": "INCLUIDA",
+   "motivo": "Sin revisar (inclusión por defecto)",
+   "evidencia": "",
+   "criterio_cambia": [],
+   "extraccion": {
+    "expediente": "1789/2026",
+    "estado_extraccion": "pendiente de extracción",
+    "que_piden": {
+     "resumen": "L’objecte del contracte és la contractació del servei per a la REDACCIÓ DEL\nPROJECTE BÀSIC I D’EXECUCIÓ, DEL PROJECTE D’ACTIVITAT, LA DIRECCIÓ\nD’OBRA, LA COORDINACIÓ DE SEGURETAT I SALUT, I LA TRAMITACIÓ DE\nLLICÈNCIES I AMBIENTALS per a la NOVA DEIXALLERIA COMARCAL DE LA\nCERDANYA, situada al carrer Escadarcs, s/n, del Polígon Industrial \"El Mallol\" de\nPuigcerdà (parcel·la de ref. cadastral 1877804DG1917N0001XR).\nL’actuació respon a la necessitat del Consell Comarcal de la Cerdanya de dotar la\ncomarca d'una instal·lació de Deixalleria Mitjana moderna, accessible i adaptada a la\nnormativa ambiental vigent, d'acord amb les directrius del Decret 55/2019 i la Guia de\nl'Agència de Residus de Catalunya (ARC).\nL’obra té com a objectius principals 3 punts concrets:\n1. Adequació i urbanització de la parcel·la exterior (3.342,84 m²).\n2. Rehabilitació i adequació integral de la nau industrial existent (394,50 m²).\n 3. Tramitació ambiental, llicències i legalització.",
+     "citas": []
+    },
+    "cuanto_pagan": {
+     "importe_sin_iva": 36040.0,
+     "importe_con_iva": null,
+     "valor_estimado": 36040.0,
+     "duracion": "2 meses",
+     "prorrogas": "No consta en pliegos",
+     "forma_pago": "No consta en pliegos",
+     "lotes": null,
+     "discrepancias_feed": null,
+     "citas": []
+    },
+    "baremo": {
+     "criterios": [],
+     "formula_precio": "No consta en pliegos",
+     "variables_formula": null,
+     "anormalidad": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "cierre": {
+     "fecha": "2026-12-18",
+     "hora": "23:59",
+     "lugar": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "encaje": null,
+    "notas": "Datos del feed CODICE; pendiente de leer los pliegos."
+   }
+  },
+  {
+   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/21055524",
+   "expediente": "SA-2027-12",
+   "organo": "Departament de Salut",
+   "titulo": "Servei informàtic LIMS_L'objecte d'aquesta contractació són els serveis d'allotjament, de manteniment i suport en la resolució d'incidències funcionals, de millora contínua amb reconfiguració d'arxius mestres i funcionalitats, de gestió de dades i extracció d'informació \"ad hoc\" del sistema de tractament de les dades analítiques dels programes de vigilància i control de Protecció de la Salut.\nAquest sistema està basat en l'aplicació Oralims 2000i, que és la que suporta la gestió interna de la xarxa de laboratoris de salut pública de Catalunya i al mateix temps comunica els sistemes de la informació dels laboratoris directament amb el sistema d'informació de Protecció de la Salut (SIAPS).",
+   "link": "https://contractaciopublica.cat/ca/detall-publicacio/0f479df5-ad07-4713-a39c-f13e06b0aa1e/300959489",
+   "cpv": [
+    "72700000"
+   ],
+   "procedimiento": "Abierto simplificado",
+   "tipo_contrato": "Servicios",
+   "fuente": "agregadas",
+   "provincia": null,
+   "importe_sin_iva": 33226.25,
+   "importe_con_iva": null,
+   "valor_estimado": 132905.0,
+   "cierre_fecha": "2026-12-18",
+   "cierre_hora": "23:59:59",
+   "clasificacion": "INCLUIDA",
+   "motivo": "Sin revisar (inclusión por defecto)",
+   "evidencia": "",
+   "criterio_cambia": [
+    "valor_estimado"
+   ],
+   "extraccion": {
+    "expediente": "SA-2027-12",
+    "estado_extraccion": "pendiente de extracción",
+    "que_piden": {
+     "resumen": "Servei informàtic LIMS_L'objecte d'aquesta contractació són els serveis d'allotjament, de manteniment i suport en la resolució d'incidències funcionals, de millora contínua amb reconfiguració d'arxius mestres i funcionalitats, de gestió de dades i extracció d'informació \"ad hoc\" del sistema de tractament de les dades analítiques dels programes de vigilància i control de Protecció de la Salut.\nAquest sistema està basat en l'aplicació Oralims 2000i, que és la que suporta la gestió interna de la xarxa de laboratoris de salut pública de Catalunya i al mateix temps comunica els sistemes de la informació dels laboratoris directament amb el sistema d'informació de Protecció de la Salut (SIAPS).",
+     "citas": []
+    },
+    "cuanto_pagan": {
+     "importe_sin_iva": 33226.25,
+     "importe_con_iva": null,
+     "valor_estimado": 132905.0,
+     "duracion": "1 años",
+     "prorrogas": "No consta en pliegos",
+     "forma_pago": "No consta en pliegos",
+     "lotes": null,
+     "discrepancias_feed": null,
+     "citas": []
+    },
+    "baremo": {
+     "criterios": [],
+     "formula_precio": "No consta en pliegos",
+     "variables_formula": null,
+     "anormalidad": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "cierre": {
+     "fecha": "2026-12-18",
+     "hora": "23:59",
+     "lugar": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "encaje": null,
+    "notas": "Datos del feed CODICE; pendiente de leer los pliegos."
+   }
+  },
+  {
+   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20635680",
+   "expediente": "595K",
+   "organo": "Ayuntamiento de Azpeitia-Alcaldía",
+   "titulo": "Servicio de migración de la información histórica de lotus notes/domino y desarrollo e implantación de una plataforma web para su consulta",
+   "link": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso744273/es_doc/index.html",
+   "cpv": [
+    "72311100"
+   ],
+   "procedimiento": "Abierto",
+   "tipo_contrato": "Servicios",
+   "fuente": "agregadas",
+   "provincia": null,
+   "importe_sin_iva": 33000.0,
+   "importe_con_iva": null,
+   "valor_estimado": 39600.0,
+   "cierre_fecha": "2026-10-21",
+   "cierre_hora": "23:59:00",
+   "clasificacion": "INCLUIDA",
+   "motivo": "Sin revisar (inclusión por defecto). Revisar: primer anuncio (DOC_CN) del 2026-10-06: posible actualización, no publicación nueva; plazo del feed (2026-10-21) ya vencido",
+   "evidencia": "",
+   "criterio_cambia": [],
+   "extraccion": {
+    "expediente": "595K",
+    "estado_extraccion": "pendiente de extracción",
+    "que_piden": {
+     "resumen": "Servicio de migración de la información histórica de lotus notes/domino y desarrollo e implantación de una plataforma web para su consulta",
+     "citas": []
+    },
+    "cuanto_pagan": {
+     "importe_sin_iva": 33000.0,
+     "importe_con_iva": null,
+     "valor_estimado": 39600.0,
+     "duracion": "4 años",
+     "prorrogas": "No consta en pliegos",
+     "forma_pago": "No consta en pliegos",
+     "lotes": null,
+     "discrepancias_feed": null,
+     "citas": []
+    },
+    "baremo": {
+     "criterios": [],
+     "formula_precio": "No consta en pliegos",
+     "variables_formula": null,
+     "anormalidad": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "cierre": {
+     "fecha": "2026-10-21",
+     "hora": "23:59",
+     "lugar": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "encaje": null,
+    "notas": "Datos del feed CODICE; pendiente de leer los pliegos."
+   }
+  },
+  {
+   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/21055295",
+   "expediente": "CIRE-2027-2",
+   "organo": "Centre d'Iniciatives per a la Reinserció",
+   "titulo": "Formació personal laboral CIRE",
+   "link": "https://contractaciopublica.cat/ca/detall-publicacio/09225078-3751-4064-ba3a-421c11f2cddd/300956789",
+   "cpv": [
+    "80511000"
+   ],
+   "procedimiento": "Abierto",
+   "tipo_contrato": "Servicios",
+   "fuente": "agregadas",
+   "provincia": null,
+   "importe_sin_iva": 30840.0,
+   "importe_con_iva": null,
+   "valor_estimado": 37008.0,
+   "cierre_fecha": "2026-12-21",
+   "cierre_hora": "13:00:00",
+   "clasificacion": "INCLUIDA",
+   "motivo": "Sin revisar (inclusión por defecto)",
+   "evidencia": "",
+   "criterio_cambia": [],
+   "extraccion": {
+    "expediente": "CIRE-2027-2",
+    "estado_extraccion": "pendiente de extracción",
+    "que_piden": {
+     "resumen": "Formació personal laboral CIRE",
+     "citas": []
+    },
+    "cuanto_pagan": {
+     "importe_sin_iva": 30840.0,
+     "importe_con_iva": null,
+     "valor_estimado": 37008.0,
+     "duracion": "11 meses",
+     "prorrogas": "No consta en pliegos",
+     "forma_pago": "No consta en pliegos",
+     "lotes": null,
+     "discrepancias_feed": null,
+     "citas": []
+    },
+    "baremo": {
+     "criterios": [],
+     "formula_precio": "No consta en pliegos",
+     "variables_formula": null,
+     "anormalidad": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "cierre": {
+     "fecha": "2026-12-21",
+     "hora": "13:00",
+     "lugar": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "encaje": null,
+    "notas": "Datos del feed CODICE; pendiente de leer los pliegos."
+   }
+  },
+  {
+   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/21055539",
+   "expediente": "84/26",
+   "organo": "Instituto Foral de Bienestar Social-Dirección-Gerencia",
+   "titulo": "Servicio de preparación material y digitalización de documentación para la aplicación ayudas-IFBS.",
+   "link": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso767727/es_doc/index.html",
+   "cpv": [
+    "72312000"
+   ],
+   "procedimiento": "Abierto",
+   "tipo_contrato": "Servicios",
+   "fuente": "agregadas",
+   "provincia": null,
+   "importe_sin_iva": 19800.0,
+   "importe_con_iva": null,
+   "valor_estimado": 102960.0,
+   "cierre_fecha": "2026-12-21",
+   "cierre_hora": "23:59:00",
+   "clasificacion": "INCLUIDA",
+   "motivo": "Sin revisar (inclusión por defecto)",
+   "evidencia": "",
+   "criterio_cambia": [
+    "valor_estimado"
+   ],
+   "extraccion": {
+    "expediente": "84/26",
+    "estado_extraccion": "pendiente de extracción",
+    "que_piden": {
+     "resumen": "Servicio de preparación material y digitalización de documentación para la aplicación ayudas-IFBS.",
+     "citas": []
+    },
+    "cuanto_pagan": {
+     "importe_sin_iva": 19800.0,
+     "importe_con_iva": null,
+     "valor_estimado": 102960.0,
+     "duracion": "1 años",
+     "prorrogas": "No consta en pliegos",
+     "forma_pago": "No consta en pliegos",
+     "lotes": null,
+     "discrepancias_feed": null,
+     "citas": []
+    },
+    "baremo": {
+     "criterios": [],
+     "formula_precio": "No consta en pliegos",
+     "variables_formula": null,
+     "anormalidad": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "cierre": {
+     "fecha": "2026-12-21",
+     "hora": "23:59",
+     "lugar": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "encaje": null,
+    "notas": "Datos del feed CODICE; pendiente de leer los pliegos."
+   }
+  },
+  {
+   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/21055483",
+   "expediente": "AZPILUR19/2026",
+   "organo": "AZPILUR EUSKADI, S.A.M.P.-Consejo de Administración",
+   "titulo": "Contrato de Suministro de Licencias Autodesk.",
+   "link": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso768148/es_doc/index.html",
+   "cpv": [
+    "48300000"
+   ],
+   "procedimiento": "Abierto",
+   "tipo_contrato": "Suministros",
+   "fuente": "agregadas",
+   "provincia": null,
+   "importe_sin_iva": 19200.0,
+   "importe_con_iva": null,
+   "valor_estimado": 57600.0,
+   "cierre_fecha": "2027-01-12",
+   "cierre_hora": "13:00:00",
+   "clasificacion": "INCLUIDA",
+   "motivo": "Sin revisar (inclusión por defecto)",
+   "evidencia": "",
+   "criterio_cambia": [],
+   "extraccion": {
+    "expediente": "AZPILUR19/2026",
+    "estado_extraccion": "pendiente de extracción",
+    "que_piden": {
+     "resumen": "Contrato de Suministro de Licencias Autodesk.",
+     "citas": []
+    },
+    "cuanto_pagan": {
+     "importe_sin_iva": 19200.0,
+     "importe_con_iva": null,
+     "valor_estimado": 57600.0,
+     "duracion": "1 años",
+     "prorrogas": "No consta en pliegos",
+     "forma_pago": "No consta en pliegos",
+     "lotes": null,
+     "discrepancias_feed": null,
+     "citas": []
+    },
+    "baremo": {
+     "criterios": [],
+     "formula_precio": "No consta en pliegos",
+     "variables_formula": null,
+     "anormalidad": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "cierre": {
+     "fecha": "2027-01-12",
+     "hora": "13:00",
+     "lugar": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "encaje": null,
+    "notas": "Datos del feed CODICE; pendiente de leer los pliegos."
+   }
+  },
+  {
+   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/21055324",
+   "expediente": "SER_OBE_2026_0031",
+   "organo": "Ajuntament de Lleida",
+   "titulo": "L’ objecte d’aquest contracte és la creació, gestió i execució de d'activitats de mediació: visites dinamitzades, visites dinamitzades amb taller, visites taller, tallers, activitats especials i d’altres tipologies orientades a tot tipus de públic que preveu el present plec així com el subministrament i gestió del material associat.\nEls serveis a prestar consistiran en:\n\na)\tCreació d'activitats de mediació a petició de l'equip tècnic del MORERA\nb)\tSupervisar i executar els monitoratges i guiatges de les activitats i prestar els serveis necessaris per a cobrir les activitats didàctiques, les activitats familiars i el suport i execució d’altres activitats programades pel MORERA i contemplades en aquest plec,\nc)\tRevisar el contingut d’aquestes activitats, de comú acord amb el MORERA, i realitzar l’avaluació de tots els serveis objectes de contracte.\nd)\tGestionar el material necessari per al desenvolupament de les activitats amb els límits establerts pel Plec.\n\nL’àmbit de prestació del servei és la seu del MORERA. Museu d’Art Modern i Contemporani de Lleida, situat a Rambla de Ferran, 13, 25007 – Lleida, i en allò que requereixi l’objecte del contracte per a la seva completa prestació, en la seu, domicili o dependències de l’adjudicatari.",
+   "link": "https://contractaciopublica.cat/ca/detall-publicacio/8c14ab0c-06eb-4f6e-957f-62e85c4c1451/300945802",
+   "cpv": [
+    "92521000"
+   ],
+   "procedimiento": "Abierto",
+   "tipo_contrato": "Servicios",
+   "fuente": "agregadas",
+   "provincia": null,
+   "importe_sin_iva": 15060.0,
+   "importe_con_iva": null,
+   "valor_estimado": 45180.0,
+   "cierre_fecha": "2026-12-21",
+   "cierre_hora": "10:00:00",
+   "clasificacion": "INCLUIDA",
+   "motivo": "Sin revisar (inclusión por defecto)",
+   "evidencia": "",
+   "criterio_cambia": [],
+   "extraccion": {
+    "expediente": "SER_OBE_2026_0031",
+    "estado_extraccion": "pendiente de extracción",
+    "que_piden": {
+     "resumen": "L’ objecte d’aquest contracte és la creació, gestió i execució de d'activitats de mediació: visites dinamitzades, visites dinamitzades amb taller, visites taller, tallers, activitats especials i d’altres tipologies orientades a tot tipus de públic que preveu el present plec així com el subministrament i gestió del material associat.\nEls serveis a prestar consistiran en:\n\na)\tCreació d'activitats de mediació a petició de l'equip tècnic del MORERA\nb)\tSupervisar i executar els monitoratges i guiatges de les activitats i prestar els serveis necessaris per a cobrir les activitats didàctiques, les activitats familiars i el suport i execució d’altres activitats programades pel MORERA i contemplades en aquest plec,\nc)\tRevisar el contingut d’aquestes activitats, de comú acord amb el MORERA, i realitzar l’avaluació de tots els serveis objectes de contracte.\nd)\tGestionar el material necessari per al desenvolupament de les activitats amb els límits establerts pel Plec.\n\nL’àmbit de prestació del servei és la seu del MORERA. Museu d’Art Modern i Contemporani de Lleida, situat a Rambla de Ferran, 13, 25007 – Lleida, i en allò que requereixi l’objecte del contracte per a la seva completa prestació, en la seu, domicili o dependències de l’adjudicatari.",
+     "citas": []
+    },
+    "cuanto_pagan": {
+     "importe_sin_iva": 15060.0,
+     "importe_con_iva": null,
+     "valor_estimado": 45180.0,
+     "duracion": "1 años",
+     "prorrogas": "No consta en pliegos",
+     "forma_pago": "No consta en pliegos",
+     "lotes": null,
+     "discrepancias_feed": null,
+     "citas": []
+    },
+    "baremo": {
+     "criterios": [],
+     "formula_precio": "No consta en pliegos",
+     "variables_formula": null,
+     "anormalidad": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "cierre": {
+     "fecha": "2026-12-21",
+     "hora": "10:00",
+     "lugar": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "encaje": null,
+    "notas": "Datos del feed CODICE; pendiente de leer los pliegos."
+   }
+  },
+  {
+   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20963288",
+   "expediente": "EJIE-2026-147",
+   "organo": "EJIE, S.A. - Sociedad Informática del Gobierno Vasco-Director General, Presidente, Vicepresidente del Consejo de Administración o Consejo de Administraci",
+   "titulo": "Mantenimiento licencias SolmicroERP_URA_2027_2029",
+   "link": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso764614/es_doc/index.html",
+   "cpv": [
+    "48440000"
+   ],
+   "procedimiento": "Abierto simplificado",
+   "tipo_contrato": "Suministros",
+   "fuente": "agregadas",
+   "provincia": null,
+   "importe_sin_iva": 13095.0,
+   "importe_con_iva": null,
+   "valor_estimado": 13095.0,
+   "cierre_fecha": "2026-12-03",
+   "cierre_hora": "10:00:00",
+   "clasificacion": "INCLUIDA",
+   "motivo": "Sin revisar (inclusión por defecto). Revisar: primer anuncio (DOC_CN) del 2026-11-18: posible actualización, no publicación nueva",
+   "evidencia": "",
+   "criterio_cambia": [],
+   "extraccion": {
+    "expediente": "EJIE-2026-147",
+    "estado_extraccion": "pendiente de extracción",
+    "que_piden": {
+     "resumen": "Mantenimiento licencias SolmicroERP_URA_2027_2029",
+     "citas": []
+    },
+    "cuanto_pagan": {
+     "importe_sin_iva": 13095.0,
+     "importe_con_iva": null,
+     "valor_estimado": 13095.0,
+     "duracion": "36 meses",
+     "prorrogas": "No consta en pliegos",
+     "forma_pago": "No consta en pliegos",
+     "lotes": null,
+     "discrepancias_feed": null,
+     "citas": []
+    },
+    "baremo": {
+     "criterios": [],
+     "formula_precio": "No consta en pliegos",
+     "variables_formula": null,
+     "anormalidad": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "cierre": {
+     "fecha": "2026-12-03",
+     "hora": "10:00",
+     "lugar": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "encaje": null,
+    "notas": "Datos del feed CODICE; pendiente de leer los pliegos."
+   }
+  },
+  {
+   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/21055521",
+   "expediente": "172(1)/2026",
+   "organo": "Ajuntament de Cervera",
+   "titulo": "Llicència d’ocupació temporal del domini públic per a l’explotació de la barra durant el concert de Sons de Cervera, el 19 de desembre de 2026",
+   "link": "https://contractaciopublica.cat/ca/detall-publicacio/d395202b-5273-405f-a44d-a3166a312ad5/300959458",
+   "cpv": [
+    "55410000"
+   ],
+   "procedimiento": "Abierto",
+   "tipo_contrato": "Administrativo especial",
+   "fuente": "agregadas",
+   "provincia": null,
+   "importe_sin_iva": 0.0,
+   "importe_con_iva": null,
+   "valor_estimado": 0.0,
+   "cierre_fecha": "2026-12-09",
+   "cierre_hora": "23:59:59",
+   "clasificacion": "INCLUIDA",
+   "motivo": "Sin revisar (inclusión por defecto). Revisar: importe sin IVA 0 o ausente en el feed",
+   "evidencia": "",
+   "criterio_cambia": [],
+   "extraccion": {
+    "expediente": "172(1)/2026",
+    "estado_extraccion": "pendiente de extracción",
+    "que_piden": {
+     "resumen": "Llicència d’ocupació temporal del domini públic per a l’explotació de la barra durant el concert de Sons de Cervera, el 19 de desembre de 2026",
+     "citas": []
+    },
+    "cuanto_pagan": {
+     "importe_sin_iva": 0.0,
+     "importe_con_iva": null,
+     "valor_estimado": 0.0,
+     "duracion": "2026-12-19 a 2026-12-19",
+     "prorrogas": "No consta en pliegos",
+     "forma_pago": "No consta en pliegos",
+     "lotes": null,
+     "discrepancias_feed": null,
+     "citas": []
+    },
+    "baremo": {
+     "criterios": [],
+     "formula_precio": "No consta en pliegos",
+     "variables_formula": null,
+     "anormalidad": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "cierre": {
+     "fecha": "2026-12-09",
+     "hora": "23:59",
+     "lugar": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "encaje": null,
+    "notas": "Datos del feed CODICE; pendiente de leer los pliegos."
+   }
+  },
+  {
+   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/21055552",
+   "expediente": "CONSUB-0325/2026",
+   "organo": "Ajuntament de Reus",
+   "titulo": "El objeto del sistema dinámico de adquisición es la selección de empresas y posterior adquisición (mediante los contratos específicos) de material de microinformática generalmente disponible en el mercado y establecido en el pliego técnico, con modalidad compra y arrendamiento con o sin opción de compra.",
+   "link": "https://contractaciopublica.cat/ca/detall-publicacio/2d8ebc15-08cf-48c5-aa97-4deff5e8d889/300958735",
+   "cpv": [
+    "30213000",
+    "30213100",
+    "48920000",
+    "30231310",
+    "32250000",
+    "30232000"
+   ],
+   "procedimiento": "Restringido",
+   "tipo_contrato": "Suministros",
+   "fuente": "agregadas",
+   "provincia": null,
+   "importe_sin_iva": 0.0,
+   "importe_con_iva": null,
+   "valor_estimado": 3105798.0,
+   "cierre_fecha": null,
+   "cierre_hora": null,
+   "clasificacion": "INCLUIDA",
+   "motivo": "Sin revisar (inclusión por defecto). Revisar: importe sin IVA 0 o ausente en el feed",
+   "evidencia": "",
+   "criterio_cambia": [
+    "valor_estimado"
+   ],
+   "extraccion": {
+    "expediente": "CONSUB-0325/2026",
+    "estado_extraccion": "pendiente de extracción",
+    "que_piden": {
+     "resumen": "El objeto del sistema dinámico de adquisición es la selección de empresas y posterior adquisición (mediante los contratos específicos) de material de microinformática generalmente disponible en el mercado y establecido en el pliego técnico, con modalidad compra y arrendamiento con o sin opción de compra.",
+     "citas": []
+    },
+    "cuanto_pagan": {
+     "importe_sin_iva": 0.0,
+     "importe_con_iva": null,
+     "valor_estimado": 3105798.0,
+     "duracion": "4 años",
+     "prorrogas": "No consta en pliegos",
+     "forma_pago": "No consta en pliegos",
+     "lotes": null,
+     "discrepancias_feed": null,
+     "citas": []
+    },
+    "baremo": {
+     "criterios": [],
+     "formula_precio": "No consta en pliegos",
+     "variables_formula": null,
+     "anormalidad": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "cierre": {
+     "fecha": null,
+     "hora": null,
+     "lugar": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "encaje": null,
+    "notas": "Datos del feed CODICE; pendiente de leer los pliegos."
+   }
+  }
+ ],
+ "excluidas": [],
+ "sobre_umbral": 23
+}

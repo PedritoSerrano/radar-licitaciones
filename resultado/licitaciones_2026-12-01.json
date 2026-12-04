@@ -1,0 +1,1011 @@
+{
+ "fecha": "2026-12-01",
+ "embudo": [
+  {
+   "paso": "Entradas descargadas (todas las versiones, ambos feeds)",
+   "n": 7956
+  },
+  {
+   "paso": "Licitaciones únicas (deduplicado por id)",
+   "n": 7266
+  },
+  {
+   "paso": "Publicadas ese día (primer DOC_CN en perfil)",
+   "n": 187
+  },
+  {
+   "paso": "Casos límite de fecha (DOC_CN repetido o solo PIN) revisados",
+   "n": 152
+  },
+  {
+   "paso": "Temática web/software/IA (CPV 72/48 o palabras clave)",
+   "n": 39
+  },
+  {
+   "paso": "Con importe sin IVA < 70.000 € (candidatas revisadas)",
+   "n": 16
+  },
+  {
+   "paso": "INCLUIDAS tras revisión manual con evidencia",
+   "n": 16
+  }
+ ],
+ "resumen": "El 2026-12-01 se publicaron **16 licitaciones** de desarrollo web, software o IA con presupuesto base de licitación inferior a 70.000 € sin IVA, por un total de 513.729,46 € sin IVA. Por origen: 0 de perfiles de PLACSP y 16 de plataformas autonómicas agregadas. El primer cierre es el 2026-12-01. De 16 candidatas, **16 están sin revisar** y se incluyen por defecto (ejecución automática: pueden contener falsos positivos), 0 excluidas con evidencia y 23 temáticas quedaron fuera por importe. Extracción pendiente en: CONTR 2026 0000145749, ICGC-2027-12, 2026ZAUN0123, X2026000011 (PMER/SE/002/2026), 2025-07, 2375/2026, 26/113, 2026/CO_ASER/0119, 2026/CO_ASER/0111, Eustat_Expte_06_2027-BLAISE, 2026/584 MANTENIMIENTO WEB, 2026/CO_SSER/0093, 78GO-73S-2026, EUS2024_01, EJIE-2026-143, 03LHK/03S/2027. Encaje con Impulsax: pendiente 16 (CONTR 2026 0000145749, ICGC-2027-12, 2026ZAUN0123, X2026000011 (PMER/SE/002/2026), 2025-07, 2375/2026, 26/113, 2026/CO_ASER/0119, 2026/CO_ASER/0111, Eustat_Expte_06_2027-BLAISE, 2026/584 MANTENIMIENTO WEB, 2026/CO_SSER/0093, 78GO-73S-2026, EUS2024_01, EJIE-2026-143, 03LHK/03S/2027).",
+ "metodologia": {
+  "Fuentes": {
+   "Feed PLACSP (perfiles)": "Sindicación 643, licitacionesPerfilesContratanteCompleto3: ZIP mensual (y siguiente, parcial) + feed vivo como respaldo. Cabecera Accept: application/atom+xml y User-Agent de navegador (sin ello el WAF devuelve 'Request Rejected').",
+   "Feed plataformas autonómicas": "Sindicación 1044, PlataformasAgregadasSinMenores (Cataluña, Euskadi, Madrid, Andalucía, Galicia, Navarra, La Rioja…).",
+   "Contratos menores": "No se mezclan: la sindicación 1143 queda fuera y en 643/1044 se descarta el procedimiento 6.",
+   "TED/DOUE": "No aplica: por debajo de 70.000 € no hay obligación de publicar en el DOUE (los umbrales armonizados son muy superiores), salvo que el valor estimado con prórrogas supere el umbral (caso de 006_26001719, que por eso se anuncia también en el DOUE). Todo contrato del sector público español sale en PLACSP o en su plataforma autonómica, agregada en 1044.",
+   "Caché": "data/raw/ (ZIPs y páginas .atom). Descargas secuenciales con pausa; no se repite lo ya descargado."
+  },
+  "Reglas": {
+   "Fecha de publicación": "Primer DOC_CN del medio 'Perfil del contratante' (si no hay, el primer DOC_CN). Un DOC_CN repetido ese día (las autonómicas lo reemiten al actualizar) no cuenta como publicación nueva; esos casos límite se revisaron uno a uno.",
+   "Deduplicación": "Por <id> de entrada, con la versión de <updated> más reciente (se conserva también la primera).",
+   "Temática": "CPV 72* o 48*, o palabras clave en título, descripción y lotes (castellano, catalán, gallego y euskera). Después, revisión manual de cada candidata con evidencia: config/decisiones.json.",
+   "Importe": "Presupuesto base de licitación sin IVA < 70.000 €. Si otro criterio (con IVA o valor estimado) cambiaría el resultado, se indica en la columna de notas.",
+   "Clasificación": "Solo INCLUIDA o EXCLUIDA. Ante duda razonable, se incluye.",
+   "Extracción": "Texto de los PDF con PyMuPDF y marcas de página. Los 4 bloques se validan con pydantic (src/extract_pliegos.py) según prompts/extraccion_pliego.md. Sin dato: 'No consta en pliegos'.",
+   "Cruces": "Baremo frente a AwardingCriteria y cierre frente a TenderSubmissionDeadlinePeriod del feed, anotados en cada licitación."
+  },
+  "Cobertura": {
+   "Contraste con el buscador web": "No se contrastó (no hay listado del buscador web guardado).",
+   "Última actualización vista en el feed placsp": "2026-11-30T20:07:41.554+01:00 (NO cubre el día completo: se reprocesará)",
+   "Última actualización vista en el feed agregadas": "2026-12-03T18:41:56.664+01:00"
+  }
+ },
+ "cobertura": {},
+ "incluidas": [
+  {
+   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20606723",
+   "expediente": "2026/CO_ASER/0111",
+   "organo": "Ayuntamiento de Vitoria-Gasteiz-Concejala-Delegada del Departamento de Alcaldía y Relaciones Institucionales e igualdad",
+   "titulo": "Contratación por un año de los productos de la Plataforma Analítica Microsoft Fabric y Power Bi Pro y Servicios sobre esta plataforma para la Oficina del Dato.",
+   "link": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso744631/es_doc/index.html",
+   "cpv": [
+    "72268000"
+   ],
+   "procedimiento": "Abierto",
+   "tipo_contrato": "Servicios",
+   "fuente": "agregadas",
+   "provincia": null,
+   "importe_sin_iva": 65661.0,
+   "importe_con_iva": null,
+   "valor_estimado": 78793.2,
+   "cierre_fecha": "2026-11-23",
+   "cierre_hora": "14:00:00",
+   "clasificacion": "INCLUIDA",
+   "motivo": "Sin revisar (inclusión por defecto). Revisar: primer anuncio (DOC_CN) del 2026-10-01: posible actualización, no publicación nueva; plazo del feed (2026-11-23) ya vencido",
+   "evidencia": "",
+   "criterio_cambia": [
+    "valor_estimado"
+   ],
+   "extraccion": {
+    "expediente": "2026/CO_ASER/0111",
+    "estado_extraccion": "pendiente de extracción",
+    "que_piden": {
+     "resumen": "Contratación por un año de los productos de la Plataforma Analítica Microsoft Fabric y Power Bi Pro y Servicios sobre esta plataforma para la Oficina del Dato.",
+     "citas": []
+    },
+    "cuanto_pagan": {
+     "importe_sin_iva": 65661.0,
+     "importe_con_iva": null,
+     "valor_estimado": 78793.2,
+     "duracion": "12 meses",
+     "prorrogas": "No consta en pliegos",
+     "forma_pago": "No consta en pliegos",
+     "lotes": null,
+     "discrepancias_feed": null,
+     "citas": []
+    },
+    "baremo": {
+     "criterios": [],
+     "formula_precio": "No consta en pliegos",
+     "variables_formula": null,
+     "anormalidad": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "cierre": {
+     "fecha": "2026-11-23",
+     "hora": "14:00",
+     "lugar": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "encaje": null,
+    "notas": "Datos del feed CODICE; pendiente de leer los pliegos."
+   }
+  },
+  {
+   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20858268",
+   "expediente": "78GO-73S-2026",
+   "organo": "Gobierno Vasco-Director/a del Instituto de la Memoria, la Convivencia y los Derechos Humanos",
+   "titulo": "Digitalización de expedientes del fondo del Archivo Histórico Provincial de Gipuzkoa",
+   "link": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso758235/es_doc/index.html",
+   "cpv": [
+    "79811000"
+   ],
+   "procedimiento": "Otros",
+   "tipo_contrato": "Servicios",
+   "fuente": "agregadas",
+   "provincia": null,
+   "importe_sin_iva": 59977.0,
+   "importe_con_iva": null,
+   "valor_estimado": 59977.0,
+   "cierre_fecha": "2026-11-23",
+   "cierre_hora": "12:00:00",
+   "clasificacion": "INCLUIDA",
+   "motivo": "Sin revisar (inclusión por defecto). Revisar: primer anuncio (DOC_CN) del 2026-11-06: posible actualización, no publicación nueva; plazo del feed (2026-11-23) ya vencido",
+   "evidencia": "",
+   "criterio_cambia": [],
+   "extraccion": {
+    "expediente": "78GO-73S-2026",
+    "estado_extraccion": "pendiente de extracción",
+    "que_piden": {
+     "resumen": "Digitalización de expedientes del fondo del Archivo Histórico Provincial de Gipuzkoa",
+     "citas": []
+    },
+    "cuanto_pagan": {
+     "importe_sin_iva": 59977.0,
+     "importe_con_iva": null,
+     "valor_estimado": 59977.0,
+     "duracion": "8 meses",
+     "prorrogas": "No consta en pliegos",
+     "forma_pago": "No consta en pliegos",
+     "lotes": null,
+     "discrepancias_feed": null,
+     "citas": []
+    },
+    "baremo": {
+     "criterios": [],
+     "formula_precio": "No consta en pliegos",
+     "variables_formula": null,
+     "anormalidad": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "cierre": {
+     "fecha": "2026-11-23",
+     "hora": "12:00",
+     "lugar": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "encaje": null,
+    "notas": "Datos del feed CODICE; pendiente de leer los pliegos."
+   }
+  },
+  {
+   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20928147",
+   "expediente": "Eustat_Expte_06_2027-BLAISE",
+   "organo": "Gobierno Vasco-Director/a general del Instituto Vasco de Estadística-EUSTAT",
+   "titulo": "Arrendamiento de licencias Blaise",
+   "link": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso762197/es_doc/index.html",
+   "cpv": [
+    "48463000"
+   ],
+   "procedimiento": "Otros",
+   "tipo_contrato": "Suministros",
+   "fuente": "agregadas",
+   "provincia": null,
+   "importe_sin_iva": 55645.85,
+   "importe_con_iva": null,
+   "valor_estimado": 55645.85,
+   "cierre_fecha": "2026-12-01",
+   "cierre_hora": "14:00:00",
+   "clasificacion": "INCLUIDA",
+   "motivo": "Sin revisar (inclusión por defecto). Revisar: primer anuncio (DOC_CN) del 2026-11-16: posible actualización, no publicación nueva",
+   "evidencia": "",
+   "criterio_cambia": [],
+   "extraccion": {
+    "expediente": "Eustat_Expte_06_2027-BLAISE",
+    "estado_extraccion": "pendiente de extracción",
+    "que_piden": {
+     "resumen": "Arrendamiento de licencias Blaise",
+     "citas": []
+    },
+    "cuanto_pagan": {
+     "importe_sin_iva": 55645.85,
+     "importe_con_iva": null,
+     "valor_estimado": 55645.85,
+     "duracion": "1 años",
+     "prorrogas": "No consta en pliegos",
+     "forma_pago": "No consta en pliegos",
+     "lotes": null,
+     "discrepancias_feed": null,
+     "citas": []
+    },
+    "baremo": {
+     "criterios": [],
+     "formula_precio": "No consta en pliegos",
+     "variables_formula": null,
+     "anormalidad": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "cierre": {
+     "fecha": "2026-12-01",
+     "hora": "14:00",
+     "lugar": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "encaje": null,
+    "notas": "Datos del feed CODICE; pendiente de leer los pliegos."
+   }
+  },
+  {
+   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14362776",
+   "expediente": "EUS2024_01",
+   "organo": "Euskalduna Jauregia - Palacio Euskalduna, S. A.-Director/aGeneralconcurriendo conjuntamente con el/la Presidente/a del Consejo de Administración",
+   "titulo": "Suministro de programa informático de gestión documental para EUSKALDUNA JAUREGIA - PALACIO EUSKALDUNA, S.A.",
+   "link": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expgebizkaia2508532/es_doc/index.html",
+   "cpv": [
+    "48000000"
+   ],
+   "procedimiento": "Abierto simplificado",
+   "tipo_contrato": "Suministros",
+   "fuente": "agregadas",
+   "provincia": null,
+   "importe_sin_iva": 53000.0,
+   "importe_con_iva": null,
+   "valor_estimado": 53000.0,
+   "cierre_fecha": "2024-03-06",
+   "cierre_hora": "12:00:00",
+   "clasificacion": "INCLUIDA",
+   "motivo": "Sin revisar (inclusión por defecto). Revisar: primer anuncio (DOC_CN) del 2024-02-16: posible actualización, no publicación nueva; plazo del feed (2024-03-06) ya vencido",
+   "evidencia": "",
+   "criterio_cambia": [],
+   "extraccion": {
+    "expediente": "EUS2024_01",
+    "estado_extraccion": "pendiente de extracción",
+    "que_piden": {
+     "resumen": "Suministro de programa informático de gestión documental para EUSKALDUNA JAUREGIA - PALACIO EUSKALDUNA, S.A.",
+     "citas": []
+    },
+    "cuanto_pagan": {
+     "importe_sin_iva": 53000.0,
+     "importe_con_iva": null,
+     "valor_estimado": 53000.0,
+     "duracion": "18 meses",
+     "prorrogas": "No consta en pliegos",
+     "forma_pago": "No consta en pliegos",
+     "lotes": null,
+     "discrepancias_feed": null,
+     "citas": []
+    },
+    "baremo": {
+     "criterios": [],
+     "formula_precio": "No consta en pliegos",
+     "variables_formula": null,
+     "anormalidad": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "cierre": {
+     "fecha": "2024-03-06",
+     "hora": "12:00",
+     "lugar": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "encaje": null,
+    "notas": "Datos del feed CODICE; pendiente de leer los pliegos."
+   }
+  },
+  {
+   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20825528",
+   "expediente": "2026/CO_ASER/0119",
+   "organo": "Ayuntamiento de Vitoria-Gasteiz-Junta de Gobierno Local",
+   "titulo": "Asistencia técnica para la planificación, comunicación, gestión, desarrollo y evaluación de la programación de la Escuela Abierta de la Ciudadanía (HEI eskola).",
+   "link": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso755306/es_doc/index.html",
+   "cpv": [
+    "79951000"
+   ],
+   "procedimiento": "Abierto",
+   "tipo_contrato": "Servicios",
+   "fuente": "agregadas",
+   "provincia": null,
+   "importe_sin_iva": 48347.11,
+   "importe_con_iva": null,
+   "valor_estimado": 145041.33,
+   "cierre_fecha": "2026-11-23",
+   "cierre_hora": "14:00:00",
+   "clasificacion": "INCLUIDA",
+   "motivo": "Sin revisar (inclusión por defecto). Revisar: primer anuncio (DOC_CN) del 2026-11-02: posible actualización, no publicación nueva; plazo del feed (2026-11-23) ya vencido",
+   "evidencia": "",
+   "criterio_cambia": [
+    "valor_estimado"
+   ],
+   "extraccion": {
+    "expediente": "2026/CO_ASER/0119",
+    "estado_extraccion": "pendiente de extracción",
+    "que_piden": {
+     "resumen": "Asistencia técnica para la planificación, comunicación, gestión, desarrollo y evaluación de la programación de la Escuela Abierta de la Ciudadanía (HEI eskola).",
+     "citas": []
+    },
+    "cuanto_pagan": {
+     "importe_sin_iva": 48347.11,
+     "importe_con_iva": null,
+     "valor_estimado": 145041.33,
+     "duracion": "1 años",
+     "prorrogas": "No consta en pliegos",
+     "forma_pago": "No consta en pliegos",
+     "lotes": null,
+     "discrepancias_feed": null,
+     "citas": []
+    },
+    "baremo": {
+     "criterios": [],
+     "formula_precio": "No consta en pliegos",
+     "variables_formula": null,
+     "anormalidad": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "cierre": {
+     "fecha": "2026-11-23",
+     "hora": "14:00",
+     "lugar": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "encaje": null,
+    "notas": "Datos del feed CODICE; pendiente de leer los pliegos."
+   }
+  },
+  {
+   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/21038396",
+   "expediente": "ICGC-2027-12",
+   "organo": "Institut Cartogràfic i Geològic de Catalunya",
+   "titulo": "Aquest contracte té per objecte el servei de subscripcions de llicències i suport de Qumulo de l’Institut Cartogràfic i Geològic de Catalunya, que permeten gestionar l’emmagatzematge de grans volums d’informació no estructurada per a les cadenes de producció de l’ICGC a través d’una plataforma, d’acord amb les indicacions establerts en el plec de prescripcions tècniques.",
+   "link": "https://contractaciopublica.cat/ca/detall-publicacio/df1764fd-3aad-4cc4-b074-befe7e2f27eb/300954956",
+   "cpv": [
+    "72267100"
+   ],
+   "procedimiento": "Otros",
+   "tipo_contrato": "Servicios",
+   "fuente": "agregadas",
+   "provincia": null,
+   "importe_sin_iva": 40000.0,
+   "importe_con_iva": null,
+   "valor_estimado": 40000.0,
+   "cierre_fecha": "2026-12-09",
+   "cierre_hora": "13:00:00",
+   "clasificacion": "INCLUIDA",
+   "motivo": "Sin revisar (inclusión por defecto)",
+   "evidencia": "",
+   "criterio_cambia": [],
+   "extraccion": {
+    "expediente": "ICGC-2027-12",
+    "estado_extraccion": "pendiente de extracción",
+    "que_piden": {
+     "resumen": "Aquest contracte té per objecte el servei de subscripcions de llicències i suport de Qumulo de l’Institut Cartogràfic i Geològic de Catalunya, que permeten gestionar l’emmagatzematge de grans volums d’informació no estructurada per a les cadenes de producció de l’ICGC a través d’una plataforma, d’acord amb les indicacions establerts en el plec de prescripcions tècniques.",
+     "citas": []
+    },
+    "cuanto_pagan": {
+     "importe_sin_iva": 40000.0,
+     "importe_con_iva": null,
+     "valor_estimado": 40000.0,
+     "duracion": "2027-01-01 a 2027-12-31",
+     "prorrogas": "No consta en pliegos",
+     "forma_pago": "No consta en pliegos",
+     "lotes": null,
+     "discrepancias_feed": null,
+     "citas": []
+    },
+    "baremo": {
+     "criterios": [],
+     "formula_precio": "No consta en pliegos",
+     "variables_formula": null,
+     "anormalidad": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "cierre": {
+     "fecha": "2026-12-09",
+     "hora": "13:00",
+     "lugar": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "encaje": null,
+    "notas": "Datos del feed CODICE; pendiente de leer los pliegos."
+   }
+  },
+  {
+   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/21038449",
+   "expediente": "2026ZAUN0123",
+   "organo": "Ayuntamiento de Irun -Alcalde",
+   "titulo": "Realización de dos estudios de tráfico y movilidad en el municipio de Irún (por lotes)",
+   "link": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso767670/es_doc/index.html",
+   "cpv": [
+    "71311200"
+   ],
+   "procedimiento": "Abierto simplificado",
+   "tipo_contrato": "Servicios",
+   "fuente": "agregadas",
+   "provincia": null,
+   "importe_sin_iva": 35537.0,
+   "importe_con_iva": null,
+   "valor_estimado": 35537.0,
+   "cierre_fecha": "2026-12-16",
+   "cierre_hora": "14:00:00",
+   "clasificacion": "INCLUIDA",
+   "motivo": "Sin revisar (inclusión por defecto)",
+   "evidencia": "",
+   "criterio_cambia": [],
+   "extraccion": {
+    "expediente": "2026ZAUN0123",
+    "estado_extraccion": "pendiente de extracción",
+    "que_piden": {
+     "resumen": "Realización de dos estudios de tráfico y movilidad en el municipio de Irún (por lotes)",
+     "citas": []
+    },
+    "cuanto_pagan": {
+     "importe_sin_iva": 35537.0,
+     "importe_con_iva": null,
+     "valor_estimado": 35537.0,
+     "duracion": "3 meses",
+     "prorrogas": "No consta en pliegos",
+     "forma_pago": "No consta en pliegos",
+     "lotes": null,
+     "discrepancias_feed": null,
+     "citas": []
+    },
+    "baremo": {
+     "criterios": [],
+     "formula_precio": "No consta en pliegos",
+     "variables_formula": null,
+     "anormalidad": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "cierre": {
+     "fecha": "2026-12-16",
+     "hora": "14:00",
+     "lugar": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "encaje": null,
+    "notas": "Datos del feed CODICE; pendiente de leer los pliegos."
+   }
+  },
+  {
+   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20943905",
+   "expediente": "2026/CO_SSER/0093",
+   "organo": "Ayuntamiento de Vitoria-Gasteiz-Concejala-Delegada del Departamento de Deporte, Salud y Cooperación al desarrollo",
+   "titulo": "Servicio de organización y desarrollo de las actividades invernales para jóvenes 2027",
+   "link": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso755256/es_doc/index.html",
+   "cpv": [
+    "92620000"
+   ],
+   "procedimiento": "Otros",
+   "tipo_contrato": "Servicios",
+   "fuente": "agregadas",
+   "provincia": null,
+   "importe_sin_iva": 33909.84,
+   "importe_con_iva": null,
+   "valor_estimado": 33909.84,
+   "cierre_fecha": "2026-12-01",
+   "cierre_hora": "14:00:00",
+   "clasificacion": "INCLUIDA",
+   "motivo": "Sin revisar (inclusión por defecto). Revisar: primer anuncio (DOC_CN) del 2026-11-17: posible actualización, no publicación nueva",
+   "evidencia": "",
+   "criterio_cambia": [],
+   "extraccion": {
+    "expediente": "2026/CO_SSER/0093",
+    "estado_extraccion": "pendiente de extracción",
+    "que_piden": {
+     "resumen": "Servicio de organización y desarrollo de las actividades invernales para jóvenes 2027",
+     "citas": []
+    },
+    "cuanto_pagan": {
+     "importe_sin_iva": 33909.84,
+     "importe_con_iva": null,
+     "valor_estimado": 33909.84,
+     "duracion": "2027-01-01 a 2027-03-31",
+     "prorrogas": "No consta en pliegos",
+     "forma_pago": "No consta en pliegos",
+     "lotes": null,
+     "discrepancias_feed": null,
+     "citas": []
+    },
+    "baremo": {
+     "criterios": [],
+     "formula_precio": "No consta en pliegos",
+     "variables_formula": null,
+     "anormalidad": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "cierre": {
+     "fecha": "2026-12-01",
+     "hora": "14:00",
+     "lugar": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "encaje": null,
+    "notas": "Datos del feed CODICE; pendiente de leer los pliegos."
+   }
+  },
+  {
+   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/21038376",
+   "expediente": "CONTR 2026 0000145749",
+   "organo": "Agencia de Medio Ambiente y Agua de Andalucía",
+   "titulo": "serv soporte y mantenimiento de plataforma de formación moodle",
+   "link": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1040277",
+   "cpv": [
+    "48000000"
+   ],
+   "procedimiento": "Otros",
+   "tipo_contrato": "Servicios",
+   "fuente": "agregadas",
+   "provincia": null,
+   "importe_sin_iva": 31461.48,
+   "importe_con_iva": null,
+   "valor_estimado": 47192.22,
+   "cierre_fecha": "2026-12-17",
+   "cierre_hora": "12:00:00",
+   "clasificacion": "INCLUIDA",
+   "motivo": "Sin revisar (inclusión por defecto)",
+   "evidencia": "",
+   "criterio_cambia": [],
+   "extraccion": {
+    "expediente": "CONTR 2026 0000145749",
+    "estado_extraccion": "pendiente de extracción",
+    "que_piden": {
+     "resumen": "serv soporte y mantenimiento de plataforma de formación moodle",
+     "citas": []
+    },
+    "cuanto_pagan": {
+     "importe_sin_iva": 31461.48,
+     "importe_con_iva": null,
+     "valor_estimado": 47192.22,
+     "duracion": "12 meses",
+     "prorrogas": "No consta en pliegos",
+     "forma_pago": "No consta en pliegos",
+     "lotes": null,
+     "discrepancias_feed": null,
+     "citas": []
+    },
+    "baremo": {
+     "criterios": [],
+     "formula_precio": "No consta en pliegos",
+     "variables_formula": null,
+     "anormalidad": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "cierre": {
+     "fecha": "2026-12-17",
+     "hora": "12:00",
+     "lugar": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "encaje": null,
+    "notas": "Datos del feed CODICE; pendiente de leer los pliegos."
+   }
+  },
+  {
+   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/21038324",
+   "expediente": "26/113",
+   "organo": "Metro Bilbao, S.A.-Consejo de Administración",
+   "titulo": "Renovación de la suscripción del software Microsoft Open Value para la Plataforma Tecnológica Corporativa de Metro Bilbao",
+   "link": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso767713/es_doc/index.html",
+   "cpv": [
+    "72500000"
+   ],
+   "procedimiento": "Abierto",
+   "tipo_contrato": "Servicios",
+   "fuente": "agregadas",
+   "provincia": null,
+   "importe_sin_iva": 25000.0,
+   "importe_con_iva": null,
+   "valor_estimado": 25000.0,
+   "cierre_fecha": "2026-12-21",
+   "cierre_hora": "12:00:00",
+   "clasificacion": "INCLUIDA",
+   "motivo": "Sin revisar (inclusión por defecto)",
+   "evidencia": "",
+   "criterio_cambia": [],
+   "extraccion": {
+    "expediente": "26/113",
+    "estado_extraccion": "pendiente de extracción",
+    "que_piden": {
+     "resumen": "Renovación de la suscripción del software Microsoft Open Value para la Plataforma Tecnológica Corporativa de Metro Bilbao",
+     "citas": []
+    },
+    "cuanto_pagan": {
+     "importe_sin_iva": 25000.0,
+     "importe_con_iva": null,
+     "valor_estimado": 25000.0,
+     "duracion": "36 meses",
+     "prorrogas": "No consta en pliegos",
+     "forma_pago": "No consta en pliegos",
+     "lotes": null,
+     "discrepancias_feed": null,
+     "citas": []
+    },
+    "baremo": {
+     "criterios": [],
+     "formula_precio": "No consta en pliegos",
+     "variables_formula": null,
+     "anormalidad": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "cierre": {
+     "fecha": "2026-12-21",
+     "hora": "12:00",
+     "lugar": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "encaje": null,
+    "notas": "Datos del feed CODICE; pendiente de leer los pliegos."
+   }
+  },
+  {
+   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/21038550",
+   "expediente": "2375/2026",
+   "organo": "Consell Comarcal del Berguedà",
+   "titulo": "L'objecte del contracte és la prestació del servei de transport necessari per al desenvolupament del programa Esport Blanc Escolar 2027 a la comarca del Berguedà, consistent en el transport dels alumnes de 3r i 4t d'educació primària dels centres educatius concertats participants des dels punts d'origen establerts fins a les estacions d'esquí de Lles, Aransa, Tuixent-La Vansa i La Molina, així com el seu retorn als respectius punts d'origen un cop finalitzada l'activitat.",
+   "link": "https://contractaciopublica.cat/ca/detall-publicacio/e5d2929d-0147-4e3a-9ea7-ede4fbc6bd2f/300952203",
+   "cpv": [
+    "60130000"
+   ],
+   "procedimiento": "Otros",
+   "tipo_contrato": "Concesión de servicios",
+   "fuente": "agregadas",
+   "provincia": null,
+   "importe_sin_iva": 18923.42,
+   "importe_con_iva": null,
+   "valor_estimado": 18923.42,
+   "cierre_fecha": "2026-12-16",
+   "cierre_hora": "00:00:00",
+   "clasificacion": "INCLUIDA",
+   "motivo": "Sin revisar (inclusión por defecto)",
+   "evidencia": "",
+   "criterio_cambia": [],
+   "extraccion": {
+    "expediente": "2375/2026",
+    "estado_extraccion": "pendiente de extracción",
+    "que_piden": {
+     "resumen": "L'objecte del contracte és la prestació del servei de transport necessari per al desenvolupament del programa Esport Blanc Escolar 2027 a la comarca del Berguedà, consistent en el transport dels alumnes de 3r i 4t d'educació primària dels centres educatius concertats participants des dels punts d'origen establerts fins a les estacions d'esquí de Lles, Aransa, Tuixent-La Vansa i La Molina, així com el seu retorn als respectius punts d'origen un cop finalitzada l'activitat.",
+     "citas": []
+    },
+    "cuanto_pagan": {
+     "importe_sin_iva": 18923.42,
+     "importe_con_iva": null,
+     "valor_estimado": 18923.42,
+     "duracion": "2027-01-14 a 2027-03-12",
+     "prorrogas": "No consta en pliegos",
+     "forma_pago": "No consta en pliegos",
+     "lotes": null,
+     "discrepancias_feed": null,
+     "citas": []
+    },
+    "baremo": {
+     "criterios": [],
+     "formula_precio": "No consta en pliegos",
+     "variables_formula": null,
+     "anormalidad": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "cierre": {
+     "fecha": "2026-12-16",
+     "hora": "00:00",
+     "lugar": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "encaje": null,
+    "notas": "Datos del feed CODICE; pendiente de leer los pliegos."
+   }
+  },
+  {
+   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20963088",
+   "expediente": "03LHK/03S/2027",
+   "organo": "Gobierno Vasco-Secretaría General de Acción Exterior y Euskadi Global",
+   "titulo": "Gestión y alimentación de la web de la Red Vasca de Información Europea, REVIE",
+   "link": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso753392/es_doc/index.html",
+   "cpv": [
+    "72400000"
+   ],
+   "procedimiento": "Otros",
+   "tipo_contrato": "Servicios",
+   "fuente": "agregadas",
+   "provincia": null,
+   "importe_sin_iva": 17355.38,
+   "importe_con_iva": null,
+   "valor_estimado": 34710.76,
+   "cierre_fecha": "2026-12-01",
+   "cierre_hora": "09:30:00",
+   "clasificacion": "INCLUIDA",
+   "motivo": "Sin revisar (inclusión por defecto). Revisar: primer anuncio (DOC_CN) del 2026-11-19: posible actualización, no publicación nueva",
+   "evidencia": "",
+   "criterio_cambia": [],
+   "extraccion": {
+    "expediente": "03LHK/03S/2027",
+    "estado_extraccion": "pendiente de extracción",
+    "que_piden": {
+     "resumen": "Gestión y alimentación de la web de la Red Vasca de Información Europea, REVIE",
+     "citas": []
+    },
+    "cuanto_pagan": {
+     "importe_sin_iva": 17355.38,
+     "importe_con_iva": null,
+     "valor_estimado": 34710.76,
+     "duracion": "2027-01-01 a 2027-12-31",
+     "prorrogas": "No consta en pliegos",
+     "forma_pago": "No consta en pliegos",
+     "lotes": null,
+     "discrepancias_feed": null,
+     "citas": []
+    },
+    "baremo": {
+     "criterios": [],
+     "formula_precio": "No consta en pliegos",
+     "variables_formula": null,
+     "anormalidad": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "cierre": {
+     "fecha": "2026-12-01",
+     "hora": "09:30",
+     "lugar": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "encaje": null,
+    "notas": "Datos del feed CODICE; pendiente de leer los pliegos."
+   }
+  },
+  {
+   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20858274",
+   "expediente": "EJIE-2026-143",
+   "organo": "EJIE, S.A. - Sociedad Informática del Gobierno Vasco-Director General, Presidente, Vicepresidente del Consejo de Administración o Consejo de Administraci",
+   "titulo": "Servicios FISCALICEX para Tribunal Vasco de Cuentas Públicas (TVCP)",
+   "link": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso758202/es_doc/index.html",
+   "cpv": [
+    "72600000"
+   ],
+   "procedimiento": "Abierto simplificado",
+   "tipo_contrato": "Servicios",
+   "fuente": "agregadas",
+   "provincia": null,
+   "importe_sin_iva": 16000.0,
+   "importe_con_iva": null,
+   "valor_estimado": 16000.0,
+   "cierre_fecha": "2026-11-23",
+   "cierre_hora": "10:00:00",
+   "clasificacion": "INCLUIDA",
+   "motivo": "Sin revisar (inclusión por defecto). Revisar: primer anuncio (DOC_CN) del 2026-11-06: posible actualización, no publicación nueva; plazo del feed (2026-11-23) ya vencido",
+   "evidencia": "",
+   "criterio_cambia": [],
+   "extraccion": {
+    "expediente": "EJIE-2026-143",
+    "estado_extraccion": "pendiente de extracción",
+    "que_piden": {
+     "resumen": "Servicios FISCALICEX para Tribunal Vasco de Cuentas Públicas (TVCP)",
+     "citas": []
+    },
+    "cuanto_pagan": {
+     "importe_sin_iva": 16000.0,
+     "importe_con_iva": null,
+     "valor_estimado": 16000.0,
+     "duracion": "12 meses",
+     "prorrogas": "No consta en pliegos",
+     "forma_pago": "No consta en pliegos",
+     "lotes": null,
+     "discrepancias_feed": null,
+     "citas": []
+    },
+    "baremo": {
+     "criterios": [],
+     "formula_precio": "No consta en pliegos",
+     "variables_formula": null,
+     "anormalidad": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "cierre": {
+     "fecha": "2026-11-23",
+     "hora": "10:00",
+     "lugar": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "encaje": null,
+    "notas": "Datos del feed CODICE; pendiente de leer los pliegos."
+   }
+  },
+  {
+   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/21038479",
+   "expediente": "2025-07",
+   "organo": "Fundació Parc Científic de Barcelona",
+   "titulo": "L’objecte del contracte és la prestació del servei de traducció a l’anglès dels continguts elaborats per la Fundació Parc Científic de Barcelona en el desenvolupament de la seva activitat comunicativa, incloent-hi, entre d’altres, la memòria anual d’activitats, les notes de premsa, les notícies, els butlletins d’informació setmanals i qualsevol altra documentació de caràcter corporatiu. El contracte inclou igualment la revisió lingüística de documents jurídics redactats en anglès.",
+   "link": "https://contractaciopublica.cat/ca/detall-publicacio/0aae5cc2-4b8c-4b19-89d8-14852c6165b1/300956637",
+   "cpv": [
+    "79530000"
+   ],
+   "procedimiento": "Otros",
+   "tipo_contrato": "Servicios",
+   "fuente": "agregadas",
+   "provincia": null,
+   "importe_sin_iva": 5500.0,
+   "importe_con_iva": null,
+   "valor_estimado": 16500.0,
+   "cierre_fecha": "2026-12-17",
+   "cierre_hora": "23:59:59",
+   "clasificacion": "INCLUIDA",
+   "motivo": "Sin revisar (inclusión por defecto)",
+   "evidencia": "",
+   "criterio_cambia": [],
+   "extraccion": {
+    "expediente": "2025-07",
+    "estado_extraccion": "pendiente de extracción",
+    "que_piden": {
+     "resumen": "L’objecte del contracte és la prestació del servei de traducció a l’anglès dels continguts elaborats per la Fundació Parc Científic de Barcelona en el desenvolupament de la seva activitat comunicativa, incloent-hi, entre d’altres, la memòria anual d’activitats, les notes de premsa, les notícies, els butlletins d’informació setmanals i qualsevol altra documentació de caràcter corporatiu. El contracte inclou igualment la revisió lingüística de documents jurídics redactats en anglès.",
+     "citas": []
+    },
+    "cuanto_pagan": {
+     "importe_sin_iva": 5500.0,
+     "importe_con_iva": null,
+     "valor_estimado": 16500.0,
+     "duracion": "1 años",
+     "prorrogas": "No consta en pliegos",
+     "forma_pago": "No consta en pliegos",
+     "lotes": null,
+     "discrepancias_feed": null,
+     "citas": []
+    },
+    "baremo": {
+     "criterios": [],
+     "formula_precio": "No consta en pliegos",
+     "variables_formula": null,
+     "anormalidad": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "cierre": {
+     "fecha": "2026-12-17",
+     "hora": "23:59",
+     "lugar": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "encaje": null,
+    "notas": "Datos del feed CODICE; pendiente de leer los pliegos."
+   }
+  },
+  {
+   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20881411",
+   "expediente": "2026/584 MANTENIMIENTO WEB",
+   "organo": "Ayuntamiento de Erriberagoitia/Ribera Alta-Pleno",
+   "titulo": "Contrato de servicios para la actualización y mantenimiento de la página Web del Ayuntamiento de Ribera Alta",
+   "link": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso758249/es_doc/index.html",
+   "cpv": [
+    "72413000"
+   ],
+   "procedimiento": "Abierto simplificado",
+   "tipo_contrato": "Servicios",
+   "fuente": "agregadas",
+   "provincia": null,
+   "importe_sin_iva": 4132.23,
+   "importe_con_iva": null,
+   "valor_estimado": 16528.92,
+   "cierre_fecha": "2026-12-01",
+   "cierre_hora": "14:00:00",
+   "clasificacion": "INCLUIDA",
+   "motivo": "Sin revisar (inclusión por defecto). Revisar: primer anuncio (DOC_CN) del 2026-11-10: posible actualización, no publicación nueva",
+   "evidencia": "",
+   "criterio_cambia": [],
+   "extraccion": {
+    "expediente": "2026/584 MANTENIMIENTO WEB",
+    "estado_extraccion": "pendiente de extracción",
+    "que_piden": {
+     "resumen": "Contrato de servicios para la actualización y mantenimiento de la página Web del Ayuntamiento de Ribera Alta",
+     "citas": []
+    },
+    "cuanto_pagan": {
+     "importe_sin_iva": 4132.23,
+     "importe_con_iva": null,
+     "valor_estimado": 16528.92,
+     "duracion": "2 años",
+     "prorrogas": "No consta en pliegos",
+     "forma_pago": "No consta en pliegos",
+     "lotes": null,
+     "discrepancias_feed": null,
+     "citas": []
+    },
+    "baremo": {
+     "criterios": [],
+     "formula_precio": "No consta en pliegos",
+     "variables_formula": null,
+     "anormalidad": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "cierre": {
+     "fecha": "2026-12-01",
+     "hora": "14:00",
+     "lugar": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "encaje": null,
+    "notas": "Datos del feed CODICE; pendiente de leer los pliegos."
+   }
+  },
+  {
+   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/21038475",
+   "expediente": "X2026000011 (PMER/SE/002/2026)",
+   "organo": "Promoció i Desenvolupament de Roses, SL",
+   "titulo": "L’objecte del contracte és la prestació del servei de suport tècnic en matèria econòmica, assessorament, supervisió comptable i pressupostària a MP Promoció i Desenvolupament de Roses, SL (PRODER), empresa municipal gestora de la Piscina Municipal de Roses.\nEl servei té com a finalitat donar suport especialitzat a la direcció i la gestió administrativa i comptable en la revisió de la informació econòmica, la supervisió del pressupost, el tancament anual, el compliment de les obligacions mercantils i fiscals i les obligacions d'informació econòmica davant la Intervenció de l'Ajuntament de Roses.",
+   "link": "https://contractaciopublica.cat/ca/detall-publicacio/698bfc5d-616e-4999-8f06-93c6bec8d645/300950372",
+   "cpv": [
+    "79412000",
+    "79200000"
+   ],
+   "procedimiento": "Abierto",
+   "tipo_contrato": "Servicios",
+   "fuente": "agregadas",
+   "provincia": null,
+   "importe_sin_iva": 3279.15,
+   "importe_con_iva": null,
+   "valor_estimado": 7869.96,
+   "cierre_fecha": "2026-12-17",
+   "cierre_hora": "14:00:00",
+   "clasificacion": "INCLUIDA",
+   "motivo": "Sin revisar (inclusión por defecto)",
+   "evidencia": "",
+   "criterio_cambia": [],
+   "extraccion": {
+    "expediente": "X2026000011 (PMER/SE/002/2026)",
+    "estado_extraccion": "pendiente de extracción",
+    "que_piden": {
+     "resumen": "L’objecte del contracte és la prestació del servei de suport tècnic en matèria econòmica, assessorament, supervisió comptable i pressupostària a MP Promoció i Desenvolupament de Roses, SL (PRODER), empresa municipal gestora de la Piscina Municipal de Roses.\nEl servei té com a finalitat donar suport especialitzat a la direcció i la gestió administrativa i comptable en la revisió de la informació econòmica, la supervisió del pressupost, el tancament anual, el compliment de les obligacions mercantils i fiscals i les obligacions d'informació econòmica davant la Intervenció de l'Ajuntament de Roses.",
+     "citas": []
+    },
+    "cuanto_pagan": {
+     "importe_sin_iva": 3279.15,
+     "importe_con_iva": null,
+     "valor_estimado": 7869.96,
+     "duracion": "1 años",
+     "prorrogas": "No consta en pliegos",
+     "forma_pago": "No consta en pliegos",
+     "lotes": null,
+     "discrepancias_feed": null,
+     "citas": []
+    },
+    "baremo": {
+     "criterios": [],
+     "formula_precio": "No consta en pliegos",
+     "variables_formula": null,
+     "anormalidad": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "cierre": {
+     "fecha": "2026-12-17",
+     "hora": "14:00",
+     "lugar": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "encaje": null,
+    "notas": "Datos del feed CODICE; pendiente de leer los pliegos."
+   }
+  }
+ ],
+ "excluidas": [],
+ "sobre_umbral": 23
+}

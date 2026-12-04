@@ -1,0 +1,547 @@
+{
+ "fecha": "2026-12-02",
+ "embudo": [
+  {
+   "paso": "Entradas descargadas (todas las versiones, ambos feeds)",
+   "n": 4121
+  },
+  {
+   "paso": "Licitaciones únicas (deduplicado por id)",
+   "n": 3754
+  },
+  {
+   "paso": "Publicadas ese día (primer DOC_CN en perfil)",
+   "n": 148
+  },
+  {
+   "paso": "Casos límite de fecha (DOC_CN repetido o solo PIN) revisados",
+   "n": 173
+  },
+  {
+   "paso": "Temática web/software/IA (CPV 72/48 o palabras clave)",
+   "n": 34
+  },
+  {
+   "paso": "Con importe sin IVA < 70.000 € (candidatas revisadas)",
+   "n": 8
+  },
+  {
+   "paso": "INCLUIDAS tras revisión manual con evidencia",
+   "n": 8
+  }
+ ],
+ "resumen": "El 2026-12-02 se publicaron **8 licitaciones** de desarrollo web, software o IA con presupuesto base de licitación inferior a 70.000 € sin IVA, por un total de 193.359,79 € sin IVA. Por origen: 0 de perfiles de PLACSP y 8 de plataformas autonómicas agregadas. El primer cierre es el 2026-12-02. De 8 candidatas, **8 están sin revisar** y se incluyen por defecto (ejecución automática: pueden contener falsos positivos), 0 excluidas con evidencia y 26 temáticas quedaron fuera por importe. Extracción pendiente en: LSL-2027-55, CSI-2027-19, 13072/2026, 2026/584 MANTENIMIENTO WEB, 03LHK/03S/2027, Eustat_Expte_7_2027_Limpieza, AZZ 41-26, 1195 CMQ. Encaje con Impulsax: pendiente 8 (LSL-2027-55, CSI-2027-19, 13072/2026, 2026/584 MANTENIMIENTO WEB, 03LHK/03S/2027, Eustat_Expte_7_2027_Limpieza, AZZ 41-26, 1195 CMQ).",
+ "metodologia": {
+  "Fuentes": {
+   "Feed PLACSP (perfiles)": "Sindicación 643, licitacionesPerfilesContratanteCompleto3: ZIP mensual (y siguiente, parcial) + feed vivo como respaldo. Cabecera Accept: application/atom+xml y User-Agent de navegador (sin ello el WAF devuelve 'Request Rejected').",
+   "Feed plataformas autonómicas": "Sindicación 1044, PlataformasAgregadasSinMenores (Cataluña, Euskadi, Madrid, Andalucía, Galicia, Navarra, La Rioja…).",
+   "Contratos menores": "No se mezclan: la sindicación 1143 queda fuera y en 643/1044 se descarta el procedimiento 6.",
+   "TED/DOUE": "No aplica: por debajo de 70.000 € no hay obligación de publicar en el DOUE (los umbrales armonizados son muy superiores), salvo que el valor estimado con prórrogas supere el umbral (caso de 006_26001719, que por eso se anuncia también en el DOUE). Todo contrato del sector público español sale en PLACSP o en su plataforma autonómica, agregada en 1044.",
+   "Caché": "data/raw/ (ZIPs y páginas .atom). Descargas secuenciales con pausa; no se repite lo ya descargado."
+  },
+  "Reglas": {
+   "Fecha de publicación": "Primer DOC_CN del medio 'Perfil del contratante' (si no hay, el primer DOC_CN). Un DOC_CN repetido ese día (las autonómicas lo reemiten al actualizar) no cuenta como publicación nueva; esos casos límite se revisaron uno a uno.",
+   "Deduplicación": "Por <id> de entrada, con la versión de <updated> más reciente (se conserva también la primera).",
+   "Temática": "CPV 72* o 48*, o palabras clave en título, descripción y lotes (castellano, catalán, gallego y euskera). Después, revisión manual de cada candidata con evidencia: config/decisiones.json.",
+   "Importe": "Presupuesto base de licitación sin IVA < 70.000 €. Si otro criterio (con IVA o valor estimado) cambiaría el resultado, se indica en la columna de notas.",
+   "Clasificación": "Solo INCLUIDA o EXCLUIDA. Ante duda razonable, se incluye.",
+   "Extracción": "Texto de los PDF con PyMuPDF y marcas de página. Los 4 bloques se validan con pydantic (src/extract_pliegos.py) según prompts/extraccion_pliego.md. Sin dato: 'No consta en pliegos'.",
+   "Cruces": "Baremo frente a AwardingCriteria y cierre frente a TenderSubmissionDeadlinePeriod del feed, anotados en cada licitación."
+  },
+  "Cobertura": {
+   "Contraste con el buscador web": "No se contrastó (no hay listado del buscador web guardado).",
+   "Última actualización vista en el feed placsp": "2026-11-30T20:07:41.554+01:00 (NO cubre el día completo: se reprocesará)",
+   "Última actualización vista en el feed agregadas": "2026-12-03T18:41:56.664+01:00"
+  }
+ },
+ "cobertura": {},
+ "incluidas": [
+  {
+   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/21048304",
+   "expediente": "13072/2026",
+   "organo": "Ajuntament de la Garriga",
+   "titulo": "Contractació per la implantació, parametrització i manteniment de'un programari per a la gestió de nòmines i seguretat social, amb portal de l'empleat, allotjament en modalitat SaaS, migració de dades, formació i suport a l'Ajuntament de la Garriga.",
+   "link": "https://contractaciopublica.cat/ca/detall-publicacio/1b5254b8-7f7e-4240-b973-147c3655f740/300958016",
+   "cpv": [
+    "72265000",
+    "72910000",
+    "48000000",
+    "72263000",
+    "72415000"
+   ],
+   "procedimiento": "Abierto simplificado",
+   "tipo_contrato": "Servicios",
+   "fuente": "agregadas",
+   "provincia": null,
+   "importe_sin_iva": 66115.71,
+   "importe_con_iva": null,
+   "valor_estimado": 96694.22,
+   "cierre_fecha": "2026-12-17",
+   "cierre_hora": "23:59:59",
+   "clasificacion": "INCLUIDA",
+   "motivo": "Sin revisar (inclusión por defecto)",
+   "evidencia": "",
+   "criterio_cambia": [
+    "valor_estimado"
+   ],
+   "extraccion": {
+    "expediente": "13072/2026",
+    "estado_extraccion": "pendiente de extracción",
+    "que_piden": {
+     "resumen": "Contractació per la implantació, parametrització i manteniment de'un programari per a la gestió de nòmines i seguretat social, amb portal de l'empleat, allotjament en modalitat SaaS, migració de dades, formació i suport a l'Ajuntament de la Garriga.",
+     "citas": []
+    },
+    "cuanto_pagan": {
+     "importe_sin_iva": 66115.71,
+     "importe_con_iva": null,
+     "valor_estimado": 96694.22,
+     "duracion": "2 años",
+     "prorrogas": "No consta en pliegos",
+     "forma_pago": "No consta en pliegos",
+     "lotes": null,
+     "discrepancias_feed": null,
+     "citas": []
+    },
+    "baremo": {
+     "criterios": [],
+     "formula_precio": "No consta en pliegos",
+     "variables_formula": null,
+     "anormalidad": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "cierre": {
+     "fecha": "2026-12-17",
+     "hora": "23:59",
+     "lugar": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "encaje": null,
+    "notas": "Datos del feed CODICE; pendiente de leer los pliegos."
+   }
+  },
+  {
+   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20904456",
+   "expediente": "AZZ 41-26",
+   "organo": "Abanto-Zierbena Zerbitzuak, S.L.-Consejo de Administración",
+   "titulo": "Servicios de Empleo y Formación de la Agencia de Desarrollo Local de Abanto Zierbena.",
+   "link": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso762240/es_doc/index.html",
+   "cpv": [
+    "79611000"
+   ],
+   "procedimiento": "Abierto",
+   "tipo_contrato": "Servicios",
+   "fuente": "agregadas",
+   "provincia": null,
+   "importe_sin_iva": 63973.7,
+   "importe_con_iva": null,
+   "valor_estimado": 127947.39,
+   "cierre_fecha": "2026-11-28",
+   "cierre_hora": "13:00:00",
+   "clasificacion": "INCLUIDA",
+   "motivo": "Sin revisar (inclusión por defecto). Revisar: primer anuncio (DOC_CN) del 2026-11-14: posible actualización, no publicación nueva; plazo del feed (2026-11-28) ya vencido",
+   "evidencia": "",
+   "criterio_cambia": [
+    "valor_estimado"
+   ],
+   "extraccion": {
+    "expediente": "AZZ 41-26",
+    "estado_extraccion": "pendiente de extracción",
+    "que_piden": {
+     "resumen": "Servicios de Empleo y Formación de la Agencia de Desarrollo Local de Abanto Zierbena.",
+     "citas": []
+    },
+    "cuanto_pagan": {
+     "importe_sin_iva": 63973.7,
+     "importe_con_iva": null,
+     "valor_estimado": 127947.39,
+     "duracion": "1 años",
+     "prorrogas": "No consta en pliegos",
+     "forma_pago": "No consta en pliegos",
+     "lotes": null,
+     "discrepancias_feed": null,
+     "citas": []
+    },
+    "baremo": {
+     "criterios": [],
+     "formula_precio": "No consta en pliegos",
+     "variables_formula": null,
+     "anormalidad": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "cierre": {
+     "fecha": "2026-11-28",
+     "hora": "13:00",
+     "lugar": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "encaje": null,
+    "notas": "Datos del feed CODICE; pendiente de leer los pliegos."
+   }
+  },
+  {
+   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20935694",
+   "expediente": "Eustat_Expte_7_2027_Limpieza",
+   "organo": "Gobierno Vasco-Director/a general del Instituto Vasco de Estadística-EUSTAT",
+   "titulo": "Contratación del servicio de limpieza del local de Eustat para el desarrollo de la función estadística oficial en el Territorio Histórico de Gipuzkoa",
+   "link": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso764059/es_doc/index.html",
+   "cpv": [
+    "90910000"
+   ],
+   "procedimiento": "Otros",
+   "tipo_contrato": "Servicios",
+   "fuente": "agregadas",
+   "provincia": null,
+   "importe_sin_iva": 22282.77,
+   "importe_con_iva": null,
+   "valor_estimado": 22282.77,
+   "cierre_fecha": "2026-12-02",
+   "cierre_hora": "14:00:00",
+   "clasificacion": "INCLUIDA",
+   "motivo": "Sin revisar (inclusión por defecto). Revisar: primer anuncio (DOC_CN) del 2026-11-17: posible actualización, no publicación nueva",
+   "evidencia": "",
+   "criterio_cambia": [],
+   "extraccion": {
+    "expediente": "Eustat_Expte_7_2027_Limpieza",
+    "estado_extraccion": "pendiente de extracción",
+    "que_piden": {
+     "resumen": "Contratación del servicio de limpieza del local de Eustat para el desarrollo de la función estadística oficial en el Territorio Histórico de Gipuzkoa",
+     "citas": []
+    },
+    "cuanto_pagan": {
+     "importe_sin_iva": 22282.77,
+     "importe_con_iva": null,
+     "valor_estimado": 22282.77,
+     "duracion": "1 años",
+     "prorrogas": "No consta en pliegos",
+     "forma_pago": "No consta en pliegos",
+     "lotes": null,
+     "discrepancias_feed": null,
+     "citas": []
+    },
+    "baremo": {
+     "criterios": [],
+     "formula_precio": "No consta en pliegos",
+     "variables_formula": null,
+     "anormalidad": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "cierre": {
+     "fecha": "2026-12-02",
+     "hora": "14:00",
+     "lugar": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "encaje": null,
+    "notas": "Datos del feed CODICE; pendiente de leer los pliegos."
+   }
+  },
+  {
+   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20963088",
+   "expediente": "03LHK/03S/2027",
+   "organo": "Gobierno Vasco-Secretaría General de Acción Exterior y Euskadi Global",
+   "titulo": "Gestión y alimentación de la web de la Red Vasca de Información Europea, REVIE",
+   "link": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso753392/es_doc/index.html",
+   "cpv": [
+    "72400000"
+   ],
+   "procedimiento": "Otros",
+   "tipo_contrato": "Servicios",
+   "fuente": "agregadas",
+   "provincia": null,
+   "importe_sin_iva": 17355.38,
+   "importe_con_iva": null,
+   "valor_estimado": 34710.76,
+   "cierre_fecha": "2026-12-01",
+   "cierre_hora": "09:30:00",
+   "clasificacion": "INCLUIDA",
+   "motivo": "Sin revisar (inclusión por defecto). Revisar: primer anuncio (DOC_CN) del 2026-11-19: posible actualización, no publicación nueva; plazo del feed (2026-12-01) ya vencido",
+   "evidencia": "",
+   "criterio_cambia": [],
+   "extraccion": {
+    "expediente": "03LHK/03S/2027",
+    "estado_extraccion": "pendiente de extracción",
+    "que_piden": {
+     "resumen": "Gestión y alimentación de la web de la Red Vasca de Información Europea, REVIE",
+     "citas": []
+    },
+    "cuanto_pagan": {
+     "importe_sin_iva": 17355.38,
+     "importe_con_iva": null,
+     "valor_estimado": 34710.76,
+     "duracion": "2027-01-01 a 2027-12-31",
+     "prorrogas": "No consta en pliegos",
+     "forma_pago": "No consta en pliegos",
+     "lotes": null,
+     "discrepancias_feed": null,
+     "citas": []
+    },
+    "baremo": {
+     "criterios": [],
+     "formula_precio": "No consta en pliegos",
+     "variables_formula": null,
+     "anormalidad": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "cierre": {
+     "fecha": "2026-12-01",
+     "hora": "09:30",
+     "lugar": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "encaje": null,
+    "notas": "Datos del feed CODICE; pendiente de leer los pliegos."
+   }
+  },
+  {
+   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/21048177",
+   "expediente": "LSL-2027-55",
+   "organo": "Logaritme, Serveis Logístics, AIE",
+   "titulo": "Servei de manteniment preventiu programat i correctiu dels equips servidors i del programari dels CPD de Logaritme",
+   "link": "https://contractaciopublica.cat/ca/detall-publicacio/d1fe3674-efea-4474-84f4-7f60df58f62d/300959101",
+   "cpv": [
+    "50000000"
+   ],
+   "procedimiento": "Otros",
+   "tipo_contrato": "Servicios",
+   "fuente": "agregadas",
+   "provincia": null,
+   "importe_sin_iva": 11600.0,
+   "importe_con_iva": null,
+   "valor_estimado": 23780.0,
+   "cierre_fecha": "2026-12-21",
+   "cierre_hora": "14:00:00",
+   "clasificacion": "INCLUIDA",
+   "motivo": "Sin revisar (inclusión por defecto)",
+   "evidencia": "",
+   "criterio_cambia": [],
+   "extraccion": {
+    "expediente": "LSL-2027-55",
+    "estado_extraccion": "pendiente de extracción",
+    "que_piden": {
+     "resumen": "Servei de manteniment preventiu programat i correctiu dels equips servidors i del programari dels CPD de Logaritme",
+     "citas": []
+    },
+    "cuanto_pagan": {
+     "importe_sin_iva": 11600.0,
+     "importe_con_iva": null,
+     "valor_estimado": 23780.0,
+     "duracion": "1 años",
+     "prorrogas": "No consta en pliegos",
+     "forma_pago": "No consta en pliegos",
+     "lotes": null,
+     "discrepancias_feed": null,
+     "citas": []
+    },
+    "baremo": {
+     "criterios": [],
+     "formula_precio": "No consta en pliegos",
+     "variables_formula": null,
+     "anormalidad": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "cierre": {
+     "fecha": "2026-12-21",
+     "hora": "14:00",
+     "lugar": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "encaje": null,
+    "notas": "Datos del feed CODICE; pendiente de leer los pliegos."
+   }
+  },
+  {
+   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/21048233",
+   "expediente": "CSI-2027-19",
+   "organo": "Consorci Sanitari Integral",
+   "titulo": "Servei SAAS per l'ús il·limitat de la plataforma i noves versions i millores del producte software OPINAT, del Consorci Sanitari Integral",
+   "link": "https://contractaciopublica.cat/ca/detall-publicacio/d7fea0d9-e5b8-442c-b33e-201f574fb325/300956180",
+   "cpv": [
+    "72267000"
+   ],
+   "procedimiento": "Otros",
+   "tipo_contrato": "Servicios",
+   "fuente": "agregadas",
+   "provincia": null,
+   "importe_sin_iva": 7900.0,
+   "importe_con_iva": null,
+   "valor_estimado": 7900.0,
+   "cierre_fecha": "2026-12-17",
+   "cierre_hora": "14:00:00",
+   "clasificacion": "INCLUIDA",
+   "motivo": "Sin revisar (inclusión por defecto)",
+   "evidencia": "",
+   "criterio_cambia": [],
+   "extraccion": {
+    "expediente": "CSI-2027-19",
+    "estado_extraccion": "pendiente de extracción",
+    "que_piden": {
+     "resumen": "Servei SAAS per l'ús il·limitat de la plataforma i noves versions i millores del producte software OPINAT, del Consorci Sanitari Integral",
+     "citas": []
+    },
+    "cuanto_pagan": {
+     "importe_sin_iva": 7900.0,
+     "importe_con_iva": null,
+     "valor_estimado": 7900.0,
+     "duracion": "2027-01-01 a 2027-12-31",
+     "prorrogas": "No consta en pliegos",
+     "forma_pago": "No consta en pliegos",
+     "lotes": null,
+     "discrepancias_feed": null,
+     "citas": []
+    },
+    "baremo": {
+     "criterios": [],
+     "formula_precio": "No consta en pliegos",
+     "variables_formula": null,
+     "anormalidad": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "cierre": {
+     "fecha": "2026-12-17",
+     "hora": "14:00",
+     "lugar": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "encaje": null,
+    "notas": "Datos del feed CODICE; pendiente de leer los pliegos."
+   }
+  },
+  {
+   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20881411",
+   "expediente": "2026/584 MANTENIMIENTO WEB",
+   "organo": "Ayuntamiento de Erriberagoitia/Ribera Alta-Pleno",
+   "titulo": "Contrato de servicios para la actualización y mantenimiento de la página Web del Ayuntamiento de Ribera Alta",
+   "link": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso758249/es_doc/index.html",
+   "cpv": [
+    "72413000"
+   ],
+   "procedimiento": "Abierto simplificado",
+   "tipo_contrato": "Servicios",
+   "fuente": "agregadas",
+   "provincia": null,
+   "importe_sin_iva": 4132.23,
+   "importe_con_iva": null,
+   "valor_estimado": 16528.92,
+   "cierre_fecha": "2026-12-01",
+   "cierre_hora": "14:00:00",
+   "clasificacion": "INCLUIDA",
+   "motivo": "Sin revisar (inclusión por defecto). Revisar: primer anuncio (DOC_CN) del 2026-11-10: posible actualización, no publicación nueva; plazo del feed (2026-12-01) ya vencido",
+   "evidencia": "",
+   "criterio_cambia": [],
+   "extraccion": {
+    "expediente": "2026/584 MANTENIMIENTO WEB",
+    "estado_extraccion": "pendiente de extracción",
+    "que_piden": {
+     "resumen": "Contrato de servicios para la actualización y mantenimiento de la página Web del Ayuntamiento de Ribera Alta",
+     "citas": []
+    },
+    "cuanto_pagan": {
+     "importe_sin_iva": 4132.23,
+     "importe_con_iva": null,
+     "valor_estimado": 16528.92,
+     "duracion": "2 años",
+     "prorrogas": "No consta en pliegos",
+     "forma_pago": "No consta en pliegos",
+     "lotes": null,
+     "discrepancias_feed": null,
+     "citas": []
+    },
+    "baremo": {
+     "criterios": [],
+     "formula_precio": "No consta en pliegos",
+     "variables_formula": null,
+     "anormalidad": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "cierre": {
+     "fecha": "2026-12-01",
+     "hora": "14:00",
+     "lugar": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "encaje": null,
+    "notas": "Datos del feed CODICE; pendiente de leer los pliegos."
+   }
+  },
+  {
+   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/21048402",
+   "expediente": "1195 CMQ",
+   "organo": "CENTRE MQ REUS, SA",
+   "titulo": "El objeto es la adquisición e implantación de un software integral con HIS, RIS y PACS, incluyendo los mantenimientos posteriores y las prestaciones necesarias para asegurar su funcionamiento durante la vigencia contractual.",
+   "link": "https://contractaciopublica.cat/ca/detall-publicacio/9503d063-d9c2-47e9-9309-0a11ac617e1d/300956587",
+   "cpv": [
+    "48329000",
+    "72263000",
+    "72267000",
+    "48180000"
+   ],
+   "procedimiento": "Abierto",
+   "tipo_contrato": "Suministros",
+   "fuente": "agregadas",
+   "provincia": null,
+   "importe_sin_iva": 0.0,
+   "importe_con_iva": null,
+   "valor_estimado": 429063.71,
+   "cierre_fecha": null,
+   "cierre_hora": null,
+   "clasificacion": "INCLUIDA",
+   "motivo": "Sin revisar (inclusión por defecto). Revisar: importe sin IVA 0 o ausente en el feed",
+   "evidencia": "",
+   "criterio_cambia": [
+    "valor_estimado"
+   ],
+   "extraccion": {
+    "expediente": "1195 CMQ",
+    "estado_extraccion": "pendiente de extracción",
+    "que_piden": {
+     "resumen": "El objeto es la adquisición e implantación de un software integral con HIS, RIS y PACS, incluyendo los mantenimientos posteriores y las prestaciones necesarias para asegurar su funcionamiento durante la vigencia contractual.",
+     "citas": []
+    },
+    "cuanto_pagan": {
+     "importe_sin_iva": 0.0,
+     "importe_con_iva": null,
+     "valor_estimado": 429063.71,
+     "duracion": "3 años",
+     "prorrogas": "No consta en pliegos",
+     "forma_pago": "No consta en pliegos",
+     "lotes": null,
+     "discrepancias_feed": null,
+     "citas": []
+    },
+    "baremo": {
+     "criterios": [],
+     "formula_precio": "No consta en pliegos",
+     "variables_formula": null,
+     "anormalidad": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "cierre": {
+     "fecha": null,
+     "hora": null,
+     "lugar": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "encaje": null,
+    "notas": "Datos del feed CODICE; pendiente de leer los pliegos."
+   }
+  }
+ ],
+ "excluidas": [],
+ "sobre_umbral": 26
+}
