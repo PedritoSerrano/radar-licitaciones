@@ -235,13 +235,14 @@ function ficha(f){
 }
 function cerrar(){$('#ficha').classList.remove('on');history.replaceState(null,'',location.pathname+location.search)}
 $('#ficha').onclick=e=>{if(e.target.id==='ficha')cerrar()};document.onkeydown=e=>{if(e.key==='Escape')cerrar()};
-function elegir(f){dia=D.dias.find(x=>x.fecha===f)||D.dias[0];pintar()}
+function elegir(f){dia=D.dias.find(x=>x.fecha===f)||D.dias[0];const u=new URL(location);u.searchParams.set('fecha',dia.fecha);history.replaceState(null,'',u.pathname+u.search+u.hash);pintar()}
 $('#fecha').innerHTML=D.dias.map(d=>`<option value="${d.fecha}">${fd(d.fecha)} · ${d.incluidas.length} lic.</option>`).join('');
 $('#fecha').onchange=e=>elegir(e.target.value);
 ['#q','#ffuente','#fenc'].forEach(s=>$(s).oninput=()=>tabla(dia.incluidas.map(fila)));
 document.querySelectorAll('#tbl th').forEach(th=>th.onclick=()=>{orden={k:th.dataset.k,dir:orden.k===th.dataset.k?-orden.dir:1};tabla(dia.incluidas.map(fila))});
 $('#pie').innerHTML=`Datos hasta el día de publicación ${fd(D.generado)}, generados automáticamente a partir de los feeds oficiales de PLACSP (sindicaciones 643 y 1044). Datos de los pliegos con cita de documento y página. Verifica siempre en la plataforma antes de licitar.`;
-elegir(D.dias[0].fecha);
+// ?fecha=AAAA-MM-DD abre ese día (enlace directo); si no, el más reciente
+const qf=new URLSearchParams(location.search).get('fecha');elegir(D.dias.some(d=>d.fecha===qf)?qf:D.dias[0].fecha);$('#fecha').value=dia.fecha;
 const h=decodeURIComponent(location.hash.slice(1));if(h){const f=dia.incluidas.map(fila).find(x=>x.expediente===h);if(f)ficha(f)}
 </script>
 </body>
