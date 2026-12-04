@@ -1,0 +1,113 @@
+{
+ "expediente": "CONMIX-0310/2026",
+ "estado_extraccion": "completa",
+ "que_piden": {
+  "resumen": "Suministro e implantación, como servicio en la nube, de dos sistemas de IA para Recursos Humanos del Ayuntamiento de Reus. El primero digitaliza y clasifica automáticamente con IA el archivo en papel de RRHH. El segundo es un asistente virtual o chatbot de IA generativa integrado en la intranet municipal, que responde consultas sobre normativa, instrucciones y convenio laboral a partir de la documentación cargada. Incluye la integración con los sistemas municipales, requisitos de ciberseguridad, accesibilidad y gobernanza de datos, formación, un plan de retorno del servicio en la nube, y 1 año de soporte y mantenimiento.",
+  "citas": [
+   {
+    "documento": "00_PCAP_PCAP_diligncia.pdf",
+    "pagina": "4 (Quadre de característiques, apdo. A), 14 (guion de la oferta técnica)"
+   },
+   {
+    "documento": "01_PPT_Plec_prescripc.pdf",
+    "pagina": "2 (índice), 35-41"
+   }
+  ]
+ },
+ "cuanto_pagan": {
+  "importe_sin_iva": 28181.76,
+  "importe_con_iva": 34099.93,
+  "valor_estimado": 33818.11,
+  "duracion": "18 meses desde el día siguiente a la formalización: 6 meses de suministro e implantación (5 para el sistema de digitalización y 1 para el chatbot), más 1 año de soporte, mantenimiento y servicio en la nube.",
+  "prorrogas": "No se prevén prórrogas. La cl. 4 remite al apdo. D del cuadro, que no establece ninguna. El valor estimado incluye un 20 % de posibles modificaciones (5.636,35 €).",
+  "forma_pago": "La implantación de cada sistema se factura tras el acta de recepción. El soporte y mantenimiento en la nube se factura trimestralmente, a servicio prestado. Factura electrónica (Facturae, con el n.º de expediente y el NIO), pagada en los plazos del art. 198 LCSP.",
+  "lotes": "Sin lotes, y se justifica la no división. Precios máximos sin IVA por partida: digitalización 18.798,50 €; chatbot 3.759,70 €; soporte y nube 5.623,56 €.",
+  "discrepancias_feed": "El feed no trae el importe con IVA. El pliego da 34.099,93 € con IVA. El presupuesto sin IVA y el valor estimado coinciden con el feed.",
+  "citas": [
+   {
+    "documento": "00_PCAP_PCAP_diligncia.pdf",
+    "pagina": "5-6 (apdos. B2-B3), 9 (apdos. C-D), 13 (apdo. H), 21 (cl. 4), 40 (cl. 27)"
+   },
+   {
+    "documento": "01_PPT_Plec_prescripc.pdf",
+    "pagina": "35 (apdo. 18)"
+   }
+  ]
+ },
+ "baremo": {
+  "criterios": [
+   {
+    "criterio": "Precio: sistema de digitalización y clasificación automática del archivo de RRHH (máximo 18.798,50 € sin IVA)",
+    "puntos": 67.0,
+    "como_se_calcula": "Pi = Pmax × (IMax − Ov) / (IMax − Om), sobre el precio de esta partida.",
+    "tipo": "automático",
+    "cita": {
+     "documento": "00_PCAP_PCAP_diligncia.pdf",
+     "pagina": "13 (apdo. H)"
+    }
+   },
+   {
+    "criterio": "Precio: asistente virtual o chatbot de la intranet (máximo 3.759,70 € sin IVA)",
+    "puntos": 13.0,
+    "como_se_calcula": "La misma fórmula, sobre el precio de esta partida.",
+    "tipo": "automático",
+    "cita": {
+     "documento": "00_PCAP_PCAP_diligncia.pdf",
+     "pagina": "13 (apdo. H)"
+    }
+   },
+   {
+    "criterio": "Precio: soporte, mantenimiento y servicio en la nube (máximo 5.623,56 € sin IVA)",
+    "puntos": 20.0,
+    "como_se_calcula": "La misma fórmula, sobre el precio de esta partida.",
+    "tipo": "automático",
+    "cita": {
+     "documento": "00_PCAP_PCAP_diligncia.pdf",
+     "pagina": "13 (apdo. H)"
+    }
+   }
+  ],
+  "formula_precio": "Pi = Pmax × (IMax − Ov) / (IMax − Om)",
+  "variables_formula": "Pmax: puntuación máxima del criterio. Pi: puntuación del licitador. Om: importe más bajo ofertado (sin IVA). Ov: importe del licitador valorado (sin IVA). IMax: importe máximo de licitación (sin IVA). Se redondea a dos decimales. Una oferta sin baja obtiene 0 puntos.",
+  "anormalidad": "Apdo. I del cuadro, sobre el precio global (suma de las tres partidas). Con 1 licitador: más de 25 puntos porcentuales por debajo del presupuesto base. Con 2: más de 20 puntos por debajo de la otra oferta. Con 3: más de 10 puntos por debajo de la media, excluyendo de la media la oferta más alta si la supera en más de 10 puntos. Con 4 o más: más de 10 puntos por debajo de la media, recalculada sin las ofertas que la superen en más de 10 puntos (con mínimo de las 3 ofertas más bajas). Se tramita según el art. 149 LCSP.",
+  "cruce_feed": "El feed (agregación de la Plataforma de Contractació Pública de Catalunya) no trae AwardingCriteria. El pliego es de criterio único (precio, 100 puntos), en procedimiento abierto simplificado sumario (art. 159.6 LCSP), lo que es coherente con que no haya criterios de juicio de valor.",
+  "citas": [
+   {
+    "documento": "00_PCAP_PCAP_diligncia.pdf",
+    "pagina": "13 (apdo. H), 15 (apdo. I)"
+   }
+  ]
+ },
+ "cierre": {
+  "fecha": "2026-12-09",
+  "hora": "23:59",
+  "lugar": "Solo electrónica, con la herramienta «presentació telemàtica d'ofertes» del Perfil del Contractant del Ayuntamiento de Reus (Plataforma de Contractació Pública de Catalunya), en sobre único.",
+  "cruce_feed": "El pliego da 10 días hábiles desde el día siguiente a la publicación (24/11/2026); no fija la hora. Contando del 25/11 y excluyendo el festivo del 8/12, el plazo vence el 09/12/2026. Coincide con TenderSubmissionDeadlinePeriod del feed (09/12/2026, 23:59). La hora sale del feed.",
+  "citas": [
+   {
+    "documento": "00_PCAP_PCAP_diligncia.pdf",
+    "pagina": "9 (apdo. F), 18 (apdo. U)"
+   }
+  ]
+ },
+ "notas": "Procedimiento abierto simplificado sumario (art. 159.6 LCSP): sin garantía provisional ni definitiva. Solvencia técnica sin acreditación documental, pero hay que haber suministrado el mismo objeto a 3 entidades en los últimos 3 años, cada uno con importe anual de al menos la mitad del PBL con IVA. Solvencia económica: seguro de responsabilidad civil y volumen de negocio de al menos 1,5 veces el valor anual medio. Pliegos en catalán.",
+ "encaje": {
+  "solvencia_economica": "Seguro de responsabilidad civil profesional con cobertura no inferior al valor estimado (33.818,11 €), y volumen anual de negocio de al menos 1,5 veces el valor anual medio del contrato, en el mejor de los tres últimos ejercicios.",
+  "solvencia_tecnica": "Haber hecho suministros del mismo objeto para al menos 3 entidades públicas o privadas en las últimas 3 anualidades, con un importe anual de al menos la mitad del PBL con IVA (17.049,97 €, cálculo propio). Se exime de acreditarla documentalmente (art. 159.6.b LCSP), pero hay que cumplirla.",
+  "clasificacion": "No se exige.",
+  "equipo_requerido": "Jefe de proyecto con título universitario y al menos 3 años como jefe de proyectos similares. Consultor especialista en IA y programador sénior web, con al menos 3 años en proyectos similares de la misma dimensión. Además: responsable de soporte, responsable de seguridad (ENS, RD 311/2022), responsable del contrato y responsable comercial.",
+  "subcontratacion_lotes": "El jefe de proyecto, el consultor de IA, el programador web y el responsable de soporte deben ser personal propio y no pueden subcontratarse. Sí puede subcontratarse el servicio en la nube. Sin lotes (justificado).",
+  "encaje_impulsax": "Medio",
+  "motivo_encaje": "El objeto es su terreno (chatbot de IA generativa en la intranet y aplicación de clasificación documental con IA) y la solvencia económica es asequible. El límite es la solvencia técnica: hay que haber suministrado el mismo objeto a 3 entidades, con más de 17.050 € anuales cada una. A eso se suma un equipo propio (no subcontratable) con jefe de proyecto, especialista en IA y programador sénior, todos con 3 años en proyectos similares. Sería Alto si Impulsax ya tiene esas 3 referencias de IA.",
+  "citas": [
+   {
+    "documento": "00_PCAP_PCAP_diligncia.pdf",
+    "pagina": "4 (lotes), 10-12 (apdos. G1-G3), 17 (subcontratación)"
+   },
+   {
+    "documento": "01_PPT_Plec_prescripc.pdf",
+    "pagina": "36-37 (apdo. 19.1.2)"
+   }
+  ]
+ }
+}

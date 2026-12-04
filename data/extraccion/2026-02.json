@@ -1,0 +1,127 @@
+{
+ "expediente": "2026-02",
+ "estado_extraccion": "completa",
+ "que_piden": {
+  "resumen": "Servicio integral de comunicación y difusión de la Fundación Mobility Lab Vitoria-Gasteiz y de los proyectos de su Programa de Espacios de Datos: estrategia y plan de comunicación, gabinete de prensa, redes sociales, contenidos, diseño y audiovisual, y apoyo a eventos. Incluye el desarrollo, mantenimiento y evolución del entorno web (SEO, analítica, accesibilidad, seguridad, contenidos multilingües) y la definición e implantación progresiva de un CRM. Se exige un responsable del servicio con presencia semanal en las oficinas de la Fundación.",
+  "citas": [
+   {
+    "documento": "01_PPT_PPTP_Comunicac.pdf",
+    "pagina": "3-4 (apdo. 2), 7-8 (apdo. 3.7), 9 (apdo. 4)"
+   },
+   {
+    "documento": "03_ANEXO_Cuadro_Caracte.pdf",
+    "pagina": "1 (apdo. A)"
+   }
+  ]
+ },
+ "cuanto_pagan": {
+  "importe_sin_iva": 42000.0,
+  "importe_con_iva": 50820.0,
+  "valor_estimado": 84000.0,
+  "duracion": "12 meses desde el día siguiente a la formalización del contrato.",
+  "prorrogas": "Sí: posibilidad de 1 año de prórroga, por 42.000 € sin IVA, ya incluida en el valor estimado.",
+  "forma_pago": "Factura mensual de 1/12 del importe de adjudicación más IVA, pagada por transferencia bancaria con un vencimiento máximo de 30 días. El Cuadro de Características fija el pago a mes vencido, el día 25 o el siguiente día hábil, previo visto bueno, y exige acreditar cada mes el pago de salarios y cotizaciones del personal.",
+  "lotes": "Sin lotes.",
+  "discrepancias_feed": "Feed y ficha de Euskadi: valor estimado 42.000 €. El Cuadro de Características (apdo. B.1) da un valor estimado total de 84.000 € (42.000 € de licitación + 42.000 € de prórroga). Se toma 84.000 € del pliego. Presupuesto sin y con IVA: coinciden.",
+  "citas": [
+   {
+    "documento": "03_ANEXO_Cuadro_Caracte.pdf",
+    "pagina": "1-2 (apdo. B), 9 (apdo. R), 10-11 (apdo. U)"
+   },
+   {
+    "documento": "01_PPT_PPTP_Comunicac.pdf",
+    "pagina": "11 (apdo. 8)"
+   }
+  ]
+ },
+ "baremo": {
+  "criterios": [
+   {
+    "criterio": "Oferta económica",
+    "puntos": 50.0,
+    "como_se_calcula": "P = 50 × (B0 / BMáx), proporcional a la baja porcentual.",
+    "tipo": "automático",
+    "cita": {
+     "documento": "03_ANEXO_Cuadro_Caracte.pdf",
+     "pagina": "6 (apdo. M)"
+    }
+   },
+   {
+    "criterio": "Experiencia acreditada del licitador",
+    "puntos": 15.0,
+    "como_se_calcula": "Hasta 5 puntos por cada ámbito: espacios de experimentación, espacios de datos, y movilidad y logística. Se acredita con certificados de buena ejecución del cliente (objeto, importe, fecha y grado de satisfacción).",
+    "tipo": "automático",
+    "cita": {
+     "documento": "03_ANEXO_Cuadro_Caracte.pdf",
+     "pagina": "6-7 (apdo. M)"
+    }
+   },
+   {
+    "criterio": "Metodología y planes para la organización del servicio",
+    "puntos": 30.0,
+    "como_se_calcula": "Juicio de valor sobre la memoria técnica del sobre B: enfoque metodológico, organización y planificación (7); estrategia de comunicación y dinamización del ecosistema (8); capacidad operativa y contenidos (6); entorno web, digital y CRM (6); seguimiento, indicadores y reporting (3).",
+    "tipo": "juicio de valor",
+    "cita": {
+     "documento": "03_ANEXO_Cuadro_Caracte.pdf",
+     "pagina": "7-8 (apdo. M)"
+    }
+   },
+   {
+    "criterio": "Propuesta de mejoras sin coste",
+    "puntos": 5.0,
+    "como_se_calcula": "Juicio de valor: planes adicionales de captación y dinamización (1,5); oportunidades en eventos, grupos de trabajo o proyectos europeos (2,5); formación o mentoring al equipo de Mobility Lab (1).",
+    "tipo": "juicio de valor",
+    "cita": {
+     "documento": "03_ANEXO_Cuadro_Caracte.pdf",
+     "pagina": "8 (apdo. M)"
+    }
+   }
+  ],
+  "formula_precio": "P = 50 · B0 / BMáx",
+  "variables_formula": "P: puntuación de la empresa. B0: baja ofertada por la empresa (%). BMáx: baja máxima entre las empresas no excluidas por ser anormalmente bajas (%).",
+  "anormalidad": "Apartado N del Cuadro de Características, con los umbrales del art. 85 RGLCAP. Con 1 licitador: más de 25 puntos porcentuales por debajo del presupuesto base sin IVA. Con 2: más de 20 puntos por debajo de la otra oferta. Con 3: más de 10 puntos por debajo de la media, excluyendo la oferta que supere la media en más de 10 puntos; en todo caso es anormal una baja de más de 25 puntos. Con 4 o más: más de 10 puntos por debajo de la media, recalculada sin las ofertas que la superen en más de 10 puntos. Plazo de justificación: 5 días hábiles.",
+  "cruce_feed": "Coincide con AwardingCriteria del feed y con la ficha de Euskadi: Oferta económica 50, Metodología 30, Mejoras 5, Experiencia 15. Matiz: el pliego trata la Experiencia como criterio evaluable mediante fórmula (automático); la ficha la lista entre los criterios de calidad.",
+  "citas": [
+   {
+    "documento": "03_ANEXO_Cuadro_Caracte.pdf",
+    "pagina": "6-9 (apdos. M y N)"
+   }
+  ]
+ },
+ "cierre": {
+  "fecha": "2026-12-09",
+  "hora": "23:59",
+  "lugar": "Solo electrónica, en el sistema de licitación electrónica de Euskadi (https://www.contratacion.euskadi.eus/KPELicitacion). No se admiten ofertas en papel.",
+  "cruce_feed": "El pliego da 15 días naturales desde el día siguiente a la publicación (24/11/2026), es decir, el 09/12/2026. La ficha de Euskadi dice 09/12/2026 23:59. El feed de PLACSP (agregación autonómica) da el mismo día.",
+  "citas": [
+   {
+    "documento": "03_ANEXO_Cuadro_Caracte.pdf",
+    "pagina": "4 (apdo. I)"
+   },
+   {
+    "documento": "02_ANEXO_Ficha_expedien.pdf",
+    "pagina": "8 (plazo de presentación)"
+   }
+  ]
+ },
+ "notas": "El PCAP remite al Cuadro de Características, que no se publica en PLACSP. Se descargó del perfil de Euskadi (idFichero 6562009). Peso del encaje con Impulsax: la parte de web y CRM es un componente (6 de los 30 puntos técnicos) dentro de un servicio de comunicación; se incluye por duda razonable, ya que el objeto cita expresamente la gestión del entorno digital, la web y el CRM.",
+ "encaje": {
+  "solvencia_economica": "Volumen anual de negocio de al menos 63.000 € (IVA excluido) en el mejor de los tres últimos ejercicios, acreditado con cuentas anuales.",
+  "solvencia_tecnica": "Servicios iguales o similares en los últimos 3 años, con un importe en el año de mayor ejecución de al menos 29.400 € (IVA excluido, 70 % del presupuesto). Las empresas de menos de 5 años de antigüedad pueden acreditarla con la titulación y experiencia del responsable del servicio.",
+  "clasificacion": "No exigible.",
+  "equipo_requerido": "Responsable del servicio de comunicación: grado en periodismo, comunicación, publicidad o marketing digital; al menos 5 años en proyectos de comunicación y 3 en community management; inglés C1; presencia semanal en Vitoria-Gasteiz. Consultor/a digital: titulación en marketing digital, diseño, informática o similar, y al menos 3 años en redes, webs (CMS), SEO, analítica, CRM y audiovisual ligero. Compromiso de adscripción de medios (obligación esencial).",
+  "subcontratacion_lotes": "Subcontratación de prestaciones accesorias hasta el 30 % del importe. Sin lotes.",
+  "encaje_impulsax": "Medio",
+  "motivo_encaje": "La solvencia (63.000 € y 29.400 €) está al alcance de una agencia pequeña, y la parte web, SEO y CRM es su terreno (el perfil de consultor digital). Pero el núcleo es comunicación institucional y prensa: hace falta un responsable de comunicación con 5 años de experiencia, inglés C1 y presencia en Vitoria. Habría que fichar o asociarse con un perfil de comunicación (la subcontratación está limitada al 30 % y a lo accesorio).",
+  "citas": [
+   {
+    "documento": "03_ANEXO_Cuadro_Caracte.pdf",
+    "pagina": "2-4 (apdo. F), 5 (apdo. J), 12 (apdo. X)"
+   },
+   {
+    "documento": "01_PPT_PPTP_Comunicac.pdf",
+    "pagina": "9-10 (apdo. 4)"
+   }
+  ]
+ }
+}

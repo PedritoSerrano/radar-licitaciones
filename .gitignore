@@ -1,0 +1,28 @@
+# Datos descargados y cachés (se regeneran; en GitHub Actions viven en actions/cache)
+data/*
+# ...salvo las extracciones revisadas de los pliegos (fuente de verdad, con cita de página)
+!data/extraccion/
+# ...y el listado guardado del buscador web de PLACSP (para el contraste de cobertura)
+!data/raw/
+data/raw/*
+!data/raw/web_busqueda_*.txt
+
+# Pliegos y cualquier PDF
+*.pdf
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Secretos y configuración local
+.env
+.env.*
+.claude/
+*.log
+
+# Sistema
+.DS_Store
+Thumbs.db

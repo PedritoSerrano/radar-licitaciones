@@ -1,0 +1,139 @@
+{
+ "expediente": "300/2026/00590",
+ "estado_extraccion": "completa",
+ "que_piden": {
+  "resumen": "Arrendamiento, como servicio web en la nube, de una plataforma para gestionar los clubes de lectura virtuales de las Bibliotecas Públicas Municipales de Madrid. Requisitos mínimos: al menos 3 clubes simultáneos con 500 usuarios concurrentes cada uno, autenticación propia y anónima, chat, mensajes y foro, buscador, histórico, accesibilidad según el RD 1112/2018 e imagen corporativa. Incluye las licencias de ebooks (marketplace con préstamo simultáneo, DRM o streaming, hasta 900 usuarios al mes), el mantenimiento y un servicio de asistencia técnica con tiempos máximos de respuesta.",
+  "citas": [
+   {
+    "documento": "01_PPT_29250643--PPTC.pdf",
+    "pagina": "1-3 (apdos. 1-3)"
+   },
+   {
+    "documento": "00_PCAP_28887833-Plieg.pdf",
+    "pagina": "35 (Anexo I, apdo. 1)"
+   }
+  ]
+ },
+ "cuanto_pagan": {
+  "importe_sin_iva": 28820.96,
+  "importe_con_iva": 34873.36,
+  "valor_estimado": 57641.92,
+  "duracion": "24 meses desde la fecha fijada en la notificación de la adjudicación. Inicio previsto: 1/12/2026.",
+  "prorrogas": "Sí: hasta 24 meses (duración máxima de 4 años con la prórroga), obligatoria con un preaviso de 2 meses (cl. 10). La prórroga está incluida en el valor estimado.",
+  "forma_pago": "Factura trimestral por 1/8 del importe adjudicado (anualidades 2027 y 2028: 17.436,68 € con IVA cada una). Factura electrónica por FACe si supera 5.000 €. Sin abonos a cuenta.",
+  "lotes": "Sin lotes (art. 99.3.b LCSP).",
+  "discrepancias_feed": "Coincide con el feed en importes, duración y prórroga. El CPV del pliego es 30211300-4 (plataformas informáticas). El objeto se tramita como suministro en modalidad de arrendamiento.",
+  "citas": [
+   {
+    "documento": "00_PCAP_28887833-Plieg.pdf",
+    "pagina": "37-39 (Anexo I, apdos. 4, 5, 7 y 8), 7 (cl. 10)"
+   }
+  ]
+ },
+ "baremo": {
+  "criterios": [
+   {
+    "criterio": "1. Oferta económica (descuento sobre el PBL sin IVA)",
+    "puntos": 35.0,
+    "como_se_calcula": "Y = M × X / K. El mayor descuento recibe 35 puntos; una oferta sin descuento, 0.",
+    "tipo": "automático",
+    "cita": {
+     "documento": "00_PCAP_28887833-Plieg.pdf",
+     "pagina": "40-41 (Anexo I, apdo. 14; la fórmula está como imagen)"
+    }
+   },
+   {
+    "criterio": "2.1.1 Respuesta a incidencias de gravedad alta (máximo del PPT: 3 h)",
+    "puntos": 12.0,
+    "como_se_calcula": "Menos de 1 h: 12 puntos; de 1 a 2 h: 10; de 2 a 3 h: 8. Si no mejora el máximo: 0.",
+    "tipo": "automático",
+    "cita": {
+     "documento": "00_PCAP_28887833-Plieg.pdf",
+     "pagina": "41"
+    }
+   },
+   {
+    "criterio": "2.1.2 Respuesta a incidencias de gravedad media (máximo del PPT: 24 h)",
+    "puntos": 6.0,
+    "como_se_calcula": "Menos de 8 h: 6 puntos; de 8 a 12 h: 4; de 12 a 24 h: 3.",
+    "tipo": "automático",
+    "cita": {
+     "documento": "00_PCAP_28887833-Plieg.pdf",
+     "pagina": "41"
+    }
+   },
+   {
+    "criterio": "2.1.3 Respuesta a incidencias de gravedad baja (máximo del PPT: 72 h)",
+    "puntos": 2.0,
+    "como_se_calcula": "Menos de 24 h: 2 puntos; de 24 a 72 h: 1.",
+    "tipo": "automático",
+    "cita": {
+     "documento": "00_PCAP_28887833-Plieg.pdf",
+     "pagina": "42"
+    }
+   },
+   {
+    "criterio": "2.2 Plazo de disponibilidad de los ebooks para los usuarios (máximo del PPT: 24 h)",
+    "puntos": 15.0,
+    "como_se_calcula": "Menos de 8 h: 15 puntos; de 8 a 12 h: 10; de 12 a 16 h: 5; de 16 a 20 h: 3; de 20 a 24 h: 1; 24 h: 0.",
+    "tipo": "automático",
+    "cita": {
+     "documento": "00_PCAP_28887833-Plieg.pdf",
+     "pagina": "42"
+    }
+   },
+   {
+    "criterio": "2.3 Contenidos adicionales de la plataforma",
+    "puntos": 30.0,
+    "como_se_calcula": "7,5 puntos por cada uno: alojamiento de audio y vídeo (mp3, mp4, AVI, MOV); sala de videoconferencia; programación de contenidos, actividades, chat y foros por sala; foro permanente general.",
+    "tipo": "automático",
+    "cita": {
+     "documento": "00_PCAP_28887833-Plieg.pdf",
+     "pagina": "42-43"
+    }
+   }
+  ],
+  "formula_precio": "Y = M × X / K",
+  "variables_formula": "Y: puntuación de la oferta. M: puntuación máxima (35). X: descuento ofertado sobre el PBL sin IVA. K: mayor descuento de las ofertas admitidas.",
+  "anormalidad": "Se mide sobre la baja total: la baja en precio más unas bajas equivalentes por cada mejora ofertada (por ejemplo, +0,40 % por responder a incidencias altas en menos de 1 h, +0,50 % por ebooks en menos de 8 h, +0,10 % por cada contenido adicional). Con 1 licitador: baja total superior a 25 puntos porcentuales. Con 2: supera en 20 puntos a la otra. Con 3 o más: excede en al menos 10 puntos la media de bajas totales. Plazo de justificación: 5 días hábiles.",
+  "cruce_feed": "Coincide con AwardingCriteria del feed: Oferta económica 35; incidencias alta 12, media 6 y baja 2; disponibilidad de ebooks 15; contenidos adicionales 30. Todos OBJ, total 100.",
+  "citas": [
+   {
+    "documento": "00_PCAP_28887833-Plieg.pdf",
+    "pagina": "40-44 (Anexo I, apdos. 14 y 15)"
+   }
+  ]
+ },
+ "cierre": {
+  "fecha": "2026-12-11",
+  "hora": "23:59",
+  "lugar": "Solo electrónica, a través de la Plataforma de Contratación del Sector Público, en un único sobre o archivo electrónico (declaración responsable y oferta, según el Anexo II).",
+  "cruce_feed": "No consta en pliegos una fecha concreta: la cl. 18 remite al anuncio de licitación. La fecha y la hora salen de TenderSubmissionDeadlinePeriod del feed (11/12/2026, 23:59).",
+  "citas": [
+   {
+    "documento": "00_PCAP_28887833-Plieg.pdf",
+    "pagina": "11 (cl. 18), 40 (Anexo I, apdo. 13)"
+   }
+  ]
+ },
+ "notas": "Procedimiento abierto simplificado sumario (art. 159.6 LCSP). El encaje es de producto SaaS más contenidos (licencias de ebooks), no de desarrollo a medida: requiere tener o revender una plataforma de clubes de lectura con marketplace de ebooks. Errata del pliego en el apdo. 15: tras la baja del criterio 2.3.c aparece «7,5 puntos», arrastrado del apdo. 14. La fórmula de precio está como imagen; se transcribió a mano.",
+ "encaje": {
+  "solvencia_economica": "No consta en pliegos. En el procedimiento abierto simplificado sumario solo se exige estar inscrito en el Registro Oficial de Licitadores (ROLECE) al final del plazo.",
+  "solvencia_tecnica": "No consta en pliegos ningún umbral de solvencia. Requisito material: disponer de un marketplace de contenidos digitales con préstamo simultáneo (epub, PDF), DRM o streaming, y licencias para hasta 900 usuarios al mes.",
+  "clasificacion": "No consta exigencia de clasificación en los pliegos.",
+  "equipo_requerido": "Coordinador técnico o responsable, más un sustituto. El personal debe tener formación (grado, FP superior o media u otras titulaciones informáticas) y experiencia adecuadas, justificables a petición.",
+  "subcontratacion_lotes": "Subcontratación permitida, indicando en la oferta la parte, el importe y los subcontratistas (Anexo I, apdo. 18). Sin lotes.",
+  "encaje_impulsax": "Bajo",
+  "motivo_encaje": "No hay barreras de solvencia, pero el objeto es arrendar una plataforma de clubes de lectura que ya incluya un marketplace de ebooks con licencias de editoriales y DRM. Eso es un producto de nicho para distribuidores de contenido digital. Impulsax podría desarrollar la plataforma, pero no aporta las licencias, que son el núcleo del contrato.",
+  "citas": [
+   {
+    "documento": "00_PCAP_28887833-Plieg.pdf",
+    "pagina": "9 (cl. 14), 35-36 (Anexo I, apdo. 1.4), 45 (apdo. 18)"
+   },
+   {
+    "documento": "01_PPT_29250643--PPTC.pdf",
+    "pagina": "2 (apdo. 2.2), 4 (apdos. 4-5)"
+   }
+  ]
+ }
+}

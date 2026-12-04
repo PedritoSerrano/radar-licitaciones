@@ -1,0 +1,149 @@
+{
+ "expediente": "006_26001719",
+ "estado_extraccion": "completa",
+ "que_piden": {
+  "resumen": "Oficina técnica externa para el Institut de Cultura de Barcelona (ICUB) que planifique, coordine y haga seguimiento de sus proyectos web, aplicaciones y servicios digitales para la ciudadanía (orientativamente unos tres proyectos al año). También debe dar soporte técnico, con enfoque de ingeniería, a la definición y validación de soluciones tecnológicas alineadas con el ecosistema municipal (IMI/IMBIT). El seguimiento se hace en Microsoft 365 (Planner o equivalente), con informes, gestión de riesgos e incidencias, y coordinación con proveedores y con el Departamento de Comunicación. Equipo mínimo: un perfil sénior, que es el interlocutor único, y un perfil júnior.",
+  "citas": [
+   {
+    "documento": "00_PCAP_006_26001719_P.pdf",
+    "pagina": "1 (carátula), 3 (cl. 1.1)"
+   },
+   {
+    "documento": "01_PPT_006_26001719_P.pdf",
+    "pagina": "3-4 (apdos. 3.1-3.2), 7-8 (apdos. 3.6, 4.1-4.2)"
+   }
+  ]
+ },
+ "cuanto_pagan": {
+  "importe_sin_iva": 57953.8,
+  "importe_con_iva": 70124.1,
+  "valor_estimado": 278178.24,
+  "duracion": "1 año desde el 1/1/2027, o desde la fecha del acta de inicio si es posterior.",
+  "prorrogas": "Sí: hasta 3 años adicionales, obligatorias para la empresa con un preaviso de 2 meses (art. 29.2 LCSP). El valor estimado incluye las prórrogas (173.861,40 €) y un 20 % de modificaciones previstas (46.363,04 €).",
+  "forma_pago": "Precios unitarios por hora: máximo 66,44 €/h para el ingeniero sénior o coordinador y 27,18 €/h para el júnior. Factura electrónica mensual de las prestaciones ejecutadas, conformada en un máximo de 10 días naturales.",
+  "lotes": "Sin lotes (art. 99.3 LCSP, motivado en el informe de necesidad).",
+  "discrepancias_feed": "El feed no trae el importe con IVA; el pliego da 70.124,10 €. Presupuesto sin IVA y valor estimado coinciden. El valor estimado (278.178,24 €) supera los 70.000 €, pero el criterio del filtro es el presupuesto base sin IVA (57.953,80 €), por lo que se incluye y se marca. Al pasar el umbral comunitario, se publica también en el DOUE.",
+  "citas": [
+   {
+    "documento": "00_PCAP_006_26001719_P.pdf",
+    "pagina": "4-6 (cl. 2), 7 (cl. 3 y 6), 28 (cl. 17)"
+   }
+  ]
+ },
+ "baremo": {
+  "criterios": [
+   {
+    "criterio": "B1. Propuesta metodológica y de organización del servicio",
+    "puntos": 15.0,
+    "como_se_calcula": "Juicio de valor sobre el Plan de trabajo (máximo 15 páginas): metodología (6), organización y reparto de tareas (5), adaptación al contexto del ICUB (4). Escala: 100/80/60/40/0 %.",
+    "tipo": "juicio de valor",
+    "cita": {
+     "documento": "00_PCAP_006_26001719_P.pdf",
+     "pagina": "18-19 (cl. 10.3.1)"
+    }
+   },
+   {
+    "criterio": "B2. Propuesta de coordinación y gobernanza del servicio",
+    "puntos": 15.0,
+    "como_se_calcula": "Juicio de valor: modelo de gobernanza y toma de decisiones (5), coordinación entre agentes y relaciones de trabajo (5), gestión de dependencias entre proyectos (5). Escala: 100/80/60/40/0 %.",
+    "tipo": "juicio de valor",
+    "cita": {
+     "documento": "00_PCAP_006_26001719_P.pdf",
+     "pagina": "19-20 (cl. 10.3.2)"
+    }
+   },
+   {
+    "criterio": "B3. Propuesta técnica de definición de soluciones digitales",
+    "puntos": 15.0,
+    "como_se_calcula": "Juicio de valor: análisis de necesidades y definición de requisitos (5), criterios técnicos y calidad de las soluciones (6), integración en el ecosistema tecnológico (4).",
+    "tipo": "juicio de valor",
+    "cita": {
+     "documento": "00_PCAP_006_26001719_P.pdf",
+     "pagina": "20-21 (cl. 10.3.3)"
+    }
+   },
+   {
+    "criterio": "C1. Oferta económica (precios unitarios)",
+    "puntos": 25.0,
+    "como_se_calcula": "Por precio unitario: hora sénior o coordinador, 15 puntos (máximo 66,44 €/h); hora júnior, 10 puntos (máximo 27,18 €/h). Puntuación = Pmax × (Pu máx − Pu ofertado) / (Pu máx − mejor Pu ofertado).",
+    "tipo": "automático",
+    "cita": {
+     "documento": "00_PCAP_006_26001719_P.pdf",
+     "pagina": "21 (cl. 10.4.1; la fórmula está como imagen)"
+    }
+   },
+   {
+    "criterio": "C2. Mejora en los mecanismos de seguimiento de los proyectos",
+    "puntos": 10.0,
+    "como_se_calcula": "Por compromiso en declaración responsable: sistema de indicadores avanzado, KPI o cuadros de mando (5); monitorización automatizada o dashboards integrados (5).",
+    "tipo": "automático",
+    "cita": {
+     "documento": "00_PCAP_006_26001719_P.pdf",
+     "pagina": "21-22 (cl. 10.4.2)"
+    }
+   },
+   {
+    "criterio": "C3. Mejora en la periodicidad y el detalle del reporting",
+    "puntos": 10.0,
+    "como_se_calcula": "Informe quincenal adicional (3) o semanal adicional (5), más informes ejecutivos con análisis de riesgos y desviaciones (5).",
+    "tipo": "automático",
+    "cita": {
+     "documento": "00_PCAP_006_26001719_P.pdf",
+     "pagina": "22 (cl. 10.4.3)"
+    }
+   },
+   {
+    "criterio": "C4. Mejora en la gestión de riesgos e incidencias",
+    "puntos": 10.0,
+    "como_se_calcula": "Clasificación y priorización de incidencias (3), procedimientos documentados de respuesta y escalado (3), y registro y trazabilidad integrados en herramientas corporativas (4).",
+    "tipo": "automático",
+    "cita": {
+     "documento": "00_PCAP_006_26001719_P.pdf",
+     "pagina": "22 (cl. 10.4.4)"
+    }
+   }
+  ],
+  "formula_precio": "Puntuación = Punts màx × (Preu unitari màx − preu unitari ofert) / (Preu unitari màx − millor preu unitari ofert)",
+  "variables_formula": "Se aplica a cada precio unitario: hora sénior, 15 puntos y máximo 66,44 €/h; hora júnior, 10 puntos y máximo 27,18 €/h. El mejor precio admisible (no anormal y sin superar el máximo) recibe la puntuación máxima. Los precios ofertados rigen también en las prórrogas.",
+  "anormalidad": "Presunción de anormalidad para ofertas más de un 10 % por debajo de la media aritmética de las presentadas. Con un único licitador: baja superior al 20 % sobre el presupuesto neto. Se rechaza si incumple obligaciones de subcontratación, ambientales, sociales o laborales (art. 149.4 LCSP), o si los salarios ofertados quedan por debajo de mercado.",
+  "cruce_feed": "El feed (agregación de la Plataforma de Contractació Pública de Catalunya) no trae AwardingCriteria. Total del pliego: 45 puntos de juicio de valor + 55 automáticos = 100.",
+  "citas": [
+   {
+    "documento": "00_PCAP_006_26001719_P.pdf",
+    "pagina": "17-23 (cl. 10)"
+   }
+  ]
+ },
+ "cierre": {
+  "fecha": "2026-12-28",
+  "hora": "12:00",
+  "lugar": "Solo electrónica, en el Portal de contratación electrónica del Ayuntamiento de Barcelona (https://seuelectronica.ajuntament.barcelona.cat/licitacioelectronica), en tres sobres (A, B y C).",
+  "cruce_feed": "El pliego fija las 12:00 del último día, con al menos 30 días naturales desde el envío al DOUE. Si el DOUE y el perfil no coinciden, prevalece el DOUE. Coincide con el feed: 28/12/2026, 12:00.",
+  "citas": [
+   {
+    "documento": "00_PCAP_006_26001719_P.pdf",
+    "pagina": "13-14 (cl. 9.6-9.8), 10 (cl. 8.1)"
+   }
+  ]
+ },
+ "notas": "Encaja como servicio de PMO para proyectos web (coordinación y definición técnica), no como desarrollo. Valor estimado alto por las 3 prórrogas posibles. Pliegos en catalán. La fórmula de precio está como imagen en la pág. 21; se transcribió a mano tras renderizarla.",
+ "encaje": {
+  "solvencia_economica": "Volumen anual de negocio en el ámbito del contrato de al menos 417.267,36 € (mejor de los tres últimos ejercicios). Alternativa: clasificación empresarial en el subgrupo correspondiente.",
+  "solvencia_tecnica": "Servicios iguales o similares (CPV 72220000-3: oficina técnica, consultoría tecnológica, dirección de proyectos digitales…) por al menos 333.813,89 € sin IVA en el año de mayor ejecución de los últimos 3, acreditados con certificados.",
+  "clasificacion": "No es obligatoria, pero se admite como alternativa para acreditar la solvencia (cl. 7.8-7.9).",
+  "equipo_requerido": "Perfil sénior (interlocutor único): ingeniería informática, telecomunicaciones o equivalente; al menos 5 años coordinando proyectos tecnológicos, preferentemente web; conocimiento acreditable de Drupal 10 o superior. Perfil júnior: ingeniería o equivalente y al menos 2 años de apoyo a la gestión de proyectos tecnológicos.",
+  "subcontratacion_lotes": "Subcontratación permitida, declarando empresas, partes y porcentaje (art. 215 LCSP). Sin lotes (art. 99.3 LCSP).",
+  "encaje_impulsax": "Bajo",
+  "motivo_encaje": "El objeto (PMO de proyectos web con Drupal) encaja técnicamente, pero la solvencia exigida (417.267 € de volumen y 333.814 € anuales en servicios similares) está muy por encima de una agencia pequeña y sin clasificación. Además se pide un ingeniero sénior con 5 años y experiencia en Drupal 10. Solo sería viable en UTE con una consultora mayor.",
+  "citas": [
+   {
+    "documento": "00_PCAP_006_26001719_P.pdf",
+    "pagina": "8-9 (cl. 7.8-7.10), 12 y 26 (subcontratación), 3 (cl. 1.1.4)"
+   },
+   {
+    "documento": "01_PPT_006_26001719_P.pdf",
+    "pagina": "8-9 (apdo. 4.2)"
+   }
+  ]
+ }
+}

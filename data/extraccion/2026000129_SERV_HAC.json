@@ -1,0 +1,93 @@
+{
+ "expediente": "2026000129/SERV/HAC",
+ "estado_extraccion": "completa",
+ "que_piden": {
+  "resumen": "Mantenimiento correctivo, preventivo y adaptativo (cambios normativos o tecnológicos), nuevas versiones y parches, y soporte a usuarios de dos sistemas del Ayuntamiento de Burgos. Lote 1: firma electrónica biométrica VIDsigner (Validated ID). Lote 2: aplicación de control de presencia Evalos 8 (Primion-Digitek), con una bolsa de 50 h/año para parametrizaciones, informes, migraciones, integraciones y formación. Soporte de lunes a viernes de 8:00 a 19:00 por al menos dos canales (tickets web, correo y teléfono), con ANS, y cumplimiento del ENS y del RGPD (tratamientos biométricos).",
+  "citas": [
+   {
+    "documento": "01_PPT_PPT.pdf",
+    "pagina": "5-6 (apdo. 2), 7-10 (apdos. 4.3-5.3)"
+   },
+   {
+    "documento": "00_PCAP_PCAP.pdf",
+    "pagina": "3 (cl. 1)"
+   }
+  ]
+ },
+ "cuanto_pagan": {
+  "importe_sin_iva": 25200.0,
+  "importe_con_iva": 30492.0,
+  "valor_estimado": 42000.0,
+  "duracion": "3 años en ambos lotes, desde la fecha que fije la adjudicación (PCAP cl. 5). El PPT pone como inicio el 1/11/2026 (lote 1) y el 15/11/2026 (lote 2), al día siguiente de terminar el contrato vigente.",
+  "prorrogas": "Sí: prórrogas anuales hasta un máximo de 2 años en ambos lotes (art. 29.2 LCSP). Incluidas en el valor estimado: 8.400 €/año × 2 = 16.800 €.",
+  "forma_pago": "Abonos mensuales según las prestaciones realizadas, previa factura conformada y presentada en el registro con los códigos DIR3 (DA 32.ª LCSP; factura electrónica).",
+  "lotes": "Lote 1 (VIDsigner): 3.975,00 €/año sin IVA (11.925 € en 3 años). Lote 2 (Evalos 8): 4.425,00 €/año sin IVA (13.275 € en 3 años).",
+  "discrepancias_feed": "Importes coinciden con el feed. Errata interna del PCAP: el texto de la cl. 3.A dice '30.942,00 Euros (IVA incluido)', pero su propia tabla y el feed dan 30.492,00 €. Se toma 30.492,00 €.",
+  "citas": [
+   {
+    "documento": "00_PCAP_PCAP.pdf",
+    "pagina": "4-5 (cl. 3 y 5), 15 (cl. 20)"
+   },
+   {
+    "documento": "01_PPT_PPT.pdf",
+    "pagina": "6 (apdo. 3)"
+   }
+  ]
+ },
+ "baremo": {
+  "criterios": [
+   {
+    "criterio": "Proposición económica (único criterio, en cada lote)",
+    "puntos": 100,
+    "como_se_calcula": "Pi = Pmax × (Ofx / Ofi), en función del precio por anualidad. Se puntúa el porcentaje de baja.",
+    "tipo": "automático",
+    "cita": {
+     "documento": "00_PCAP_PCAP.pdf",
+     "pagina": "8 (cl. 11)"
+    }
+   }
+  ],
+  "formula_precio": "Pi = Pmax × (Ofx / Ofi)",
+  "variables_formula": "Pi: puntuación de la oferta. Pmax: 100 puntos. Ofx: mayor porcentaje de baja que no incurra en temeridad. Ofi: porcentaje de baja de la oferta valorada. Tal como está escrita, la fórmula da más puntos a la oferta con menos baja. Literalmente el pliego dice 'Pi = Pmax (Ofx/Ofi)'.",
+  "anormalidad": "Criterios objetivos del art. 85 RGLCAP (RD 1098/2001), con el procedimiento del art. 149.4 LCSP.",
+  "cruce_feed": "Coincide con el feed: un único criterio OBJ 'Proposición económica', 100 puntos.",
+  "citas": [
+   {
+    "documento": "00_PCAP_PCAP.pdf",
+    "pagina": "8-9 (cl. 11)"
+   }
+  ]
+ },
+ "cierre": {
+  "fecha": "2026-12-10",
+  "hora": "23:59",
+  "lugar": "Solo electrónica, a través de la Plataforma de Contratación del Sector Público (DA 15.ª LCSP).",
+  "cruce_feed": "El PCAP fija las 23:59 del décimo día hábil desde el siguiente a la publicación (24/11/2026). Coincide con el feed (10/12/2026, 23:59) si se descuentan los festivos del 7 y el 8 de diciembre.",
+  "citas": [
+   {
+    "documento": "00_PCAP_PCAP.pdf",
+    "pagina": "7 (cl. 9), 9 (cl. 12)"
+   }
+  ]
+ },
+ "notas": "Procedimiento abierto simplificado abreviado (art. 159.6 LCSP). Tratamiento de datos biométricos: el PPT incluye anexos de encargo de tratamiento con requisitos muy detallados.",
+ "encaje": {
+  "solvencia_economica": "Volumen anual de negocio, en el mejor de los tres últimos ejercicios, de al menos una vez el valor anual medio: lote 1, 3.975 €; lote 2, 4.425 €. Se exime de acreditarla (art. 159.6.b LCSP).",
+  "solvencia_tecnica": "Servicios iguales o similares en los últimos 3 años, con un importe en el año de mayor ejecución de al menos el 70 % de la anualidad media: lote 1, 2.782,50 €; lote 2, 3.097,50 €. Lote 1: hay que acreditar ser fabricante, distribuidor o partner autorizado de VIDsigner. Lote 2: incluye el mantenimiento de las licencias y las nuevas versiones de Evalos 8 (Primion-Digitek).",
+  "clasificacion": "No consta exigencia de clasificación en los pliegos.",
+  "equipo_requerido": "No consta en pliegos ningún perfil mínimo. Se exige un punto único de contacto y soporte de lunes a viernes de 8:00 a 19:00 con ANS.",
+  "subcontratacion_lotes": "2 lotes (lote 1 VIDsigner; lote 2 Evalos 8). Subcontratación según el art. 215 LCSP. El soporte escalado al fabricante es un subencargo de tratamiento que debe autorizarse.",
+  "encaje_impulsax": "Bajo",
+  "motivo_encaje": "Es mantenimiento de dos productos propietarios. En el lote 1 se exige ser partner autorizado de VIDsigner, y el lote 2 incluye licencias y versiones del fabricante. Además, se tratan datos biométricos con requisitos de ENS y RGPD exigentes. Es un contrato para el canal del fabricante.",
+  "citas": [
+   {
+    "documento": "00_PCAP_PCAP.pdf",
+    "pagina": "3 (cl. 1), 8 (solvencia), 15 (cl. 23)"
+   },
+   {
+    "documento": "01_PPT_PPT.pdf",
+    "pagina": "7 (apdo. 4.2), 9 (apdo. 5.1), 41 (apdo. 10.1)"
+   }
+  ]
+ }
+}

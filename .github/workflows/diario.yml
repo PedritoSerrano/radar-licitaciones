@@ -1,0 +1,92 @@
+name: diario
+
+# Lunes a viernes a las 06:00 UTC. Los lunes procesa viernes, sábado y domingo (ver src/fechas_diario.py).
+on:
+  schedule:
+    - cron: "0 6 * * 1-5"
+  workflow_dispatch:
+    inputs:
+      fecha:
+        description: "Fecha de publicación a procesar (AAAA-MM-DD). Vacío = automático (ayer)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: diario
+  cancel-in-progress: false
+
+jobs:
+  licitaciones:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Instalar dependencias
+        run: pip install -r requirements.txt
+
+      - name: Calcular fechas
+        id: fechas
+        env:
+          FECHA_MANUAL: ${{ github.event.inputs.fecha }}
+        run: echo "lista=$(python src/fechas_diario.py "$FECHA_MANUAL")" >> "$GITHUB_OUTPUT"
+
+      # Caché incremental: páginas del feed (inmutables por nombre), ZIPs y pliegos ya descargados.
+      # La clave cambia en cada ejecución y restore-keys recupera la más reciente.
+      - name: Restaurar caché de datos
+        uses: actions/cache@v4
+        with:
+          path: |
+            data/raw
+            data/pliegos
+          key: datos-${{ github.run_id }}
+          restore-keys: datos-
+
+      - name: Ejecutar pipeline
+        env:
+          # Opcional: sin clave, se publican los datos del feed marcados como "pendiente de extracción".
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          LLM_MODEL: ${{ vars.LLM_MODEL }}
+          PYTHONIOENCODING: utf-8
+        run: |
+          for f in ${{ steps.fechas.outputs.lista }}; do
+            echo "::group::run.py --fecha $f"
+            python run.py --fecha "$f"
+            echo "::endgroup::"
+          done
+          python src/export_web.py
+
+      - name: Avisar (Slack / correo, si hay secrets)
+        continue-on-error: true
+        env:
+          SLACK_WEBHOOK: ${{ secrets.SLACK_WEBHOOK }}
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}
+          SMTP_PORT: ${{ secrets.SMTP_PORT }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
+          SMTP_TO: ${{ secrets.SMTP_TO }}
+          SMTP_FROM: ${{ secrets.SMTP_FROM }}
+        run: |
+          args=""
+          for f in ${{ steps.fechas.outputs.lista }}; do args="$args --fecha $f"; done
+          python src/notificar.py $args --url "https://${GITHUB_REPOSITORY_OWNER}.github.io/${GITHUB_REPOSITORY#*/}/"
+
+      - name: Commit del resultado
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add resultado docs data/extraccion
+          if git diff --cached --quiet; then
+            echo "Sin cambios: nada que publicar"
+          else
+            git commit -m "Licitaciones ${{ steps.fechas.outputs.lista }}"
+            git push
+          fi

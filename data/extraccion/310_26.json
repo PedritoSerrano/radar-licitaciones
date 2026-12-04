@@ -1,0 +1,99 @@
+{
+ "expediente": "310/26",
+ "estado_extraccion": "completa",
+ "que_piden": {
+  "resumen": "Renovación por 3 años (2027-2029) de las licencias, suscripciones, actualizaciones y componentes de la plataforma de gestión documental DocuWare del Ayuntamiento de Santander. Instalación on-premise obligatoria: DocuWare Server, Workflow Server, LDAP/AD y Autoindex. Como prestación accesoria, una bolsa de 50 horas de consultoría técnica especializada para actualización, adaptación o migración técnica de la plataforma, usable durante toda la vigencia.",
+  "citas": [
+   {
+    "documento": "01_PPT_Pliego_de_pres.pdf",
+    "pagina": "1-2 (apdos. 1-3)"
+   },
+   {
+    "documento": "02_ANEXO_Cuadro_de_cara.pdf",
+    "pagina": "1-2 (apdos. 1-2), 4 (apdo. 5)"
+   }
+  ]
+ },
+ "cuanto_pagan": {
+  "importe_sin_iva": 23170.0,
+  "importe_con_iva": 28035.7,
+  "valor_estimado": 23170.0,
+  "duracion": "36 meses desde la aceptación de la resolución de adjudicación. El PPT da como periodo de ejecución del 1/1/2027 al 31/12/2029.",
+  "prorrogas": "No: no se prevé prórroga y la ampliación de plazo «no procede».",
+  "forma_pago": "Una factura por cada anualidad de licencias (2027: 5.600 €; 2028: 5.720 €; 2029: 5.850 €, sin IVA), más las horas técnicas usadas y justificadas (bolsa de 50 h por 6.000 € sin IVA, es decir, 120 €/h). Factura electrónica por FACe o por la sede electrónica del Ayuntamiento.",
+  "lotes": "Sin lotes, por la naturaleza del contrato.",
+  "discrepancias_feed": "Coincide con el feed (23.170 € sin IVA, 28.035,70 € con IVA, valor estimado 23.170 €).",
+  "citas": [
+   {
+    "documento": "02_ANEXO_Cuadro_de_cara.pdf",
+    "pagina": "4 (apdos. 5-6), 5 (apdo. 7), 14 (apdo. 29)"
+   },
+   {
+    "documento": "01_PPT_Pliego_de_pres.pdf",
+    "pagina": "1 (apdo. 1)"
+   }
+  ]
+ },
+ "baremo": {
+  "criterios": [
+   {
+    "criterio": "Precio",
+    "puntos": 75.0,
+    "como_se_calcula": "P = 75 × (PL − Pov) / (PL − Pob)",
+    "tipo": "automático",
+    "cita": {
+     "documento": "02_ANEXO_Cuadro_de_cara.pdf",
+     "pagina": "8-9 (apdo. 15)"
+    }
+   },
+   {
+    "criterio": "Experiencia de años en DocuWare",
+    "puntos": 25.0,
+    "como_se_calcula": "Años como Partner acreditado de DocuWare: más de 5 años, 2 puntos; más de 10, 5; más de 15, 8; más de 20, 10. Entornos on-premise de complejidad equivalente: 1-2 entornos, 2 puntos; 3-4, 4; 6-7, 8; 8 o más, 10. Técnicos certificados: 1 técnico, 1 punto; 2, 3; 3, 4; 4 o más, 5.",
+    "tipo": "automático",
+    "cita": {
+     "documento": "02_ANEXO_Cuadro_de_cara.pdf",
+     "pagina": "9-10 (apdo. 15)"
+    }
+   }
+  ],
+  "formula_precio": "P = 75 × (PL − Pov) / (PL − Pob)",
+  "variables_formula": "P: puntuación. PL: precio de licitación. Pov: precio de la oferta valorada. Pob: precio de la oferta más baja.",
+  "anormalidad": "Puede ser anormal o desproporcionada la oferta más de 10 puntos porcentuales por debajo de la media aritmética de las ofertas admitidas. Se tramita según el art. 149 LCSP.",
+  "cruce_feed": "Coincide con AwardingCriteria del feed: Precio OBJ 75 y Experiencia de años en DocuWare OBJ 25. No hay criterios de juicio de valor.",
+  "citas": [
+   {
+    "documento": "02_ANEXO_Cuadro_de_cara.pdf",
+    "pagina": "8-11 (apdos. 15 y 18)"
+   }
+  ]
+ },
+ "cierre": {
+  "fecha": "2026-12-10",
+  "hora": "23:59",
+  "lugar": "Solo electrónica, en la Plataforma de Contratación del Sector Público, en un único sobre o archivo con el DEUC, el certificado del ROLECE, la oferta económica (Anexo II) y la documentación técnica.",
+  "cruce_feed": "El pliego da 10 días hábiles desde la publicación, hasta las 23:59. Contando desde el 25/11 y descontando el 7/12 (festivo trasladado del Día de la Constitución) y el 8/12, el plazo vence el 10/12/2026. Coincide con el feed: 10/12/2026, 23:59.",
+  "citas": [
+   {
+    "documento": "02_ANEXO_Cuadro_de_cara.pdf",
+    "pagina": "6 (apdo. 10), 7-8 (apdo. 15)"
+   }
+  ]
+ },
+ "notas": "Procedimiento abierto súper-simplificado (art. 159.6 LCSP): sin garantías y con formalización por aceptación de la resolución. Errata en el baremo de entornos on-premise: no puntúa el caso de exactamente 5 entornos (salta de 3-4 a 6-7). Solo encaja para partners de DocuWare: es sobre todo un suministro de licencias con 50 horas técnicas.",
+ "encaje": {
+  "solvencia_economica": "Volumen anual de negocio, en el mejor de los tres últimos ejercicios, de al menos el valor estimado (23.170 €). Se exime de acreditarla (art. 159.6.b LCSP).",
+  "solvencia_tecnica": "Suministros similares con un importe anual acumulado, en el año de mayor ejecución de los últimos cinco, de al menos el presupuesto de licitación (23.170 €). Se exime de acreditarla (art. 159.6.b LCSP).",
+  "clasificacion": "No consta exigencia de clasificación en los pliegos.",
+  "equipo_requerido": "No consta en pliegos ningún perfil mínimo. El baremo puntúa los años como Partner de DocuWare, la experiencia on-premise y los técnicos certificados en DocuWare (hasta 25 puntos).",
+  "subcontratacion_lotes": "Subcontratación no permitida. Sin lotes.",
+  "encaje_impulsax": "Bajo",
+  "motivo_encaje": "Es sobre todo una reventa de licencias DocuWare: hay que ser distribuidor del fabricante. El 25 % de la puntuación premia la antigüedad como Partner de DocuWare y los técnicos certificados. La bolsa de 50 h es accesoria.",
+  "citas": [
+   {
+    "documento": "02_ANEXO_Cuadro_de_cara.pdf",
+    "pagina": "2 (lotes), 3 (apdo. 4), 9-10 (apdo. 15), 16 (apdo. 34)"
+   }
+  ]
+ }
+}

@@ -1,0 +1,256 @@
+{
+ "_comentario": "Decisiones razonadas sobre las candidatas que salen de filter.py (temática amplia: CPV 72/48 + palabras clave). Clave = expediente. Cada decisión cita la evidencia leída (título/CPV del feed o PCAP/PPT). Criterio: entra si el trabajo principal o una parte sustancial es desarrollar, implantar, mantener o evolucionar software, webs, apps o soluciones de IA/datos; licencias/suscripciones solo si incluyen implantación o configuración relevante. Ante duda razonable, se incluye.",
+ "2026-065": {
+  "clasificacion": "INCLUIDA",
+  "motivo": "Implantación (análisis funcional, configuración, migración de datos y WebServices) y mantenimiento de la aplicación de RR. HH. y nóminas A3Innuva en SaaS.",
+  "evidencia": "PPT 01_PPT_2026-065---PPT.pdf, p. 1, apdo. 1 Objeto: 'implantación del programa informático de gestión de recursos humanos A3Innuva... análisis funcional, la configuración y puesta en funcionamiento... incluida la migración de los datos'."
+ },
+ "2026000129/SERV/HAC": {
+  "clasificacion": "INCLUIDA",
+  "motivo": "Mantenimiento de dos aplicaciones municipales (firma biométrica VIDsigner y control de presencia Evalos 8). Es mantenimiento de software en 2 lotes; CPV 72500000, 72267000 y 72200000.",
+  "evidencia": "PPT 01_PPT_PPT.pdf, índice: 'Lote 1: Mantenimiento del sistema de firma electrónica biométrica Vidsigner'; 'Lote 2: Mantenimiento de la aplicación de control de presencia'."
+ },
+ "2026-02": {
+  "clasificacion": "INCLUIDA",
+  "motivo": "Servicio integral de comunicación con una parte sustancial de desarrollo y evolución web: nuevas páginas y funcionalidades, mantenimiento del CMS, SEO y analítica, y análisis y requisitos de un CRM. Se incluye por la parte web y digital, aunque el núcleo sea comunicación.",
+  "evidencia": "PPT 01_PPT_PPTP_Comunicac.pdf, apdo. 3.7 'Desarrollo, gestión y evolución del entorno web y digital': 'Diseño e implementación de nuevas páginas y secciones. Desarrollo de nuevas funcionalidades… CRM'.",
+  "documentos_extra": [
+   {
+    "tipo": "Additional",
+    "nombre": "Ficha_expediente.pdf",
+    "uri": "https://www.contratacion.euskadi.eus/contenidos/anuncio_contratacion/expjaso744343/es_doc/adjuntos/fichaExpediente.pdf"
+   },
+   {
+    "tipo": "Additional",
+    "nombre": "Cuadro_Caracteristicas.pdf",
+    "uri": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6562009&R01HNoPortal=true"
+   }
+  ],
+  "fuente_web": "https://www.contratacion.euskadi.eus (ficha del expediente; el PCAP remite al Cuadro de Características, que no está en el feed de PLACSP)"
+ },
+ "CONMIX-0310/2026": {
+  "clasificacion": "INCLUIDA",
+  "motivo": "Sistema de digitalización y clasificación automática de documentos con IA más un chatbot para el espacio laboral (CPV 72212220, 48983000, 72420000, 72200000).",
+  "evidencia": "Feed (título/objeto): 'subministrament d’un sistema de digitalització i classificació automàtica de documents… usant IA… i d’un xatbot per l’espai laboral'."
+ },
+ "006_26001719": {
+  "clasificacion": "INCLUIDA",
+  "motivo": "Oficina técnica para planificar, coordinar y seguir los proyectos web y las apps del ICUB, y definir soluciones tecnológicas digitales (CPV 72220000). Entra por duda razonable: es consultoría y gestión de proyectos web, no programación directa.",
+  "evidencia": "PPT 01_PPT_006_26001719_P.pdf, p. 1, apdo. 1: 'servei d’oficina tècnica especialitzada… projectes web, aplicacions i altres serveis digitals'."
+ },
+ "310/26": {
+  "clasificacion": "INCLUIDA",
+  "motivo": "Licencias de DocuWare más una bolsa de 50 h de consultoría técnica para actualizar, adaptar o migrar la plataforma de gestión documental. Entra por duda razonable: incluye configuración y migración, aunque sea accesoria.",
+  "evidencia": "PPT 01_PPT_Pliego_de_pres.pdf, apdo. 1: 'bolsa de horas de consultoría técnica especializada, estimada en 50 horas… actualización, adaptación o migración técnica de la plataforma'."
+ },
+ "300/2026/00590": {
+  "clasificacion": "INCLUIDA",
+  "motivo": "Arrendamiento y mantenimiento de una plataforma web de clubes de lectura virtuales: salas, préstamo de ebooks, acceso web adaptable y accesibilidad según el RD 1112/2018. Entra por duda razonable: plataforma digital con puesta en marcha y mantenimiento.",
+  "evidencia": "PPT 01_PPT_29250643--PPTC.pdf, apdo. 1 Objeto: 'arrendamiento de una plataforma para la gestión de clubes de lectura virtual… como el mantenimiento de la plataforma'; apdo. 2.1."
+ },
+ "2026Qd600736": {
+  "clasificacion": "EXCLUIDA",
+  "motivo": "Suministro de gasóleo C (falso positivo de 'Desarrollo' en el nombre de la AECID).",
+  "evidencia": "Título y CPV 09134000 (gasóleo)."
+ },
+ "LIC_000014/2026": {
+  "clasificacion": "EXCLUIDA",
+  "motivo": "Suministro de hardware en 7 lotes (portátiles, monitores, punteros, mochilas, punto de acceso) y una licencia de AutoCAD LT (lote 4, 1.500 €) sin implantación.",
+  "evidencia": "Feed: lotes 1-7; lote 4 'Llicència de programari AutoCAD LT'."
+ },
+ "2026/7318": {
+  "clasificacion": "EXCLUIDA",
+  "motivo": "Carpintería exterior (falso positivo de 'Fondo Europeo de Desarrollo Regional').",
+  "evidencia": "Título y CPV 44221000."
+ },
+ "2026/7316": {
+  "clasificacion": "EXCLUIDA",
+  "motivo": "Paneles fonoabsorbentes (falso positivo de FEDER).",
+  "evidencia": "Título y CPV 44112600."
+ },
+ "2026/5/S806 Fregenal de la Sierra": {
+  "clasificacion": "EXCLUIDA",
+  "motivo": "Licencia de uso de dominio público (caseta municipal): no es software.",
+  "evidencia": "Título y CPV 70200000."
+ },
+ "1216/2026": {
+  "clasificacion": "EXCLUIDA",
+  "motivo": "Licencia de uso de dominio público (barra de bar).",
+  "evidencia": "Título y CPV 55410000."
+ },
+ "34/2026": {
+  "clasificacion": "EXCLUIDA",
+  "motivo": "Suministro de material informático, electrónico y electrodomésticos (hardware).",
+  "evidencia": "Título y CPV 30000000, 32300000 y 39700000."
+ },
+ "891/2026": {
+  "clasificacion": "EXCLUIDA",
+  "motivo": "Espectáculo itinerante (falso positivo de 'desarrollo').",
+  "evidencia": "Título y CPV 92310000."
+ },
+ "871/2026": {
+  "clasificacion": "EXCLUIDA",
+  "motivo": "Espectáculo itinerante (falso positivo de 'desarrollo').",
+  "evidencia": "Título y CPV 92310000."
+ },
+ "CON-SERV-2026000086": {
+  "clasificacion": "EXCLUIDA",
+  "motivo": "Organización de una media maratón (falso positivo de 'desarrollo').",
+  "evidencia": "Título y CPV 92600000."
+ },
+ "2026CONTRA000112": {
+  "clasificacion": "EXCLUIDA",
+  "motivo": "Compra de 3 licencias de Autodesk AEC Collection, sin implantación ni desarrollo.",
+  "evidencia": "Título: 'adquisición de tres licencias de Autodesk…'; CPV 48321000."
+ },
+ "P4103400J-2026/000463-PCA": {
+  "clasificacion": "EXCLUIDA",
+  "motivo": "Total de 675.000 €. Único lote por debajo de 70 k€: el C (68.471,13 €), que es equipamiento de red, tótems y megafonía IP (hardware y telecomunicaciones). El lote de software (E, Plataforma Municipal de Gestión Urbana) cuesta 96.038,57 € y supera el umbral.",
+  "evidencia": "PPT 01_PPT_1795420467222_.pdf, p. 27, apdo. 5.3 'LOTE C — Redes, comunicaciones e información ciudadana… CPV 32420000-3 Equipo de red'; tabla de lotes: E 96.038,57 €."
+ },
+ "S-04790-2026": {
+  "clasificacion": "EXCLUIDA",
+  "motivo": "Línea de internet por fibra y firewall en Londres (telecomunicaciones).",
+  "evidencia": "Título; CPV 72411000 (proveedor de internet)."
+ },
+ "PAS 05 - 2026": {
+  "clasificacion": "EXCLUIDA",
+  "motivo": "Asistencia técnica en sostenibilidad urbana (falso positivo de 'implantación').",
+  "evidencia": "Título y CPV 73200000 y 79311000."
+ },
+ "1126.1026R": {
+  "clasificacion": "EXCLUIDA",
+  "motivo": "Suministro e instalación de megafonía (hardware audiovisual).",
+  "evidencia": "Título; CPV 48952000 (sistemas de megafonía)."
+ },
+ "26/ANT/59252": {
+  "clasificacion": "EXCLUIDA",
+  "motivo": "Licencia de ChemDraw con mantenimiento y soporte del fabricante, sin implantación ni desarrollo.",
+  "evidencia": "Título: 'Suministro final de la licencia Signals ChemDraw… con cobertura de servicios de mantenimiento y soporte'."
+ },
+ "2026/EA15/00002788": {
+  "clasificacion": "EXCLUIDA",
+  "motivo": "Apoyo logístico y distribución de material informático: no es software.",
+  "evidencia": "Título y CPV 63100000."
+ },
+ "5100078959 AM suministro equipos informáticos": {
+  "clasificacion": "EXCLUIDA",
+  "motivo": "Acuerdo marco de suministro de portátiles (hardware).",
+  "evidencia": "Título y CPV 30213100."
+ },
+ "962/2026": {
+  "clasificacion": "EXCLUIDA",
+  "motivo": "Mantenimiento de hardware in situ en 4 lotes: servidores Huawei, librerías de cintas IBM, centralita Mitel y HPE SimpliVity.",
+  "evidencia": "PPT 01_PPT_Agiri_teknikoa.pdf, pp. 1-4: 'servicio de mantenimiento ONSITE de los materiales… LOTE 1 HUAWEI… LOTE 2 Librería IBM… LOTE 3 Mitel… LOTE 4 HPE Simplivity'."
+ },
+ "2026/CO_SSUM/0046": {
+  "clasificacion": "EXCLUIDA",
+  "motivo": "Renovación del soporte del fabricante de 10 licencias perpetuas de CA-Plex, sin desarrollo, implantación ni configuración.",
+  "evidencia": "PPT 01_PPT_5994839_CO_Pli.pdf, p. 2, apdo. 1: 'contratación del soporte y mantenimiento hasta el 31 de diciembre de 2029 de 10 licencias CA-Plex 7 perpetuas'."
+ },
+ "PcPG/2026/829652": {
+  "clasificacion": "EXCLUIDA",
+  "motivo": "Suministro de suscripciones de un software comercial (dictado Invox) sin servicios de implantación. El feed no trae pliegos; se decide por el objeto publicado.",
+  "evidencia": "Feed: 'Contratación del suministro de las suscripciones del software comercial para la textualización y el dictado Invox'; CPV 48000000."
+ },
+ "8004330008-2026-0011604": {
+  "clasificacion": "EXCLUIDA",
+  "motivo": "Renovación de la suscripción SaaS de GLPI con hosting, mantenimiento y soporte, sin desarrollo ni implantación nueva: la plataforma ya existe y las licencias empiezan al acabar las actuales.",
+  "evidencia": "PPT 01_PPT_PPT_8004330008.pdf, p. 3 'subministrament de la plataforma GLPI en modalitat SaaS'; p. 8 'Les llicències han d’entrar en vigor a l’acabament de l’actual'."
+ },
+ "914787/26": {
+  "clasificacion": "EXCLUIDA",
+  "motivo": "Renovación de suscripciones de licencias de BIMcollab, sin servicios.",
+  "evidencia": "PPT 01_PPT_914787-26_plec.pdf, apdo. 3: 'subministrament de les subscripcions de llicències dels programaris BIMcollab Zoom Pro… i BIMcollab Nexus'."
+ },
+ "006_26001948": {
+  "clasificacion": "EXCLUIDA",
+  "motivo": "Alquiler de infraestructura e iluminación para eventos (falso positivo de 'desenvolupament').",
+  "evidencia": "Título y CPV 79952000 y 45237000."
+ },
+ "PR-2027-50": {
+  "clasificacion": "EXCLUIDA",
+  "motivo": "Anonimización documental por unidades (gestión documental manual y accesibilidad de documentos); no es desarrollo de software.",
+  "evidencia": "PPT 01_PPT_50_PPT_S.pdf, apdo. 2: 'servei de prestació de treballs tècnics de gestió documental especialitzat per anonimitzar dades personals… la unitat de mesura… anonimització completa d’un document'."
+ },
+ "A/SUM-042476/2026": {
+  "clasificacion": "EXCLUIDA",
+  "motivo": "Suministro de alimentos (falso positivo de 'desarrollo').",
+  "evidencia": "Título y CPV 15800000."
+ },
+ "2611MS04": {
+  "clasificacion": "EXCLUIDA",
+  "motivo": "Renovación de suscripciones de Red Hat, sin servicios.",
+  "evidencia": "Título: 'Renovar per un any més la subscripció de les llicències de RedHat actuals'; CPV 48700000."
+ },
+ "CP00155/2026": {
+  "clasificacion": "EXCLUIDA",
+  "motivo": "Fecha: el primer anuncio en el perfil es del 27/10/2026; el DOC_CN del 24/11 es una actualización. Tampoco es desarrollo: es la publicación de ofertas en un portal de empleo.",
+  "evidencia": "Feed ValidNoticeInfo: primer DOC_CN 2026-10-27."
+ },
+ "2026/ETSAE0287/00001490E": {
+  "clasificacion": "EXCLUIDA",
+  "motivo": "Fecha: primer anuncio del 10/11/2026 y cierre el 25/11. Además es hardware (aula CIS).",
+  "evidencia": "Feed: primer DOC_CN 2026-11-10; CPV 30200000."
+ },
+ "PC-2026-053": {
+  "clasificacion": "EXCLUIDA",
+  "motivo": "Fecha: primer anuncio del 30/10/2026. Es suministro de electricidad.",
+  "evidencia": "Feed: primer DOC_CN 2026-10-30; CPV 09310000."
+ },
+ "55027/2026": {
+  "clasificacion": "EXCLUIDA",
+  "motivo": "Fecha: primer anuncio del 09/11/2026 y cierre el 26/11. El DOC_CN del 24/11 es una actualización, no una publicación nueva. Temáticamente sí encajaría (mantenimiento de software EUROCOP).",
+  "evidencia": "Feed: primer DOC_CN 2026-11-09."
+ },
+ "26/ANT/54046": {
+  "clasificacion": "EXCLUIDA",
+  "motivo": "Fecha: primer anuncio del 13/11/2026. Además es una renovación de licencias de Toad sin servicios.",
+  "evidencia": "Feed: primer DOC_CN 2026-11-13."
+ },
+ "GEST-PPT-SERCOM-11.26": {
+  "clasificacion": "EXCLUIDA",
+  "motivo": "El 24/11 solo se publicó un anuncio previo (DOC_PIN), no un anuncio de licitación. Además es un servicio de comunicaciones (telecomunicaciones).",
+  "evidencia": "Feed: solo DOC_PIN 2026-11-24; estado 'Anuncio Previo' en el buscador web."
+ },
+ "1952": {
+  "clasificacion": "EXCLUIDA",
+  "motivo": "Fecha: primer anuncio del 02/11/2026 y cierre el 16/11. Los DOC_CN posteriores (16, 18, 24, 25 y 27/11) son actualizaciones del expediente en la plataforma de Euskadi.",
+  "evidencia": "Feed (agregadas): DOC_CN 2026-11-02 (perfil); estado EV."
+ },
+ "50/2026-8044F": {
+  "clasificacion": "EXCLUIDA",
+  "motivo": "Fecha: primer anuncio del 10/11/2026; ya resuelta. Además es una licencia de backup sin servicios.",
+  "evidencia": "Feed: primer DOC_CN 2026-11-10."
+ },
+ "1223/2026": {
+  "clasificacion": "EXCLUIDA",
+  "motivo": "Fecha: primer anuncio en el perfil del 20/11/2026. El DOC_CN del 24/11 es una nueva versión del anuncio (por eso el buscador web lo saca con fecha 24/11). Temáticamente es asistencia técnica al departamento de informática.",
+  "evidencia": "Feed (agregadas): DOC_CN perfil 2026-11-20 y 2026-11-24."
+ },
+ "AS102612.005": {
+  "clasificacion": "EXCLUIDA",
+  "motivo": "Fecha: primer anuncio del 27/10/2026. Es consultoría organizativa.",
+  "evidencia": "Feed: primer DOC_CN 2026-10-27; CPV 79400000."
+ },
+ "10/2026": {
+  "clasificacion": "EXCLUIDA",
+  "motivo": "Fecha: primer anuncio del 02/11/2026. Son suscripciones de Autodesk.",
+  "evidencia": "Feed: primer DOC_CN 2026-11-02."
+ },
+ "26/085": {
+  "clasificacion": "EXCLUIDA",
+  "motivo": "Fecha: primer anuncio del 29/10/2026. Es un plan de igualdad.",
+  "evidencia": "Feed: primer DOC_CN 2026-10-29; CPV 98200000."
+ },
+ "33/2026": {
+  "clasificacion": "EXCLUIDA",
+  "motivo": "Fecha: primer anuncio del 11/11/2026. Es soporte de Fortinet (seguridad de red).",
+  "evidencia": "Feed: primer DOC_CN 2026-11-11."
+ },
+ "80/26": {
+  "clasificacion": "EXCLUIDA",
+  "motivo": "Fecha: primer anuncio del 16/10/2026. Es dinamización social.",
+  "evidencia": "Feed: primer DOC_CN 2026-10-16; CPV 80310000."
+ }
+}
