@@ -8,8 +8,8 @@ El 2026-12-05 se publicaron **0 licitaciones** de desarrollo web, software o IA 
 
 | Paso | Nº |
 |---|---:|
-| Entradas descargadas (todas las versiones, ambos feeds) | 398 |
-| Licitaciones únicas (deduplicado por id) | 398 |
+| Entradas descargadas (todas las versiones, ambos feeds) | 399 |
+| Licitaciones únicas (deduplicado por id) | 399 |
 | Publicadas ese día (primer DOC_CN en perfil) | 0 |
 | Casos límite de fecha (DOC_CN repetido o solo PIN) revisados | 0 |
 | Temática web/software/IA (CPV 72/48 o palabras clave) | 0 |
@@ -45,7 +45,7 @@ El 2026-12-05 se publicaron **0 licitaciones** de desarrollo web, software o IA 
 
 - *Contraste con el buscador web:* No se contrastó (no hay listado del buscador web guardado).
 - *Última actualización vista en el feed placsp:* 2026-11-30T20:07:41.554+01:00 (NO cubre el día completo: se reprocesará)
-- *Última actualización vista en el feed agregadas:* 2026-12-03T18:41:56.664+01:00 (NO cubre el día completo: se reprocesará)
+- *Última actualización vista en el feed agregadas:* 2026-12-07T19:12:53.055+01:00
 
 
 ## Descartadas tras revisión (temática o fecha)
