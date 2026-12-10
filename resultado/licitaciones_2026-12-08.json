@@ -3,34 +3,34 @@
  "embudo": [
   {
    "paso": "Entradas descargadas (todas las versiones, ambos feeds)",
-   "n": 399
+   "n": 7119
   },
   {
    "paso": "Licitaciones únicas (deduplicado por id)",
-   "n": 399
+   "n": 6885
   },
   {
    "paso": "Publicadas ese día (primer DOC_CN en perfil)",
-   "n": 0
+   "n": 22
   },
   {
    "paso": "Casos límite de fecha (DOC_CN repetido o solo PIN) revisados",
-   "n": 0
+   "n": 27
   },
   {
    "paso": "Temática web/software/IA (CPV 72/48 o palabras clave)",
-   "n": 0
+   "n": 9
   },
   {
    "paso": "Con importe sin IVA < 70.000 € (candidatas revisadas)",
-   "n": 0
+   "n": 2
   },
   {
    "paso": "INCLUIDAS tras revisión manual con evidencia",
-   "n": 0
+   "n": 2
   }
  ],
- "resumen": "El 2026-12-08 se publicaron **0 licitaciones** de desarrollo web, software o IA con presupuesto base de licitación inferior a 70.000 € sin IVA, por un total de 0,00 € sin IVA. Por origen: 0 de perfiles de PLACSP y 0 de plataformas autonómicas agregadas. El primer cierre es el —. Se revisaron 0 candidatas: 0 se excluyeron con evidencia (temática o fecha real de publicación) y 0 temáticas quedaron fuera por importe. Los 4 bloques de todas las incluidas se extrajeron de los pliegos, con cita. Encaje con Impulsax: .",
+ "resumen": "El 2026-12-08 se publicaron **2 licitaciones** de desarrollo web, software o IA con presupuesto base de licitación inferior a 70.000 € sin IVA, por un total de 82.495,51 € sin IVA. Por origen: 2 de perfiles de PLACSP y 0 de plataformas autonómicas agregadas. El primer cierre es el 2026-12-22. De 2 candidatas, **2 están sin revisar** y se incluyen por defecto (ejecución automática: pueden contener falsos positivos), 0 excluidas con evidencia y 7 temáticas quedaron fuera por importe. Extracción pendiente en: 1860835T/2026, 2026/ETSAE0038/00007306E. Encaje con Impulsax: pendiente 2 (1860835T/2026, 2026/ETSAE0038/00007306E).",
  "metodologia": {
   "Fuentes": {
    "Feed PLACSP (perfiles)": "Sindicación 643, licitacionesPerfilesContratanteCompleto3: ZIP mensual (y siguiente, parcial) + feed vivo como respaldo. Cabecera Accept: application/atom+xml y User-Agent de navegador (sin ello el WAF devuelve 'Request Rejected').",
@@ -50,12 +50,148 @@
   },
   "Cobertura": {
    "Contraste con el buscador web": "No se contrastó (no hay listado del buscador web guardado).",
-   "Última actualización vista en el feed placsp": "2026-11-30T20:07:41.554+01:00 (NO cubre el día completo: se reprocesará)",
-   "Última actualización vista en el feed agregadas": "2026-12-07T19:12:53.055+01:00 (NO cubre el día completo: se reprocesará)"
+   "Última actualización vista en el feed placsp": "2026-12-10T20:12:55.147+01:00",
+   "Última actualización vista en el feed agregadas": "2026-12-09T15:14:31.562+01:00"
   }
  },
  "cobertura": {},
- "incluidas": [],
+ "incluidas": [
+  {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21088983",
+   "expediente": "1860835T/2026",
+   "organo": "Alcaldía del Ayuntamiento de Crevillent",
+   "titulo": "Adquisición de licencias de Windows Server 2025 Datacenter, licencias RDS CAL y licencias Office 2024",
+   "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=FNaH6VJ5rE2FlFRHfEzEaw%3D%3D",
+   "cpv": [
+    "48000000",
+    "48920000"
+   ],
+   "procedimiento": "14",
+   "tipo_contrato": "Suministros",
+   "fuente": "placsp",
+   "provincia": "Alicante/Alacant",
+   "importe_sin_iva": 49526.31,
+   "importe_con_iva": 59926.84,
+   "valor_estimado": 49526.31,
+   "cierre_fecha": "2026-12-22",
+   "cierre_hora": "23:59:00",
+   "clasificacion": "INCLUIDA",
+   "motivo": "Sin revisar (inclusión por defecto)",
+   "evidencia": "",
+   "criterio_cambia": [],
+   "extraccion": {
+    "expediente": "1860835T/2026",
+    "estado_extraccion": "pendiente de extracción",
+    "que_piden": {
+     "resumen": "Adquisición de licencias de Windows Server 2025 Datacenter, licencias RDS CAL y licencias Office 2024",
+     "citas": []
+    },
+    "cuanto_pagan": {
+     "importe_sin_iva": 49526.31,
+     "importe_con_iva": 59926.84,
+     "valor_estimado": 49526.31,
+     "duracion": "15 días",
+     "prorrogas": "No consta en pliegos",
+     "forma_pago": "No consta en pliegos",
+     "lotes": null,
+     "discrepancias_feed": null,
+     "citas": []
+    },
+    "baremo": {
+     "criterios": [
+      {
+       "criterio": "Precio",
+       "puntos": 100.0,
+       "como_se_calcula": "Según feed (detalle pendiente de extracción del pliego)",
+       "tipo": "automático",
+       "cita": null
+      }
+     ],
+     "formula_precio": "No consta en pliegos",
+     "variables_formula": null,
+     "anormalidad": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "cierre": {
+     "fecha": "2026-12-22",
+     "hora": "23:59",
+     "lugar": "https://contrataciondelestado.es",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "encaje": null,
+    "notas": "Datos del feed CODICE; pendiente de leer los pliegos."
+   }
+  },
+  {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21088993",
+   "expediente": "2026/ETSAE0038/00007306E",
+   "organo": "Jefatura de Intendencia de Asuntos Económicos Centro",
+   "titulo": "TA ABSA/Mantenimiento de las carretillas elevadoras del Parque y Centro de Mantenimiento de Sistemas de Hardware y Software en los talleres compartidos en el Acuartelamiento Zarco del Valle.",
+   "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=jSeMmIv6dbmFlFRHfEzEaw%3D%3D",
+   "cpv": [
+    "50530000"
+   ],
+   "procedimiento": "Abierto simplificado",
+   "tipo_contrato": "Servicios",
+   "fuente": "placsp",
+   "provincia": "Comunidad de Madrid",
+   "importe_sin_iva": 32969.2,
+   "importe_con_iva": 39892.73,
+   "valor_estimado": 32969.2,
+   "cierre_fecha": "2026-12-22",
+   "cierre_hora": "17:00:00",
+   "clasificacion": "INCLUIDA",
+   "motivo": "Sin revisar (inclusión por defecto)",
+   "evidencia": "",
+   "criterio_cambia": [],
+   "extraccion": {
+    "expediente": "2026/ETSAE0038/00007306E",
+    "estado_extraccion": "pendiente de extracción",
+    "que_piden": {
+     "resumen": "TA ABSA/Mantenimiento de las carretillas elevadoras del Parque y Centro de Mantenimiento de Sistemas de Hardware y Software en los talleres compartidos en el Acuartelamiento Zarco del Valle.",
+     "citas": []
+    },
+    "cuanto_pagan": {
+     "importe_sin_iva": 32969.2,
+     "importe_con_iva": 39892.73,
+     "valor_estimado": 32969.2,
+     "duracion": "2027-01-01 a 2027-11-30",
+     "prorrogas": "No consta en pliegos",
+     "forma_pago": "No consta en pliegos",
+     "lotes": null,
+     "discrepancias_feed": null,
+     "citas": []
+    },
+    "baremo": {
+     "criterios": [
+      {
+       "criterio": "Descuento Lineal",
+       "puntos": 100.0,
+       "como_se_calcula": "Según feed (detalle pendiente de extracción del pliego)",
+       "tipo": "automático",
+       "cita": null
+      }
+     ],
+     "formula_precio": "No consta en pliegos",
+     "variables_formula": null,
+     "anormalidad": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "cierre": {
+     "fecha": "2026-12-22",
+     "hora": "17:00",
+     "lugar": "https://contrataciondelestado.es",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "encaje": null,
+    "notas": "Datos del feed CODICE; pendiente de leer los pliegos."
+   }
+  }
+ ],
  "excluidas": [],
- "sobre_umbral": 0
+ "sobre_umbral": 7
 }

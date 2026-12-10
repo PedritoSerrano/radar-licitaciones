@@ -3,34 +3,34 @@
  "embudo": [
   {
    "paso": "Entradas descargadas (todas las versiones, ambos feeds)",
-   "n": 399
+   "n": 7119
   },
   {
    "paso": "Licitaciones únicas (deduplicado por id)",
-   "n": 399
+   "n": 6885
   },
   {
    "paso": "Publicadas ese día (primer DOC_CN en perfil)",
-   "n": 0
+   "n": 57
   },
   {
    "paso": "Casos límite de fecha (DOC_CN repetido o solo PIN) revisados",
-   "n": 1
+   "n": 105
   },
   {
    "paso": "Temática web/software/IA (CPV 72/48 o palabras clave)",
-   "n": 0
+   "n": 17
   },
   {
    "paso": "Con importe sin IVA < 70.000 € (candidatas revisadas)",
-   "n": 0
+   "n": 2
   },
   {
    "paso": "INCLUIDAS tras revisión manual con evidencia",
-   "n": 0
+   "n": 2
   }
  ],
- "resumen": "El 2026-12-07 se publicaron **0 licitaciones** de desarrollo web, software o IA con presupuesto base de licitación inferior a 70.000 € sin IVA, por un total de 0,00 € sin IVA. Por origen: 0 de perfiles de PLACSP y 0 de plataformas autonómicas agregadas. El primer cierre es el —. Se revisaron 0 candidatas: 0 se excluyeron con evidencia (temática o fecha real de publicación) y 0 temáticas quedaron fuera por importe. Los 4 bloques de todas las incluidas se extrajeron de los pliegos, con cita. Encaje con Impulsax: .",
+ "resumen": "El 2026-12-07 se publicaron **2 licitaciones** de desarrollo web, software o IA con presupuesto base de licitación inferior a 70.000 € sin IVA, por un total de 303.820,03 € sin IVA. Por origen: 2 de perfiles de PLACSP y 0 de plataformas autonómicas agregadas. El primer cierre es el 2026-12-22. De 2 candidatas, **2 están sin revisar** y se incluyen por defecto (ejecución automática: pueden contener falsos positivos), 0 excluidas con evidencia y 15 temáticas quedaron fuera por importe. Extracción pendiente en: SER-26-0390-MIC, ITER-2026-10. Encaje con Impulsax: pendiente 2 (SER-26-0390-MIC, ITER-2026-10).",
  "metodologia": {
   "Fuentes": {
    "Feed PLACSP (perfiles)": "Sindicación 643, licitacionesPerfilesContratanteCompleto3: ZIP mensual (y siguiente, parcial) + feed vivo como respaldo. Cabecera Accept: application/atom+xml y User-Agent de navegador (sin ello el WAF devuelve 'Request Rejected').",
@@ -50,12 +50,150 @@
   },
   "Cobertura": {
    "Contraste con el buscador web": "No se contrastó (no hay listado del buscador web guardado).",
-   "Última actualización vista en el feed placsp": "2026-11-30T20:07:41.554+01:00 (NO cubre el día completo: se reprocesará)",
-   "Última actualización vista en el feed agregadas": "2026-12-07T19:12:53.055+01:00 (NO cubre el día completo: se reprocesará)"
+   "Última actualización vista en el feed placsp": "2026-12-10T20:12:55.147+01:00",
+   "Última actualización vista en el feed agregadas": "2026-12-09T15:14:31.562+01:00"
   }
  },
  "cobertura": {},
- "incluidas": [],
+ "incluidas": [
+  {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21076944",
+   "expediente": "ITER-2026-10",
+   "organo": "Gerencia del Instituto Tecnológico y de Energías Renovables S.A.",
+   "titulo": "Suministros y obras, por lotes, para el desarrollo de actuaciones del proyecto Renaturmac.",
+   "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=gMAK6s1qK5BPpzdqOdhuWg%3D%3D",
+   "cpv": [
+    "45200000",
+    "34928470",
+    "31711000",
+    "38341500",
+    "31321000",
+    "45112700",
+    "45310000",
+    "31161000",
+    "31520000",
+    "31680000",
+    "34928400",
+    "38127000",
+    "45232100",
+    "45112710",
+    "45261420",
+    "31527200",
+    "31711100"
+   ],
+   "procedimiento": "Normas internas",
+   "tipo_contrato": "Obras",
+   "fuente": "placsp",
+   "provincia": "Tenerife",
+   "importe_sin_iva": 179820.03,
+   "importe_con_iva": 192407.43,
+   "valor_estimado": 205245.57,
+   "cierre_fecha": "2027-01-07",
+   "cierre_hora": "23:59:00",
+   "clasificacion": "INCLUIDA",
+   "motivo": "Sin revisar (inclusión por defecto)",
+   "evidencia": "",
+   "criterio_cambia": [],
+   "extraccion": {
+    "expediente": "ITER-2026-10",
+    "estado_extraccion": "pendiente de extracción",
+    "que_piden": {
+     "resumen": "Suministros y obras, por lotes, para el desarrollo de actuaciones del proyecto Renaturmac.",
+     "citas": []
+    },
+    "cuanto_pagan": {
+     "importe_sin_iva": 179820.03,
+     "importe_con_iva": 192407.43,
+     "valor_estimado": 205245.57,
+     "duracion": "6 meses",
+     "prorrogas": "No se establece prórroga alguna para la ejecución de las obras ni de los suministros.",
+     "forma_pago": "No consta en pliegos",
+     "lotes": null,
+     "discrepancias_feed": null,
+     "citas": []
+    },
+    "baremo": {
+     "criterios": [],
+     "formula_precio": "No consta en pliegos",
+     "variables_formula": null,
+     "anormalidad": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "cierre": {
+     "fecha": "2027-01-07",
+     "hora": "23:59",
+     "lugar": "https://contrataciondelestado.es",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "encaje": null,
+    "notas": "Datos del feed CODICE; pendiente de leer los pliegos."
+   }
+  },
+  {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21077002",
+   "expediente": "SER-26-0390-MIC",
+   "organo": "Gerencia umivale Activa, Mutua Colaboradora con la Seguridad Social número 3",
+   "titulo": "Contratación del suministro y servicios necesarios para la implantación piloto y validación de una solución integral de atención digital y gestión de turnos en los Centros Asistenciales de umivale Activa.",
+   "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=7pMRBObXT7%2FzAq95uGTrDQ%3D%3D",
+   "cpv": [
+    "72200000",
+    "51611100",
+    "72260000",
+    "50312000"
+   ],
+   "procedimiento": "Abierto",
+   "tipo_contrato": "Servicios",
+   "fuente": "placsp",
+   "provincia": null,
+   "importe_sin_iva": 124000.0,
+   "importe_con_iva": 150040.0,
+   "valor_estimado": 124000.0,
+   "cierre_fecha": "2026-12-22",
+   "cierre_hora": "14:00:00",
+   "clasificacion": "INCLUIDA",
+   "motivo": "Sin revisar (inclusión por defecto)",
+   "evidencia": "",
+   "criterio_cambia": [],
+   "extraccion": {
+    "expediente": "SER-26-0390-MIC",
+    "estado_extraccion": "pendiente de extracción",
+    "que_piden": {
+     "resumen": "Contratación del suministro y servicios necesarios para la implantación piloto y validación de una solución integral de atención digital y gestión de turnos en los Centros Asistenciales de umivale Activa.",
+     "citas": []
+    },
+    "cuanto_pagan": {
+     "importe_sin_iva": 124000.0,
+     "importe_con_iva": 150040.0,
+     "valor_estimado": 124000.0,
+     "duracion": "6 meses",
+     "prorrogas": "No consta en pliegos",
+     "forma_pago": "No consta en pliegos",
+     "lotes": null,
+     "discrepancias_feed": null,
+     "citas": []
+    },
+    "baremo": {
+     "criterios": [],
+     "formula_precio": "No consta en pliegos",
+     "variables_formula": null,
+     "anormalidad": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "cierre": {
+     "fecha": "2026-12-22",
+     "hora": "14:00",
+     "lugar": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "encaje": null,
+    "notas": "Datos del feed CODICE; pendiente de leer los pliegos."
+   }
+  }
+ ],
  "excluidas": [],
- "sobre_umbral": 0
+ "sobre_umbral": 15
 }

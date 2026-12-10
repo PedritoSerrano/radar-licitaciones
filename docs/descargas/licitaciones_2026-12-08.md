@@ -2,24 +2,114 @@
 
 ## Resumen ejecutivo
 
-El 2026-12-08 se publicaron **0 licitaciones** de desarrollo web, software o IA con presupuesto base de licitación inferior a 70.000 € sin IVA, por un total de 0,00 € sin IVA. Por origen: 0 de perfiles de PLACSP y 0 de plataformas autonómicas agregadas. El primer cierre es el —. Se revisaron 0 candidatas: 0 se excluyeron con evidencia (temática o fecha real de publicación) y 0 temáticas quedaron fuera por importe. Los 4 bloques de todas las incluidas se extrajeron de los pliegos, con cita. Encaje con Impulsax: .
+El 2026-12-08 se publicaron **2 licitaciones** de desarrollo web, software o IA con presupuesto base de licitación inferior a 70.000 € sin IVA, por un total de 82.495,51 € sin IVA. Por origen: 2 de perfiles de PLACSP y 0 de plataformas autonómicas agregadas. El primer cierre es el 2026-12-22. De 2 candidatas, **2 están sin revisar** y se incluyen por defecto (ejecución automática: pueden contener falsos positivos), 0 excluidas con evidencia y 7 temáticas quedaron fuera por importe. Extracción pendiente en: 1860835T/2026, 2026/ETSAE0038/00007306E. Encaje con Impulsax: pendiente 2 (1860835T/2026, 2026/ETSAE0038/00007306E).
 
 ### Embudo
 
 | Paso | Nº |
 |---|---:|
-| Entradas descargadas (todas las versiones, ambos feeds) | 399 |
-| Licitaciones únicas (deduplicado por id) | 399 |
-| Publicadas ese día (primer DOC_CN en perfil) | 0 |
-| Casos límite de fecha (DOC_CN repetido o solo PIN) revisados | 0 |
-| Temática web/software/IA (CPV 72/48 o palabras clave) | 0 |
-| Con importe sin IVA < 70.000 € (candidatas revisadas) | 0 |
-| INCLUIDAS tras revisión manual con evidencia | 0 |
+| Entradas descargadas (todas las versiones, ambos feeds) | 7119 |
+| Licitaciones únicas (deduplicado por id) | 6885 |
+| Publicadas ese día (primer DOC_CN en perfil) | 22 |
+| Casos límite de fecha (DOC_CN repetido o solo PIN) revisados | 27 |
+| Temática web/software/IA (CPV 72/48 o palabras clave) | 9 |
+| Con importe sin IVA < 70.000 € (candidatas revisadas) | 2 |
+| INCLUIDAS tras revisión manual con evidencia | 2 |
 
 ### Tabla general
 
 | # | Expediente | Órgano | Título | Sin IVA | Con IVA | Cierre | Fuente | Encaje Impulsax |
 |---:|---|---|---|---:|---:|---|---|---|
+| 1 | [1860835T/2026](https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=FNaH6VJ5rE2FlFRHfEzEaw%3D%3D) | Alcaldía del Ayuntamiento de Crevillent | Adquisición de licencias de Windows Server 2025 Datacenter, licencias RDS CAL y licencias Office 2024 | 49.526,31 € | 59.926,84 € | 2026-12-22 23:59 | PLACSP | pendiente |
+| 2 | [2026/ETSAE0038/00007306E](https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=jSeMmIv6dbmFlFRHfEzEaw%3D%3D) | Jefatura de Intendencia de Asuntos Económicos Centro | TA ABSA/Mantenimiento de las carretillas elevadoras del Parque y Centro de Mantenimiento de Sistemas de Hardware y Softw | 32.969,20 € | 39.892,73 € | 2026-12-22 17:00 | PLACSP | pendiente |
+
+## 1. Adquisición de licencias de Windows Server 2025 Datacenter, licencias RDS CAL y licencias Office 2024
+
+- **Expediente:** 1860835T/2026
+- **Órgano de contratación:** Alcaldía del Ayuntamiento de Crevillent (Crevillent > Ayuntamientos > Alicante > Comunidad Valenciana > ENTIDADES LOCALES > Sector Público)
+- **Enlace:** https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=FNaH6VJ5rE2FlFRHfEzEaw%3D%3D
+- **CPV:** 48000000, 48920000 · **Procedimiento:** 14 · **Tipo:** Suministros
+- **Por qué entra:** Sin revisar (inclusión por defecto)
+- **Estado de la extracción:** pendiente de extracción
+
+### Qué piden
+
+Adquisición de licencias de Windows Server 2025 Datacenter, licencias RDS CAL y licencias Office 2024
+
+*Fuente: *
+
+### Cuánto pagan
+
+- Importe sin IVA: **49.526,31 €** · con IVA: **59.926,84 €** · valor estimado: 49.526,31 €
+- Duración: 15 días
+- Prórrogas: No consta en pliegos
+- Forma de pago: No consta en pliegos
+
+*Fuente: *
+
+### Baremo
+
+| Criterio | Puntos | Cómo se calcula | Tipo |
+|---|---:|---|---|
+| Precio | 100 | Según feed (detalle pendiente de extracción del pliego) | automático |
+
+- **Fórmula del precio:** No consta en pliegos
+- **Ofertas anormalmente bajas:** No consta en pliegos
+
+*Fuente: *
+
+### Cierre
+
+- **Fecha y hora:** 2026-12-22 23:59
+- **Dónde se presenta:** https://contrataciondelestado.es
+
+*Fuente: *
+
+> Nota: Datos del feed CODICE; pendiente de leer los pliegos.
+
+## 2. TA ABSA/Mantenimiento de las carretillas elevadoras del Parque y Centro de Mantenimiento de Sistemas de Hardware y Software en los talleres compartidos en el Acuartelamiento Zarco del Valle.
+
+- **Expediente:** 2026/ETSAE0038/00007306E
+- **Órgano de contratación:** Jefatura de Intendencia de Asuntos Económicos Centro (SAECO de la Jefatura de Intendencia de Asuntos Económicos del Centro > Ejército de Tierra > Ministerio de Defensa > ADMINISTRACIÓN GENERAL DEL ESTADO > Sector Público)
+- **Enlace:** https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=jSeMmIv6dbmFlFRHfEzEaw%3D%3D
+- **CPV:** 50530000 · **Procedimiento:** Abierto simplificado · **Tipo:** Servicios
+- **Por qué entra:** Sin revisar (inclusión por defecto)
+- **Estado de la extracción:** pendiente de extracción
+
+### Qué piden
+
+TA ABSA/Mantenimiento de las carretillas elevadoras del Parque y Centro de Mantenimiento de Sistemas de Hardware y Software en los talleres compartidos en el Acuartelamiento Zarco del Valle.
+
+*Fuente: *
+
+### Cuánto pagan
+
+- Importe sin IVA: **32.969,20 €** · con IVA: **39.892,73 €** · valor estimado: 32.969,20 €
+- Duración: 2027-01-01 a 2027-11-30
+- Prórrogas: No consta en pliegos
+- Forma de pago: No consta en pliegos
+
+*Fuente: *
+
+### Baremo
+
+| Criterio | Puntos | Cómo se calcula | Tipo |
+|---|---:|---|---|
+| Descuento Lineal | 100 | Según feed (detalle pendiente de extracción del pliego) | automático |
+
+- **Fórmula del precio:** No consta en pliegos
+- **Ofertas anormalmente bajas:** No consta en pliegos
+
+*Fuente: *
+
+### Cierre
+
+- **Fecha y hora:** 2026-12-22 17:00
+- **Dónde se presenta:** https://contrataciondelestado.es
+
+*Fuente: *
+
+> Nota: Datos del feed CODICE; pendiente de leer los pliegos.
 
 ## Metodología
 
@@ -44,8 +134,8 @@ El 2026-12-08 se publicaron **0 licitaciones** de desarrollo web, software o IA 
 **Cobertura**
 
 - *Contraste con el buscador web:* No se contrastó (no hay listado del buscador web guardado).
-- *Última actualización vista en el feed placsp:* 2026-11-30T20:07:41.554+01:00 (NO cubre el día completo: se reprocesará)
-- *Última actualización vista en el feed agregadas:* 2026-12-07T19:12:53.055+01:00 (NO cubre el día completo: se reprocesará)
+- *Última actualización vista en el feed placsp:* 2026-12-10T20:12:55.147+01:00
+- *Última actualización vista en el feed agregadas:* 2026-12-09T15:14:31.562+01:00
 
 
 ## Descartadas tras revisión (temática o fecha)
@@ -53,4 +143,4 @@ El 2026-12-08 se publicaron **0 licitaciones** de desarrollo web, software o IA 
 | Expediente | Título | Motivo |
 |---|---|---|
 
-Las 0 licitaciones temáticas de ese día con importe ≥ 70.000 € figuran en la hoja *Descartadas* del Excel.
+Las 7 licitaciones temáticas de ese día con importe ≥ 70.000 € figuran en la hoja *Descartadas* del Excel.
