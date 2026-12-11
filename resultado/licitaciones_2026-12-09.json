@@ -3,11 +3,11 @@
  "embudo": [
   {
    "paso": "Entradas descargadas (todas las versiones, ambos feeds)",
-   "n": 6122
+   "n": 9180
   },
   {
    "paso": "Licitaciones únicas (deduplicado por id)",
-   "n": 6088
+   "n": 8719
   },
   {
    "paso": "Publicadas ese día (primer DOC_CN en perfil)",
@@ -50,7 +50,7 @@
   },
   "Cobertura": {
    "Contraste con el buscador web": "No se contrastó (no hay listado del buscador web guardado).",
-   "Última actualización vista en el feed placsp": "2026-12-10T20:12:55.147+01:00",
+   "Última actualización vista en el feed placsp": "2026-12-11T20:10:50.792+01:00",
    "Última actualización vista en el feed agregadas": "2026-12-09T15:14:31.562+01:00 (NO cubre el día completo: se reprocesará)"
   }
  },
@@ -1227,8 +1227,8 @@
     "72267100",
     "72263000",
     "72200000",
-    "72212000",
-    "72265000"
+    "72265000",
+    "72212000"
    ],
    "procedimiento": "Abierto simplificado",
    "tipo_contrato": "Servicios",
@@ -1266,10 +1266,10 @@
     "baremo": {
      "criterios": [
       {
-       "criterio": "Criterio 3.2. Horas adicionales anuales de formación sin coste",
-       "puntos": 5.0,
+       "criterio": "Criterios sujetos a juicio de valor",
+       "puntos": 20.0,
        "como_se_calcula": "Según feed (detalle pendiente de extracción del pliego)",
-       "tipo": "automático",
+       "tipo": "juicio de valor",
        "cita": null
       },
       {
@@ -1280,10 +1280,10 @@
        "cita": null
       },
       {
-       "criterio": "Criterios sujetos a juicio de valor",
-       "puntos": 20.0,
+       "criterio": "Criterio 3.2. Horas adicionales anuales de formación sin coste",
+       "puntos": 5.0,
        "como_se_calcula": "Según feed (detalle pendiente de extracción del pliego)",
-       "tipo": "juicio de valor",
+       "tipo": "automático",
        "cita": null
       },
       {

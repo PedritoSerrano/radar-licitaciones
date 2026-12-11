@@ -3,11 +3,11 @@
  "embudo": [
   {
    "paso": "Entradas descargadas (todas las versiones, ambos feeds)",
-   "n": 7119
+   "n": 10177
   },
   {
    "paso": "Licitaciones únicas (deduplicado por id)",
-   "n": 6885
+   "n": 9454
   },
   {
    "paso": "Publicadas ese día (primer DOC_CN en perfil)",
@@ -50,7 +50,7 @@
   },
   "Cobertura": {
    "Contraste con el buscador web": "No se contrastó (no hay listado del buscador web guardado).",
-   "Última actualización vista en el feed placsp": "2026-12-10T20:12:55.147+01:00",
+   "Última actualización vista en el feed placsp": "2026-12-11T20:10:50.792+01:00",
    "Última actualización vista en el feed agregadas": "2026-12-09T15:14:31.562+01:00"
   }
  },

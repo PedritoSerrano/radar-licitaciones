@@ -8,8 +8,8 @@ El 2026-12-08 se publicaron **2 licitaciones** de desarrollo web, software o IA 
 
 | Paso | Nº |
 |---|---:|
-| Entradas descargadas (todas las versiones, ambos feeds) | 7119 |
-| Licitaciones únicas (deduplicado por id) | 6885 |
+| Entradas descargadas (todas las versiones, ambos feeds) | 10177 |
+| Licitaciones únicas (deduplicado por id) | 9454 |
 | Publicadas ese día (primer DOC_CN en perfil) | 22 |
 | Casos límite de fecha (DOC_CN repetido o solo PIN) revisados | 27 |
 | Temática web/software/IA (CPV 72/48 o palabras clave) | 9 |
@@ -134,7 +134,7 @@ TA ABSA/Mantenimiento de las carretillas elevadoras del Parque y Centro de Mante
 **Cobertura**
 
 - *Contraste con el buscador web:* No se contrastó (no hay listado del buscador web guardado).
-- *Última actualización vista en el feed placsp:* 2026-12-10T20:12:55.147+01:00
+- *Última actualización vista en el feed placsp:* 2026-12-11T20:10:50.792+01:00
 - *Última actualización vista en el feed agregadas:* 2026-12-09T15:14:31.562+01:00
 
 

@@ -8,8 +8,8 @@ El 2026-12-09 se publicaron **26 licitaciones** de desarrollo web, software o IA
 
 | Paso | Nº |
 |---|---:|
-| Entradas descargadas (todas las versiones, ambos feeds) | 6122 |
-| Licitaciones únicas (deduplicado por id) | 6088 |
+| Entradas descargadas (todas las versiones, ambos feeds) | 9180 |
+| Licitaciones únicas (deduplicado por id) | 8719 |
 | Publicadas ese día (primer DOC_CN en perfil) | 318 |
 | Casos límite de fecha (DOC_CN repetido o solo PIN) revisados | 77 |
 | Temática web/software/IA (CPV 72/48 o palabras clave) | 39 |
@@ -731,7 +731,7 @@ El objeto del presente contrato es la programación, los días 23 y 24 de enero 
 - **Expediente:** AS 34/2026
 - **Órgano de contratación:** Rectorado de la Universidad Nacional de Educación a Distancia (Universidad Nacional de Educación a Distancia > UNIVERSIDADES > OTRAS ENTIDADES DEL SECTOR PÚBLICO > Sector Público)
 - **Enlace:** https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=cwzPRz%2FXSi96nTs9LZ9RhQ%3D%3D
-- **CPV:** 72267100, 72263000, 72200000, 72212000, 72265000 · **Procedimiento:** Abierto simplificado · **Tipo:** Servicios
+- **CPV:** 72267100, 72263000, 72200000, 72265000, 72212000 · **Procedimiento:** Abierto simplificado · **Tipo:** Servicios
 - **Por qué entra:** Sin revisar (inclusión por defecto)
 - **Estado de la extracción:** pendiente de extracción
 
@@ -757,9 +757,9 @@ de la LCSP).
 
 | Criterio | Puntos | Cómo se calcula | Tipo |
 |---|---:|---|---|
-| Criterio 3.2. Horas adicionales anuales de formación sin coste | 5 | Según feed (detalle pendiente de extracción del pliego) | automático |
-| Criterio 3.3. Ampliación de la garantía de las actuaciones de configuración y parametrización | 5 | Según feed (detalle pendiente de extracción del pliego) | automático |
 | Criterios sujetos a juicio de valor | 20 | Según feed (detalle pendiente de extracción del pliego) | juicio de valor |
+| Criterio 3.3. Ampliación de la garantía de las actuaciones de configuración y parametrización | 5 | Según feed (detalle pendiente de extracción del pliego) | automático |
+| Criterio 3.2. Horas adicionales anuales de formación sin coste | 5 | Según feed (detalle pendiente de extracción del pliego) | automático |
 | Criterio 3.1. Reducción de los tiempos de respuesta y diagnóstico | 10 | Según feed (detalle pendiente de extracción del pliego) | automático |
 | Criterio 2. Precio | 60 | Según feed (detalle pendiente de extracción del pliego) | automático |
 
@@ -1242,7 +1242,7 @@ Concesión de una licencia de uso común especial del dominio público municipal
 **Cobertura**
 
 - *Contraste con el buscador web:* No se contrastó (no hay listado del buscador web guardado).
-- *Última actualización vista en el feed placsp:* 2026-12-10T20:12:55.147+01:00
+- *Última actualización vista en el feed placsp:* 2026-12-11T20:10:50.792+01:00
 - *Última actualización vista en el feed agregadas:* 2026-12-09T15:14:31.562+01:00 (NO cubre el día completo: se reprocesará)
 
 
