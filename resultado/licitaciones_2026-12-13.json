@@ -1,0 +1,204 @@
+{
+ "fecha": "2026-12-13",
+ "embudo": [
+  {
+   "paso": "Entradas descargadas (todas las versiones, ambos feeds)",
+   "n": 4006
+  },
+  {
+   "paso": "Licitaciones únicas (deduplicado por id)",
+   "n": 3803
+  },
+  {
+   "paso": "Publicadas ese día (primer DOC_CN en perfil)",
+   "n": 63
+  },
+  {
+   "paso": "Casos límite de fecha (DOC_CN repetido o solo PIN) revisados",
+   "n": 9
+  },
+  {
+   "paso": "Temática web/software/IA (CPV 72/48 o palabras clave)",
+   "n": 13
+  },
+  {
+   "paso": "Con importe sin IVA < 70.000 € (candidatas revisadas)",
+   "n": 2
+  },
+  {
+   "paso": "INCLUIDAS tras revisión manual con evidencia",
+   "n": 2
+  }
+ ],
+ "resumen": "El 2026-12-13 se publicaron **2 licitaciones** de desarrollo web, software o IA con presupuesto base de licitación inferior a 70.000 € sin IVA, por un total de 334.260,96 € sin IVA. Por origen: 2 de perfiles de PLACSP y 0 de plataformas autonómicas agregadas. El primer cierre es el 2027-01-05. De 2 candidatas, **2 están sin revisar** y se incluyen por defecto (ejecución automática: pueden contener falsos positivos), 0 excluidas con evidencia y 11 temáticas quedaron fuera por importe. Extracción pendiente en: 2026000391/AYTO/SERV/ABR, 2026/GCP_01/000092. Encaje con Impulsax: pendiente 2 (2026000391/AYTO/SERV/ABR, 2026/GCP_01/000092).",
+ "metodologia": {
+  "Fuentes": {
+   "Feed PLACSP (perfiles)": "Sindicación 643, licitacionesPerfilesContratanteCompleto3: ZIP mensual (y siguiente, parcial) + feed vivo como respaldo. Cabecera Accept: application/atom+xml y User-Agent de navegador (sin ello el WAF devuelve 'Request Rejected').",
+   "Feed plataformas autonómicas": "Sindicación 1044, PlataformasAgregadasSinMenores (Cataluña, Euskadi, Madrid, Andalucía, Galicia, Navarra, La Rioja…).",
+   "Contratos menores": "No se mezclan: la sindicación 1143 queda fuera y en 643/1044 se descarta el procedimiento 6.",
+   "TED/DOUE": "No aplica: por debajo de 70.000 € no hay obligación de publicar en el DOUE (los umbrales armonizados son muy superiores), salvo que el valor estimado con prórrogas supere el umbral (caso de 006_26001719, que por eso se anuncia también en el DOUE). Todo contrato del sector público español sale en PLACSP o en su plataforma autonómica, agregada en 1044.",
+   "Caché": "data/raw/ (ZIPs y páginas .atom). Descargas secuenciales con pausa; no se repite lo ya descargado."
+  },
+  "Reglas": {
+   "Fecha de publicación": "Primer DOC_CN del medio 'Perfil del contratante' (si no hay, el primer DOC_CN). Un DOC_CN repetido ese día (las autonómicas lo reemiten al actualizar) no cuenta como publicación nueva; esos casos límite se revisaron uno a uno.",
+   "Deduplicación": "Por <id> de entrada, con la versión de <updated> más reciente (se conserva también la primera).",
+   "Temática": "CPV 72* o 48*, o palabras clave en título, descripción y lotes (castellano, catalán, gallego y euskera). Después, revisión manual de cada candidata con evidencia: config/decisiones.json.",
+   "Importe": "Presupuesto base de licitación sin IVA < 70.000 €. Si otro criterio (con IVA o valor estimado) cambiaría el resultado, se indica en la columna de notas.",
+   "Clasificación": "Solo INCLUIDA o EXCLUIDA. Ante duda razonable, se incluye.",
+   "Extracción": "Texto de los PDF con PyMuPDF y marcas de página. Los 4 bloques se validan con pydantic (src/extract_pliegos.py) según prompts/extraccion_pliego.md. Sin dato: 'No consta en pliegos'.",
+   "Cruces": "Baremo frente a AwardingCriteria y cierre frente a TenderSubmissionDeadlinePeriod del feed, anotados en cada licitación."
+  },
+  "Cobertura": {
+   "Contraste con el buscador web": "No se contrastó (no hay listado del buscador web guardado).",
+   "Última actualización vista en el feed placsp": "2026-12-14T20:09:30.324+01:00",
+   "Última actualización vista en el feed agregadas": "2026-12-09T15:14:31.562+01:00 (NO cubre el día completo: se reprocesará)"
+  }
+ },
+ "cobertura": {},
+ "incluidas": [
+  {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21107236",
+   "expediente": "2026/GCP_01/000092",
+   "organo": "Presidencia del Organismo Autónomo Centro Informático Provincial de Salamanca",
+   "titulo": "El presente contrato tiene por objeto el suministro e instalación de 150 ordenadores de sobremesa con destino al Organismo Autónomo Centro Informático Provincial de Salamanca (CIPSA), con las características y requisitos técnicos que se detallan en el Pliego de Prescripciones Técnicas.",
+   "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=J73b3LtNJSVJ8Trn0ZPzLw%3D%3D",
+   "cpv": [
+    "30213300",
+    "48620000",
+    "51610000"
+   ],
+   "procedimiento": "Abierto",
+   "tipo_contrato": "Suministros",
+   "fuente": "placsp",
+   "provincia": "Salamanca",
+   "importe_sin_iva": 213750.0,
+   "importe_con_iva": 258635.5,
+   "valor_estimado": 213750.0,
+   "cierre_fecha": "2027-01-05",
+   "cierre_hora": "23:59:00",
+   "clasificacion": "INCLUIDA",
+   "motivo": "Sin revisar (inclusión por defecto)",
+   "evidencia": "",
+   "criterio_cambia": [],
+   "extraccion": {
+    "expediente": "2026/GCP_01/000092",
+    "estado_extraccion": "pendiente de extracción",
+    "que_piden": {
+     "resumen": "El presente contrato tiene por objeto el suministro e instalación de 150 ordenadores de sobremesa con destino al Organismo Autónomo Centro Informático Provincial de Salamanca (CIPSA), con las características y requisitos técnicos que se detallan en el Pliego de Prescripciones Técnicas.",
+     "citas": []
+    },
+    "cuanto_pagan": {
+     "importe_sin_iva": 213750.0,
+     "importe_con_iva": 258635.5,
+     "valor_estimado": 213750.0,
+     "duracion": "3 meses",
+     "prorrogas": "No consta en pliegos",
+     "forma_pago": "No consta en pliegos",
+     "lotes": null,
+     "discrepancias_feed": null,
+     "citas": []
+    },
+    "baremo": {
+     "criterios": [],
+     "formula_precio": "No consta en pliegos",
+     "variables_formula": null,
+     "anormalidad": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "cierre": {
+     "fecha": "2027-01-05",
+     "hora": "23:59",
+     "lugar": "https://contrataciondelestado.es",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "encaje": null,
+    "notas": "Datos del feed CODICE; pendiente de leer los pliegos."
+   }
+  },
+  {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21107240",
+   "expediente": "2026000391/AYTO/SERV/ABR",
+   "organo": "Concejalía Delegada del Área Específica de Contratación Pública Estratégica del Ayuntamiento de Málaga",
+   "titulo": "Acuerdo Marco para la realización de auditorías externas de certificación de los sistemas de gestión de los departamentos municipales del Ayuntamiento de Málaga",
+   "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=UVhfCbBo7FJxseVhcqrkhw%3D%3D",
+   "cpv": [
+    "79132000"
+   ],
+   "procedimiento": "Abierto",
+   "tipo_contrato": "Servicios",
+   "fuente": "placsp",
+   "provincia": "Málaga",
+   "importe_sin_iva": 120510.96,
+   "importe_con_iva": 145818.28,
+   "valor_estimado": 241021.92,
+   "cierre_fecha": "2027-01-12",
+   "cierre_hora": "13:00:00",
+   "clasificacion": "INCLUIDA",
+   "motivo": "Sin revisar (inclusión por defecto)",
+   "evidencia": "",
+   "criterio_cambia": [],
+   "extraccion": {
+    "expediente": "2026000391/AYTO/SERV/ABR",
+    "estado_extraccion": "pendiente de extracción",
+    "que_piden": {
+     "resumen": "Acuerdo Marco para la realización de auditorías externas de certificación de los sistemas de gestión de los departamentos municipales del Ayuntamiento de Málaga",
+     "citas": []
+    },
+    "cuanto_pagan": {
+     "importe_sin_iva": 120510.96,
+     "importe_con_iva": 145818.28,
+     "valor_estimado": 241021.92,
+     "duracion": "2 años",
+     "prorrogas": "máximo 2años por computo anual.",
+     "forma_pago": "No consta en pliegos",
+     "lotes": null,
+     "discrepancias_feed": null,
+     "citas": []
+    },
+    "baremo": {
+     "criterios": [
+      {
+       "criterio": "Precio por día de auditoría externa in-situ.",
+       "puntos": 49.0,
+       "como_se_calcula": "Según feed (detalle pendiente de extracción del pliego)",
+       "tipo": "automático",
+       "cita": null
+      },
+      {
+       "criterio": "Experiencia del equipo de trabajo para auditorías d ISO 9001.",
+       "puntos": 31.0,
+       "como_se_calcula": "Según feed (detalle pendiente de extracción del pliego)",
+       "tipo": "automático",
+       "cita": null
+      },
+      {
+       "criterio": "Mejoras.",
+       "puntos": 20.0,
+       "como_se_calcula": "Según feed (detalle pendiente de extracción del pliego)",
+       "tipo": "automático",
+       "cita": null
+      }
+     ],
+     "formula_precio": "No consta en pliegos",
+     "variables_formula": null,
+     "anormalidad": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "cierre": {
+     "fecha": "2027-01-12",
+     "hora": "13:00",
+     "lugar": "https://contrataciondelestado.es",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "encaje": null,
+    "notas": "Datos del feed CODICE; pendiente de leer los pliegos."
+   }
+  }
+ ],
+ "excluidas": [],
+ "sobre_umbral": 11
+}
