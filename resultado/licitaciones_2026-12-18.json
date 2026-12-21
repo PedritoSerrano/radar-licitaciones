@@ -1,0 +1,1139 @@
+{
+ "fecha": "2026-12-18",
+ "embudo": [
+  {
+   "paso": "Entradas descargadas (todas las versiones, ambos feeds)",
+   "n": 4024
+  },
+  {
+   "paso": "Licitaciones únicas (deduplicado por id)",
+   "n": 3983
+  },
+  {
+   "paso": "Publicadas ese día (primer DOC_CN en perfil)",
+   "n": 107
+  },
+  {
+   "paso": "Casos límite de fecha (DOC_CN repetido o solo PIN) revisados",
+   "n": 128
+  },
+  {
+   "paso": "Temática web/software/IA (CPV 72/48 o palabras clave)",
+   "n": 41
+  },
+  {
+   "paso": "Con importe sin IVA < 70.000 € (candidatas revisadas)",
+   "n": 18
+  },
+  {
+   "paso": "INCLUIDAS tras revisión manual con evidencia",
+   "n": 18
+  }
+ ],
+ "resumen": "El 2026-12-18 se publicaron **18 licitaciones** de desarrollo web, software o IA con presupuesto base de licitación inferior a 70.000 € sin IVA, por un total de 706.107,60 € sin IVA. Por origen: 0 de perfiles de PLACSP y 18 de plataformas autonómicas agregadas. El primer cierre es el 2026-12-18. De 18 candidatas, **18 están sin revisar** y se incluyen por defecto (ejecución automática: pueden contener falsos positivos), 0 excluidas con evidencia y 23 temáticas quedaron fuera por importe. Extracción pendiente en: 8678/2026, 2026SCO10006, PcPG/2026/829895, GP-AS-0033-2026-S, 2026OS0003, 26/203, CT010-26-009, 2026CONTR006, NK 09/26, 001-2026, 202701006GB, 202701005GB, 2026KOES0041, 26-12-SG-120-055-LM, DITES/022SV/2026, DT_008_26 CRM, 2026/04, A09-2026. Encaje con Impulsax: pendiente 18 (8678/2026, 2026SCO10006, PcPG/2026/829895, GP-AS-0033-2026-S, 2026OS0003, 26/203, CT010-26-009, 2026CONTR006, NK 09/26, 001-2026, 202701006GB, 202701005GB, 2026KOES0041, 26-12-SG-120-055-LM, DITES/022SV/2026, DT_008_26 CRM, 2026/04, A09-2026).",
+ "metodologia": {
+  "Fuentes": {
+   "Feed PLACSP (perfiles)": "Sindicación 643, licitacionesPerfilesContratanteCompleto3: ZIP mensual (y siguiente, parcial) + feed vivo como respaldo. Cabecera Accept: application/atom+xml y User-Agent de navegador (sin ello el WAF devuelve 'Request Rejected').",
+   "Feed plataformas autonómicas": "Sindicación 1044, PlataformasAgregadasSinMenores (Cataluña, Euskadi, Madrid, Andalucía, Galicia, Navarra, La Rioja…).",
+   "Contratos menores": "No se mezclan: la sindicación 1143 queda fuera y en 643/1044 se descarta el procedimiento 6.",
+   "TED/DOUE": "No aplica: por debajo de 70.000 € no hay obligación de publicar en el DOUE (los umbrales armonizados son muy superiores), salvo que el valor estimado con prórrogas supere el umbral (caso de 006_26001719, que por eso se anuncia también en el DOUE). Todo contrato del sector público español sale en PLACSP o en su plataforma autonómica, agregada en 1044.",
+   "Caché": "data/raw/ (ZIPs y páginas .atom). Descargas secuenciales con pausa; no se repite lo ya descargado."
+  },
+  "Reglas": {
+   "Fecha de publicación": "Primer DOC_CN del medio 'Perfil del contratante' (si no hay, el primer DOC_CN). Un DOC_CN repetido ese día (las autonómicas lo reemiten al actualizar) no cuenta como publicación nueva; esos casos límite se revisaron uno a uno.",
+   "Deduplicación": "Por <id> de entrada, con la versión de <updated> más reciente (se conserva también la primera).",
+   "Temática": "CPV 72* o 48*, o palabras clave en título, descripción y lotes (castellano, catalán, gallego y euskera). Después, revisión manual de cada candidata con evidencia: config/decisiones.json.",
+   "Importe": "Presupuesto base de licitación sin IVA < 70.000 €. Si otro criterio (con IVA o valor estimado) cambiaría el resultado, se indica en la columna de notas.",
+   "Clasificación": "Solo INCLUIDA o EXCLUIDA. Ante duda razonable, se incluye.",
+   "Extracción": "Texto de los PDF con PyMuPDF y marcas de página. Los 4 bloques se validan con pydantic (src/extract_pliegos.py) según prompts/extraccion_pliego.md. Sin dato: 'No consta en pliegos'.",
+   "Cruces": "Baremo frente a AwardingCriteria y cierre frente a TenderSubmissionDeadlinePeriod del feed, anotados en cada licitación."
+  },
+  "Cobertura": {
+   "Contraste con el buscador web": "No se contrastó (no hay listado del buscador web guardado).",
+   "Última actualización vista en el feed placsp": "2026-12-14T20:09:30.324+01:00 (NO cubre el día completo: se reprocesará)",
+   "Última actualización vista en el feed agregadas": "2026-12-21T01:00:08.881+01:00"
+  }
+ },
+ "cobertura": {},
+ "incluidas": [
+  {
+   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/21158489",
+   "expediente": "2026SCO10006",
+   "organo": "Ayuntamiento de Ordizia-Alcaldía",
+   "titulo": "Implantacion del servicio integral de cardio-protección en Ordizia",
+   "link": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso773966/es_doc/index.html",
+   "cpv": [
+    "33182100"
+   ],
+   "procedimiento": "Abierto simplificado",
+   "tipo_contrato": "Servicios",
+   "fuente": "agregadas",
+   "provincia": null,
+   "importe_sin_iva": 68270.0,
+   "importe_con_iva": null,
+   "valor_estimado": 68270.0,
+   "cierre_fecha": "2027-01-02",
+   "cierre_hora": "23:59:00",
+   "clasificacion": "INCLUIDA",
+   "motivo": "Sin revisar (inclusión por defecto)",
+   "evidencia": "",
+   "criterio_cambia": [],
+   "extraccion": {
+    "expediente": "2026SCO10006",
+    "estado_extraccion": "pendiente de extracción",
+    "que_piden": {
+     "resumen": "Implantacion del servicio integral de cardio-protección en Ordizia",
+     "citas": []
+    },
+    "cuanto_pagan": {
+     "importe_sin_iva": 68270.0,
+     "importe_con_iva": null,
+     "valor_estimado": 68270.0,
+     "duracion": "4 años",
+     "prorrogas": "No consta en pliegos",
+     "forma_pago": "No consta en pliegos",
+     "lotes": null,
+     "discrepancias_feed": null,
+     "citas": []
+    },
+    "baremo": {
+     "criterios": [],
+     "formula_precio": "No consta en pliegos",
+     "variables_formula": null,
+     "anormalidad": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "cierre": {
+     "fecha": "2027-01-02",
+     "hora": "23:59",
+     "lugar": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "encaje": null,
+    "notas": "Datos del feed CODICE; pendiente de leer los pliegos."
+   }
+  },
+  {
+   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/21158861",
+   "expediente": "2026OS0003",
+   "organo": "Mercados de Abastecimientos de Barcelona, S.A",
+   "titulo": "El present contracte té per objecte el servei de prevenció aliè per a l’assessorament i suport en el desenvolupament del sistema de gestió de la prevenció dels riscos laborals.",
+   "link": "https://contractaciopublica.cat/ca/detall-publicacio/77b45018-db5a-4e34-80e9-11ba6747f668/300975038",
+   "cpv": [
+    "71317200",
+    "71317210",
+    "71317000"
+   ],
+   "procedimiento": "Abierto simplificado",
+   "tipo_contrato": "Servicios",
+   "fuente": "agregadas",
+   "provincia": null,
+   "importe_sin_iva": 63106.03,
+   "importe_con_iva": null,
+   "valor_estimado": 205750.9,
+   "cierre_fecha": "2027-01-04",
+   "cierre_hora": "14:00:00",
+   "clasificacion": "INCLUIDA",
+   "motivo": "Sin revisar (inclusión por defecto)",
+   "evidencia": "",
+   "criterio_cambia": [
+    "valor_estimado"
+   ],
+   "extraccion": {
+    "expediente": "2026OS0003",
+    "estado_extraccion": "pendiente de extracción",
+    "que_piden": {
+     "resumen": "El present contracte té per objecte el servei de prevenció aliè per a l’assessorament i suport en el desenvolupament del sistema de gestió de la prevenció dels riscos laborals.",
+     "citas": []
+    },
+    "cuanto_pagan": {
+     "importe_sin_iva": 63106.03,
+     "importe_con_iva": null,
+     "valor_estimado": 205750.9,
+     "duracion": "1 años",
+     "prorrogas": "No consta en pliegos",
+     "forma_pago": "No consta en pliegos",
+     "lotes": null,
+     "discrepancias_feed": null,
+     "citas": []
+    },
+    "baremo": {
+     "criterios": [],
+     "formula_precio": "No consta en pliegos",
+     "variables_formula": null,
+     "anormalidad": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "cierre": {
+     "fecha": "2027-01-04",
+     "hora": "14:00",
+     "lugar": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "encaje": null,
+    "notas": "Datos del feed CODICE; pendiente de leer los pliegos."
+   }
+  },
+  {
+   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20858277",
+   "expediente": "001-2026",
+   "organo": "Garbitania Zero Zabor S.L.-Consejo de Administración",
+   "titulo": "Dirección y ejecución del proceso de cambio digital",
+   "link": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso758937/es_doc/index.html",
+   "cpv": [
+    "72222000"
+   ],
+   "procedimiento": "Abierto",
+   "tipo_contrato": "Servicios",
+   "fuente": "agregadas",
+   "provincia": null,
+   "importe_sin_iva": 60000.0,
+   "importe_con_iva": null,
+   "valor_estimado": 60000.0,
+   "cierre_fecha": "2026-11-27",
+   "cierre_hora": "14:00:00",
+   "clasificacion": "INCLUIDA",
+   "motivo": "Sin revisar (inclusión por defecto). Revisar: primer anuncio (DOC_CN) del 2026-11-06: posible actualización, no publicación nueva; plazo del feed (2026-11-27) ya vencido",
+   "evidencia": "",
+   "criterio_cambia": [],
+   "extraccion": {
+    "expediente": "001-2026",
+    "estado_extraccion": "pendiente de extracción",
+    "que_piden": {
+     "resumen": "Dirección y ejecución del proceso de cambio digital",
+     "citas": []
+    },
+    "cuanto_pagan": {
+     "importe_sin_iva": 60000.0,
+     "importe_con_iva": null,
+     "valor_estimado": 60000.0,
+     "duracion": "2 años",
+     "prorrogas": "No consta en pliegos",
+     "forma_pago": "No consta en pliegos",
+     "lotes": null,
+     "discrepancias_feed": null,
+     "citas": []
+    },
+    "baremo": {
+     "criterios": [],
+     "formula_precio": "No consta en pliegos",
+     "variables_formula": null,
+     "anormalidad": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "cierre": {
+     "fecha": "2026-11-27",
+     "hora": "14:00",
+     "lugar": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "encaje": null,
+    "notas": "Datos del feed CODICE; pendiente de leer los pliegos."
+   }
+  },
+  {
+   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/21158729",
+   "expediente": "PcPG/2026/829895",
+   "organo": "Concello de Ribeira",
+   "titulo": "Contrato basado en él Acuerdo Marco para la contratación de él suministro en régimen de arrendamiento (renting) de equipos informáticos (LOTE 1 (península)/ GRUPO 2: equipo usuario ordenador PC), a través de la Central de contratación de la FEMP",
+   "link": "https://www.contratosdegalicia.gal/licitacion?N=829895",
+   "cpv": [
+    "66114000",
+    "30200000"
+   ],
+   "procedimiento": "Abierto",
+   "tipo_contrato": "Suministros",
+   "fuente": "agregadas",
+   "provincia": null,
+   "importe_sin_iva": 58137.59,
+   "importe_con_iva": null,
+   "valor_estimado": 58137.59,
+   "cierre_fecha": "2026-12-18",
+   "cierre_hora": "00:00:00",
+   "clasificacion": "INCLUIDA",
+   "motivo": "Sin revisar (inclusión por defecto)",
+   "evidencia": "",
+   "criterio_cambia": [],
+   "extraccion": {
+    "expediente": "PcPG/2026/829895",
+    "estado_extraccion": "pendiente de extracción",
+    "que_piden": {
+     "resumen": "Contrato basado en él Acuerdo Marco para la contratación de él suministro en régimen de arrendamiento (renting) de equipos informáticos (LOTE 1 (península)/ GRUPO 2: equipo usuario ordenador PC), a través de la Central de contratación de la FEMP",
+     "citas": []
+    },
+    "cuanto_pagan": {
+     "importe_sin_iva": 58137.59,
+     "importe_con_iva": null,
+     "valor_estimado": 58137.59,
+     "duracion": "No consta en pliegos",
+     "prorrogas": "No consta en pliegos",
+     "forma_pago": "No consta en pliegos",
+     "lotes": null,
+     "discrepancias_feed": null,
+     "citas": []
+    },
+    "baremo": {
+     "criterios": [],
+     "formula_precio": "No consta en pliegos",
+     "variables_formula": null,
+     "anormalidad": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "cierre": {
+     "fecha": "2026-12-18",
+     "hora": "00:00",
+     "lugar": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "encaje": null,
+    "notas": "Datos del feed CODICE; pendiente de leer los pliegos."
+   }
+  },
+  {
+   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/21158478",
+   "expediente": "8678/2026",
+   "organo": "Ayuntamiento de Amorebieta-Etxano-Alcaldía",
+   "titulo": "Contratación del servicio de mantenimiento y soporte de la infraestructura hardware y renovación de licencias de virtualización del Ayuntamiento de Amorebieta-Etxano, dividido en dos lotes",
+   "link": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso771942/es_doc/index.html",
+   "cpv": [
+    "72267000"
+   ],
+   "procedimiento": "Abierto simplificado",
+   "tipo_contrato": "Servicios",
+   "fuente": "agregadas",
+   "provincia": null,
+   "importe_sin_iva": 56134.95,
+   "importe_con_iva": null,
+   "valor_estimado": 79816.05,
+   "cierre_fecha": "2027-01-08",
+   "cierre_hora": "23:59:00",
+   "clasificacion": "INCLUIDA",
+   "motivo": "Sin revisar (inclusión por defecto)",
+   "evidencia": "",
+   "criterio_cambia": [
+    "valor_estimado"
+   ],
+   "extraccion": {
+    "expediente": "8678/2026",
+    "estado_extraccion": "pendiente de extracción",
+    "que_piden": {
+     "resumen": "Contratación del servicio de mantenimiento y soporte de la infraestructura hardware y renovación de licencias de virtualización del Ayuntamiento de Amorebieta-Etxano, dividido en dos lotes",
+     "citas": []
+    },
+    "cuanto_pagan": {
+     "importe_sin_iva": 56134.95,
+     "importe_con_iva": null,
+     "valor_estimado": 79816.05,
+     "duracion": "3 años",
+     "prorrogas": "No consta en pliegos",
+     "forma_pago": "No consta en pliegos",
+     "lotes": null,
+     "discrepancias_feed": null,
+     "citas": []
+    },
+    "baremo": {
+     "criterios": [],
+     "formula_precio": "No consta en pliegos",
+     "variables_formula": null,
+     "anormalidad": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "cierre": {
+     "fecha": "2027-01-08",
+     "hora": "23:59",
+     "lugar": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "encaje": null,
+    "notas": "Datos del feed CODICE; pendiente de leer los pliegos."
+   }
+  },
+  {
+   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/21158469",
+   "expediente": "NK 09/26",
+   "organo": "NEIKER, Instituto Vasco de Investigación y Desarrollo Agrario, S.A.-Directora General",
+   "titulo": "Contratación de los servicios para el desarrollo de la nueva web corporativa para NEIKER, S.A.",
+   "link": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso770245/es_doc/index.html",
+   "cpv": [
+    "72413000"
+   ],
+   "procedimiento": "Abierto",
+   "tipo_contrato": "Servicios",
+   "fuente": "agregadas",
+   "provincia": null,
+   "importe_sin_iva": 55000.0,
+   "importe_con_iva": null,
+   "valor_estimado": 55000.0,
+   "cierre_fecha": "2027-01-05",
+   "cierre_hora": "23:59:00",
+   "clasificacion": "INCLUIDA",
+   "motivo": "Sin revisar (inclusión por defecto). Revisar: primer anuncio (DOC_CN) del 2026-12-11: posible actualización, no publicación nueva",
+   "evidencia": "",
+   "criterio_cambia": [],
+   "extraccion": {
+    "expediente": "NK 09/26",
+    "estado_extraccion": "pendiente de extracción",
+    "que_piden": {
+     "resumen": "Contratación de los servicios para el desarrollo de la nueva web corporativa para NEIKER, S.A.",
+     "citas": []
+    },
+    "cuanto_pagan": {
+     "importe_sin_iva": 55000.0,
+     "importe_con_iva": null,
+     "valor_estimado": 55000.0,
+     "duracion": "12 meses",
+     "prorrogas": "No consta en pliegos",
+     "forma_pago": "No consta en pliegos",
+     "lotes": null,
+     "discrepancias_feed": null,
+     "citas": []
+    },
+    "baremo": {
+     "criterios": [],
+     "formula_precio": "No consta en pliegos",
+     "variables_formula": null,
+     "anormalidad": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "cierre": {
+     "fecha": "2027-01-05",
+     "hora": "23:59",
+     "lugar": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "encaje": null,
+    "notas": "Datos del feed CODICE; pendiente de leer los pliegos."
+   }
+  },
+  {
+   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/21158485",
+   "expediente": "202701005GB",
+   "organo": "BILBAOTIK, S.A.-Dirección general, Presidencia",
+   "titulo": "Mantenimiento de HW y SW de Veritas",
+   "link": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso770329/es_doc/index.html",
+   "cpv": [
+    "48710000"
+   ],
+   "procedimiento": "Otros",
+   "tipo_contrato": "Suministros",
+   "fuente": "agregadas",
+   "provincia": null,
+   "importe_sin_iva": 54000.0,
+   "importe_con_iva": null,
+   "valor_estimado": 54000.0,
+   "cierre_fecha": "2026-12-18",
+   "cierre_hora": "13:00:00",
+   "clasificacion": "INCLUIDA",
+   "motivo": "Sin revisar (inclusión por defecto). Revisar: primer anuncio (DOC_CN) del 2026-12-11: posible actualización, no publicación nueva",
+   "evidencia": "",
+   "criterio_cambia": [],
+   "extraccion": {
+    "expediente": "202701005GB",
+    "estado_extraccion": "pendiente de extracción",
+    "que_piden": {
+     "resumen": "Mantenimiento de HW y SW de Veritas",
+     "citas": []
+    },
+    "cuanto_pagan": {
+     "importe_sin_iva": 54000.0,
+     "importe_con_iva": null,
+     "valor_estimado": 54000.0,
+     "duracion": "1 años",
+     "prorrogas": "No consta en pliegos",
+     "forma_pago": "No consta en pliegos",
+     "lotes": null,
+     "discrepancias_feed": null,
+     "citas": []
+    },
+    "baremo": {
+     "criterios": [],
+     "formula_precio": "No consta en pliegos",
+     "variables_formula": null,
+     "anormalidad": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "cierre": {
+     "fecha": "2026-12-18",
+     "hora": "13:00",
+     "lugar": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "encaje": null,
+    "notas": "Datos del feed CODICE; pendiente de leer los pliegos."
+   }
+  },
+  {
+   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/21055420",
+   "expediente": "2026KOES0041",
+   "organo": "IZFE - Sociedad Foral de Servicios Informáticos-Dirección General",
+   "titulo": "Mantenimiento y soporte del producto Easyvista Service Manager / Service Apps",
+   "link": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso768221/es_doc/index.html",
+   "cpv": [
+    "72267000"
+   ],
+   "procedimiento": "Abierto",
+   "tipo_contrato": "Servicios",
+   "fuente": "agregadas",
+   "provincia": null,
+   "importe_sin_iva": 48000.0,
+   "importe_con_iva": null,
+   "valor_estimado": 48000.0,
+   "cierre_fecha": "2026-12-18",
+   "cierre_hora": "13:00:00",
+   "clasificacion": "INCLUIDA",
+   "motivo": "Sin revisar (inclusión por defecto). Revisar: primer anuncio (DOC_CN) del 2026-12-03: posible actualización, no publicación nueva",
+   "evidencia": "",
+   "criterio_cambia": [],
+   "extraccion": {
+    "expediente": "2026KOES0041",
+    "estado_extraccion": "pendiente de extracción",
+    "que_piden": {
+     "resumen": "Mantenimiento y soporte del producto Easyvista Service Manager / Service Apps",
+     "citas": []
+    },
+    "cuanto_pagan": {
+     "importe_sin_iva": 48000.0,
+     "importe_con_iva": null,
+     "valor_estimado": 48000.0,
+     "duracion": "1 años",
+     "prorrogas": "No consta en pliegos",
+     "forma_pago": "No consta en pliegos",
+     "lotes": null,
+     "discrepancias_feed": null,
+     "citas": []
+    },
+    "baremo": {
+     "criterios": [],
+     "formula_precio": "No consta en pliegos",
+     "variables_formula": null,
+     "anormalidad": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "cierre": {
+     "fecha": "2026-12-18",
+     "hora": "13:00",
+     "lugar": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "encaje": null,
+    "notas": "Datos del feed CODICE; pendiente de leer los pliegos."
+   }
+  },
+  {
+   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20761856",
+   "expediente": "DITES/022SV/2026",
+   "organo": "Gobierno Vasco-Dirección de Servicios",
+   "titulo": "Revisión y evaluación de los análisis de riesgos ambientales presentados por los operadores de la CAPV para fijar la garantía financiera obligatoria derivada de la aplicación de la Ley 26/2007, de 23 de octubre, de Responsabilidad Medioambiental",
+   "link": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso751486/es_doc/index.html",
+   "cpv": [
+    "90714200"
+   ],
+   "procedimiento": "Abierto simplificado",
+   "tipo_contrato": "Servicios",
+   "fuente": "agregadas",
+   "provincia": null,
+   "importe_sin_iva": 38946.28,
+   "importe_con_iva": null,
+   "valor_estimado": 62086.78,
+   "cierre_fecha": "2026-11-12",
+   "cierre_hora": "14:00:00",
+   "clasificacion": "INCLUIDA",
+   "motivo": "Sin revisar (inclusión por defecto). Revisar: primer anuncio (DOC_CN) del 2026-10-22: posible actualización, no publicación nueva; plazo del feed (2026-11-12) ya vencido",
+   "evidencia": "",
+   "criterio_cambia": [],
+   "extraccion": {
+    "expediente": "DITES/022SV/2026",
+    "estado_extraccion": "pendiente de extracción",
+    "que_piden": {
+     "resumen": "Revisión y evaluación de los análisis de riesgos ambientales presentados por los operadores de la CAPV para fijar la garantía financiera obligatoria derivada de la aplicación de la Ley 26/2007, de 23 de octubre, de Responsabilidad Medioambiental",
+     "citas": []
+    },
+    "cuanto_pagan": {
+     "importe_sin_iva": 38946.28,
+     "importe_con_iva": null,
+     "valor_estimado": 62086.78,
+     "duracion": "24 meses",
+     "prorrogas": "No consta en pliegos",
+     "forma_pago": "No consta en pliegos",
+     "lotes": null,
+     "discrepancias_feed": null,
+     "citas": []
+    },
+    "baremo": {
+     "criterios": [],
+     "formula_precio": "No consta en pliegos",
+     "variables_formula": null,
+     "anormalidad": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "cierre": {
+     "fecha": "2026-11-12",
+     "hora": "14:00",
+     "lugar": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "encaje": null,
+    "notas": "Datos del feed CODICE; pendiente de leer los pliegos."
+   }
+  },
+  {
+   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20963292",
+   "expediente": "2026/04",
+   "organo": "Asociación para la Revitalización del Bilbao Metropolitano-Directora General",
+   "titulo": "Contratación de servicios de apoyo al desarrollo de una Unidad Prospectiva de tendencias y oportunidades del Bilbao Metropolitano",
+   "link": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso764836/es_doc/index.html",
+   "cpv": [
+    "73200000"
+   ],
+   "procedimiento": "Abierto simplificado",
+   "tipo_contrato": "Servicios",
+   "fuente": "agregadas",
+   "provincia": null,
+   "importe_sin_iva": 37500.0,
+   "importe_con_iva": null,
+   "valor_estimado": 37500.0,
+   "cierre_fecha": "2026-12-10",
+   "cierre_hora": "14:00:00",
+   "clasificacion": "INCLUIDA",
+   "motivo": "Sin revisar (inclusión por defecto). Revisar: primer anuncio (DOC_CN) del 2026-11-18: posible actualización, no publicación nueva; plazo del feed (2026-12-10) ya vencido",
+   "evidencia": "",
+   "criterio_cambia": [],
+   "extraccion": {
+    "expediente": "2026/04",
+    "estado_extraccion": "pendiente de extracción",
+    "que_piden": {
+     "resumen": "Contratación de servicios de apoyo al desarrollo de una Unidad Prospectiva de tendencias y oportunidades del Bilbao Metropolitano",
+     "citas": []
+    },
+    "cuanto_pagan": {
+     "importe_sin_iva": 37500.0,
+     "importe_con_iva": null,
+     "valor_estimado": 37500.0,
+     "duracion": "2027-01-08 a 2027-06-30",
+     "prorrogas": "No consta en pliegos",
+     "forma_pago": "No consta en pliegos",
+     "lotes": null,
+     "discrepancias_feed": null,
+     "citas": []
+    },
+    "baremo": {
+     "criterios": [],
+     "formula_precio": "No consta en pliegos",
+     "variables_formula": null,
+     "anormalidad": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "cierre": {
+     "fecha": "2026-12-10",
+     "hora": "14:00",
+     "lugar": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "encaje": null,
+    "notas": "Datos del feed CODICE; pendiente de leer los pliegos."
+   }
+  },
+  {
+   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20963537",
+   "expediente": "A09-2026",
+   "organo": "Diputación Foral de Gipuzkoa-Diputado Foral de Equilibrio Territorial Verde",
+   "titulo": "Adquisición de kits ELISA que permitan realizar las determinaciones necesarias de acuerdo con la programación establecida para el plan sanitario bovino, y los análisis para el control de la Rinotraqueitis Infecciosa Bovina (IBR) que se realicen en el Laboratorio de Calidad e Innovación Agraria dependiente del Departamento de Equilibrio Territorial Verde.",
+   "link": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso763128/es_doc/index.html",
+   "cpv": [
+    "33141625"
+   ],
+   "procedimiento": "Abierto",
+   "tipo_contrato": "Suministros",
+   "fuente": "agregadas",
+   "provincia": null,
+   "importe_sin_iva": 37493.0,
+   "importe_con_iva": null,
+   "valor_estimado": 224958.0,
+   "cierre_fecha": "2026-12-17",
+   "cierre_hora": "23:59:00",
+   "clasificacion": "INCLUIDA",
+   "motivo": "Sin revisar (inclusión por defecto). Revisar: primer anuncio (DOC_CN) del 2026-11-18: posible actualización, no publicación nueva; plazo del feed (2026-12-17) ya vencido",
+   "evidencia": "",
+   "criterio_cambia": [
+    "valor_estimado"
+   ],
+   "extraccion": {
+    "expediente": "A09-2026",
+    "estado_extraccion": "pendiente de extracción",
+    "que_piden": {
+     "resumen": "Adquisición de kits ELISA que permitan realizar las determinaciones necesarias de acuerdo con la programación establecida para el plan sanitario bovino, y los análisis para el control de la Rinotraqueitis Infecciosa Bovina (IBR) que se realicen en el Laboratorio de Calidad e Innovación Agraria dependiente del Departamento de Equilibrio Territorial Verde.",
+     "citas": []
+    },
+    "cuanto_pagan": {
+     "importe_sin_iva": 37493.0,
+     "importe_con_iva": null,
+     "valor_estimado": 224958.0,
+     "duracion": "2027-01-01 a 2027-12-31",
+     "prorrogas": "No consta en pliegos",
+     "forma_pago": "No consta en pliegos",
+     "lotes": null,
+     "discrepancias_feed": null,
+     "citas": []
+    },
+    "baremo": {
+     "criterios": [],
+     "formula_precio": "No consta en pliegos",
+     "variables_formula": null,
+     "anormalidad": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "cierre": {
+     "fecha": "2026-12-17",
+     "hora": "23:59",
+     "lugar": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "encaje": null,
+    "notas": "Datos del feed CODICE; pendiente de leer los pliegos."
+   }
+  },
+  {
+   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/21158484",
+   "expediente": "202701006GB",
+   "organo": "BILBAOTIK, S.A.-Dirección general, Presidencia",
+   "titulo": "Suscripciones de software de Autodesk",
+   "link": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso770337/es_doc/index.html",
+   "cpv": [
+    "48300000"
+   ],
+   "procedimiento": "Otros",
+   "tipo_contrato": "Suministros",
+   "fuente": "agregadas",
+   "provincia": null,
+   "importe_sin_iva": 35000.0,
+   "importe_con_iva": null,
+   "valor_estimado": 35000.0,
+   "cierre_fecha": "2026-12-18",
+   "cierre_hora": "13:00:00",
+   "clasificacion": "INCLUIDA",
+   "motivo": "Sin revisar (inclusión por defecto). Revisar: primer anuncio (DOC_CN) del 2026-12-11: posible actualización, no publicación nueva",
+   "evidencia": "",
+   "criterio_cambia": [],
+   "extraccion": {
+    "expediente": "202701006GB",
+    "estado_extraccion": "pendiente de extracción",
+    "que_piden": {
+     "resumen": "Suscripciones de software de Autodesk",
+     "citas": []
+    },
+    "cuanto_pagan": {
+     "importe_sin_iva": 35000.0,
+     "importe_con_iva": null,
+     "valor_estimado": 35000.0,
+     "duracion": "1 años",
+     "prorrogas": "No consta en pliegos",
+     "forma_pago": "No consta en pliegos",
+     "lotes": null,
+     "discrepancias_feed": null,
+     "citas": []
+    },
+    "baremo": {
+     "criterios": [],
+     "formula_precio": "No consta en pliegos",
+     "variables_formula": null,
+     "anormalidad": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "cierre": {
+     "fecha": "2026-12-18",
+     "hora": "13:00",
+     "lugar": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "encaje": null,
+    "notas": "Datos del feed CODICE; pendiente de leer los pliegos."
+   }
+  },
+  {
+   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/21158753",
+   "expediente": "GP-AS-0033-2026-S",
+   "organo": "Planifica Madrid, Proyectos y Obras, S.A.",
+   "titulo": "a. Tipo: SERVICIOS.\nb. Descripción: realización de los trabajos deServicios de Redacción del Proyecto de Ejecución y Dirección Facultativa para la renovación de los Aparatos Elevadores del Edificio situado en la Calle Aduana 29 de Madrid.\nc. División por lotes y número: No.\nd. Plazo de ejecución del contrato: Total: El plazo total de duración del contrato será el que se extienda desde el día de formalización del contrato hasta la emisión del Acta de recepción de la Fase 2, relativa a Dirección facultativa y Coordinación de seguridad y salud de la obra. Total: 13 MESES (Fase 1. Redacción Proyecto de ejecución de 6 semanas + periodo intermedio de tramitación de licencias y licitación de la obra de 6 meses + Fase 2. Dirección facultativa y Coordinación de seguridad y salud de la obra de 5 meses).\n\nEl objeto del contrato comprende además de la redacción del proyecto de ejecución y la dirección facultativa de las obras, todas las actuaciones técnicas y administrativas necesarias para la completa definición, supervisión, puesta en servicio y legalización de la actuación, en particular:\n- Proyecto de Ejecución, con estudio energético y de eficiencia;\n- Documentación complementaria exigida por organismos;\n- Dirección de obra;\n- Dirección de ejecución;\n- Coordinación de seguridad y salud en proyecto y obra;\n- Asistencia técnica para licencias, autorizaciones y legalización de los aparatos elevadores y otras instalaciones, incluyendo los trámites, cálculos e informes necesarios;\n- Proyectos modificados que puedan resultar necesarios.\nLa realización de estos servicios se adecuará a las tareas, fases e hitos detallados en el Pliego de Prescripciones Técnicas.",
+   "link": "https://contratos-publicos.comunidad.madrid/contrato-publico/planifica-madrid-proyectos-obras-mp-sa-gp-as-0033-2026-s-servicios-redaccion",
+   "cpv": [
+    "71300000",
+    "71520000",
+    "71242000",
+    "71240000",
+    "71310000"
+   ],
+   "procedimiento": "Abierto simplificado",
+   "tipo_contrato": "Servicios",
+   "fuente": "agregadas",
+   "provincia": null,
+   "importe_sin_iva": 24859.66,
+   "importe_con_iva": null,
+   "valor_estimado": 24859.66,
+   "cierre_fecha": "2027-01-08",
+   "cierre_hora": "23:59:00",
+   "clasificacion": "INCLUIDA",
+   "motivo": "Sin revisar (inclusión por defecto)",
+   "evidencia": "",
+   "criterio_cambia": [],
+   "extraccion": {
+    "expediente": "GP-AS-0033-2026-S",
+    "estado_extraccion": "pendiente de extracción",
+    "que_piden": {
+     "resumen": "a. Tipo: SERVICIOS.\nb. Descripción: realización de los trabajos deServicios de Redacción del Proyecto de Ejecución y Dirección Facultativa para la renovación de los Aparatos Elevadores del Edificio situado en la Calle Aduana 29 de Madrid.\nc. División por lotes y número: No.\nd. Plazo de ejecución del contrato: Total: El plazo total de duración del contrato será el que se extienda desde el día de formalización del contrato hasta la emisión del Acta de recepción de la Fase 2, relativa a Dirección facultativa y Coordinación de seguridad y salud de la obra. Total: 13 MESES (Fase 1. Redacción Proyecto de ejecución de 6 semanas + periodo intermedio de tramitación de licencias y licitación de la obra de 6 meses + Fase 2. Dirección facultativa y Coordinación de seguridad y salud de la obra de 5 meses).\n\nEl objeto del contrato comprende además de la redacción del proyecto de ejecución y la dirección facultativa de las obras, todas las actuaciones técnicas y administrativas necesarias para la completa definición, supervisión, puesta en servicio y legalización de la actuación, en particular:\n- Proyecto de Ejecución, con estudio energético y de eficiencia;\n- Documentación complementaria exigida por organismos;\n- Dirección de obra;\n- Dirección de ejecución;\n- Coordinación de seguridad y salud en proyecto y obra;\n- Asistencia técnica para licencias, autorizaciones y legalización de los aparatos elevadores y otras instalaciones, incluyendo los trámites, cálculos e informes necesarios;\n- Proyectos modificados que puedan resultar necesarios.\nLa realización de estos servicios se adecuará a las tareas, fases e hitos detallados en el Pliego de Prescripciones Técnicas.",
+     "citas": []
+    },
+    "cuanto_pagan": {
+     "importe_sin_iva": 24859.66,
+     "importe_con_iva": null,
+     "valor_estimado": 24859.66,
+     "duracion": "13 meses",
+     "prorrogas": "No consta en pliegos",
+     "forma_pago": "No consta en pliegos",
+     "lotes": null,
+     "discrepancias_feed": null,
+     "citas": []
+    },
+    "baremo": {
+     "criterios": [],
+     "formula_precio": "No consta en pliegos",
+     "variables_formula": null,
+     "anormalidad": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "cierre": {
+     "fecha": "2027-01-08",
+     "hora": "23:59",
+     "lugar": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "encaje": null,
+    "notas": "Datos del feed CODICE; pendiente de leer los pliegos."
+   }
+  },
+  {
+   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20840777",
+   "expediente": "DT_008_26 CRM",
+   "organo": "San Sebastián Turismo-Donostia Turismoa S.A.-Director-Gerente",
+   "titulo": "Contratación de los servicios de actualización, migración, modernización de la aplicación CRM que se utiliza para gestionar los congresos, candidaturas y calendario de eventos en San Sebastián Turismo-Donostia Turismoa, S.A.",
+   "link": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso754601/es_doc/index.html",
+   "cpv": [
+    "72263000"
+   ],
+   "procedimiento": "Abierto",
+   "tipo_contrato": "Servicios",
+   "fuente": "agregadas",
+   "provincia": null,
+   "importe_sin_iva": 24793.31,
+   "importe_con_iva": null,
+   "valor_estimado": 24793.31,
+   "cierre_fecha": "2026-11-19",
+   "cierre_hora": "11:00:00",
+   "clasificacion": "INCLUIDA",
+   "motivo": "Sin revisar (inclusión por defecto). Revisar: primer anuncio (DOC_CN) del 2026-11-04: posible actualización, no publicación nueva; plazo del feed (2026-11-19) ya vencido",
+   "evidencia": "",
+   "criterio_cambia": [],
+   "extraccion": {
+    "expediente": "DT_008_26 CRM",
+    "estado_extraccion": "pendiente de extracción",
+    "que_piden": {
+     "resumen": "Contratación de los servicios de actualización, migración, modernización de la aplicación CRM que se utiliza para gestionar los congresos, candidaturas y calendario de eventos en San Sebastián Turismo-Donostia Turismoa, S.A.",
+     "citas": []
+    },
+    "cuanto_pagan": {
+     "importe_sin_iva": 24793.31,
+     "importe_con_iva": null,
+     "valor_estimado": 24793.31,
+     "duracion": "12 meses",
+     "prorrogas": "No consta en pliegos",
+     "forma_pago": "No consta en pliegos",
+     "lotes": null,
+     "discrepancias_feed": null,
+     "citas": []
+    },
+    "baremo": {
+     "criterios": [],
+     "formula_precio": "No consta en pliegos",
+     "variables_formula": null,
+     "anormalidad": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "cierre": {
+     "fecha": "2026-11-19",
+     "hora": "11:00",
+     "lugar": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "encaje": null,
+    "notas": "Datos del feed CODICE; pendiente de leer los pliegos."
+   }
+  },
+  {
+   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20963422",
+   "expediente": "2026CONTR006",
+   "organo": "Agencia de Desarrollo del Bidasoa, S.A.-Consejo de Administración",
+   "titulo": "Contratación de los servicios de comunicación externa de la Agencia de desarrollo del Bidasoa, S.A. (Bidasoa activa) y del Consorcio transfronterizo Bidasoa Txingudi.",
+   "link": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso760032/es_doc/index.html",
+   "cpv": [
+    "79416000"
+   ],
+   "procedimiento": "Abierto",
+   "tipo_contrato": "Servicios",
+   "fuente": "agregadas",
+   "provincia": null,
+   "importe_sin_iva": 18500.0,
+   "importe_con_iva": null,
+   "valor_estimado": 92500.0,
+   "cierre_fecha": "2026-12-17",
+   "cierre_hora": "14:00:00",
+   "clasificacion": "INCLUIDA",
+   "motivo": "Sin revisar (inclusión por defecto). Revisar: primer anuncio (DOC_CN) del 2026-11-18: posible actualización, no publicación nueva; plazo del feed (2026-12-17) ya vencido",
+   "evidencia": "",
+   "criterio_cambia": [
+    "valor_estimado"
+   ],
+   "extraccion": {
+    "expediente": "2026CONTR006",
+    "estado_extraccion": "pendiente de extracción",
+    "que_piden": {
+     "resumen": "Contratación de los servicios de comunicación externa de la Agencia de desarrollo del Bidasoa, S.A. (Bidasoa activa) y del Consorcio transfronterizo Bidasoa Txingudi.",
+     "citas": []
+    },
+    "cuanto_pagan": {
+     "importe_sin_iva": 18500.0,
+     "importe_con_iva": null,
+     "valor_estimado": 92500.0,
+     "duracion": "1 años",
+     "prorrogas": "No consta en pliegos",
+     "forma_pago": "No consta en pliegos",
+     "lotes": null,
+     "discrepancias_feed": null,
+     "citas": []
+    },
+    "baremo": {
+     "criterios": [],
+     "formula_precio": "No consta en pliegos",
+     "variables_formula": null,
+     "anormalidad": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "cierre": {
+     "fecha": "2026-12-17",
+     "hora": "14:00",
+     "lugar": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "encaje": null,
+    "notas": "Datos del feed CODICE; pendiente de leer los pliegos."
+   }
+  },
+  {
+   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/21158077",
+   "expediente": "CT010-26-009",
+   "organo": "Verificaciones Industriales de Andalucía, S.A. (VEIASA)",
+   "titulo": "suministro licencias navision",
+   "link": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1042711",
+   "cpv": [
+    "48451000"
+   ],
+   "procedimiento": "Abierto simplificado",
+   "tipo_contrato": "Suministros",
+   "fuente": "agregadas",
+   "provincia": null,
+   "importe_sin_iva": 17500.0,
+   "importe_con_iva": null,
+   "valor_estimado": 17500.0,
+   "cierre_fecha": "2027-01-07",
+   "cierre_hora": "17:00:00",
+   "clasificacion": "INCLUIDA",
+   "motivo": "Sin revisar (inclusión por defecto)",
+   "evidencia": "",
+   "criterio_cambia": [],
+   "extraccion": {
+    "expediente": "CT010-26-009",
+    "estado_extraccion": "pendiente de extracción",
+    "que_piden": {
+     "resumen": "suministro licencias navision",
+     "citas": []
+    },
+    "cuanto_pagan": {
+     "importe_sin_iva": 17500.0,
+     "importe_con_iva": null,
+     "valor_estimado": 17500.0,
+     "duracion": "12 meses",
+     "prorrogas": "No consta en pliegos",
+     "forma_pago": "No consta en pliegos",
+     "lotes": null,
+     "discrepancias_feed": null,
+     "citas": []
+    },
+    "baremo": {
+     "criterios": [],
+     "formula_precio": "No consta en pliegos",
+     "variables_formula": null,
+     "anormalidad": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "cierre": {
+     "fecha": "2027-01-07",
+     "hora": "17:00",
+     "lugar": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "encaje": null,
+    "notas": "Datos del feed CODICE; pendiente de leer los pliegos."
+   }
+  },
+  {
+   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/21158878",
+   "expediente": "26/203",
+   "organo": "Viladecans Qualitat, S.L.",
+   "titulo": "Subministrament en règim de lloguer sense opció a compra d'una rentadora de centrifugat i una assecadora industrials, destinades al Camp de Futbol Municipal de Torre-roja, incloent-hi el muntatge i la instal·lació, el manteniment preventiu i correctiu, la passarel·la de pagament electrònica mitjançant aplicació mòbil i el subministrament de detergent.",
+   "link": "https://contractaciopublica.cat/ca/detall-publicacio/e20605f7-a2b9-4aa7-8f28-06bf628ce4ff/300975780",
+   "cpv": [
+    "39713200"
+   ],
+   "procedimiento": "Otros",
+   "tipo_contrato": "Suministros",
+   "fuente": "agregadas",
+   "provincia": null,
+   "importe_sin_iva": 4701.78,
+   "importe_con_iva": null,
+   "valor_estimado": 9516.0,
+   "cierre_fecha": "2027-01-05",
+   "cierre_hora": "14:00:00",
+   "clasificacion": "INCLUIDA",
+   "motivo": "Sin revisar (inclusión por defecto)",
+   "evidencia": "",
+   "criterio_cambia": [],
+   "extraccion": {
+    "expediente": "26/203",
+    "estado_extraccion": "pendiente de extracción",
+    "que_piden": {
+     "resumen": "Subministrament en règim de lloguer sense opció a compra d'una rentadora de centrifugat i una assecadora industrials, destinades al Camp de Futbol Municipal de Torre-roja, incloent-hi el muntatge i la instal·lació, el manteniment preventiu i correctiu, la passarel·la de pagament electrònica mitjançant aplicació mòbil i el subministrament de detergent.",
+     "citas": []
+    },
+    "cuanto_pagan": {
+     "importe_sin_iva": 4701.78,
+     "importe_con_iva": null,
+     "valor_estimado": 9516.0,
+     "duracion": "2 años",
+     "prorrogas": "No consta en pliegos",
+     "forma_pago": "No consta en pliegos",
+     "lotes": null,
+     "discrepancias_feed": null,
+     "citas": []
+    },
+    "baremo": {
+     "criterios": [],
+     "formula_precio": "No consta en pliegos",
+     "variables_formula": null,
+     "anormalidad": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "cierre": {
+     "fecha": "2027-01-05",
+     "hora": "14:00",
+     "lugar": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "encaje": null,
+    "notas": "Datos del feed CODICE; pendiente de leer los pliegos."
+   }
+  },
+  {
+   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/21158492",
+   "expediente": "26-12-SG-120-055-LM",
+   "organo": "Bilbao Ekintza, E.P.E.L.-Gerencia o Dirección General",
+   "titulo": "Suministro de licencias Meraki MR Enterprise 3YR para Bilbao Ekintza, EPEL.",
+   "link": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso770158/es_doc/index.html",
+   "cpv": [
+    "48218000"
+   ],
+   "procedimiento": "Otros",
+   "tipo_contrato": "Suministros",
+   "fuente": "agregadas",
+   "provincia": null,
+   "importe_sin_iva": 4165.0,
+   "importe_con_iva": null,
+   "valor_estimado": 4165.0,
+   "cierre_fecha": "2026-12-17",
+   "cierre_hora": "13:00:00",
+   "clasificacion": "INCLUIDA",
+   "motivo": "Sin revisar (inclusión por defecto). Revisar: primer anuncio (DOC_CN) del 2026-12-10: posible actualización, no publicación nueva; plazo del feed (2026-12-17) ya vencido",
+   "evidencia": "",
+   "criterio_cambia": [],
+   "extraccion": {
+    "expediente": "26-12-SG-120-055-LM",
+    "estado_extraccion": "pendiente de extracción",
+    "que_piden": {
+     "resumen": "Suministro de licencias Meraki MR Enterprise 3YR para Bilbao Ekintza, EPEL.",
+     "citas": []
+    },
+    "cuanto_pagan": {
+     "importe_sin_iva": 4165.0,
+     "importe_con_iva": null,
+     "valor_estimado": 4165.0,
+     "duracion": "3 años",
+     "prorrogas": "No consta en pliegos",
+     "forma_pago": "No consta en pliegos",
+     "lotes": null,
+     "discrepancias_feed": null,
+     "citas": []
+    },
+    "baremo": {
+     "criterios": [],
+     "formula_precio": "No consta en pliegos",
+     "variables_formula": null,
+     "anormalidad": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "cierre": {
+     "fecha": "2026-12-17",
+     "hora": "13:00",
+     "lugar": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "encaje": null,
+    "notas": "Datos del feed CODICE; pendiente de leer los pliegos."
+   }
+  }
+ ],
+ "excluidas": [],
+ "sobre_umbral": 23
+}
