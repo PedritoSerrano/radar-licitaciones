@@ -3,34 +3,34 @@
  "embudo": [
   {
    "paso": "Entradas descargadas (todas las versiones, ambos feeds)",
-   "n": 1874
+   "n": 6312
   },
   {
    "paso": "Licitaciones únicas (deduplicado por id)",
-   "n": 1841
+   "n": 6150
   },
   {
    "paso": "Publicadas ese día (primer DOC_CN en perfil)",
-   "n": 6
+   "n": 87
   },
   {
    "paso": "Casos límite de fecha (DOC_CN repetido o solo PIN) revisados",
-   "n": 1
+   "n": 11
   },
   {
    "paso": "Temática web/software/IA (CPV 72/48 o palabras clave)",
-   "n": 2
+   "n": 14
   },
   {
    "paso": "Con importe sin IVA < 70.000 € (candidatas revisadas)",
-   "n": 0
+   "n": 1
   },
   {
    "paso": "INCLUIDAS tras revisión manual con evidencia",
-   "n": 0
+   "n": 1
   }
  ],
- "resumen": "El 2026-12-20 se publicaron **0 licitaciones** de desarrollo web, software o IA con presupuesto base de licitación inferior a 70.000 € sin IVA, por un total de 0,00 € sin IVA. Por origen: 0 de perfiles de PLACSP y 0 de plataformas autonómicas agregadas. El primer cierre es el —. Se revisaron 0 candidatas: 0 se excluyeron con evidencia (temática o fecha real de publicación) y 2 temáticas quedaron fuera por importe. Los 4 bloques de todas las incluidas se extrajeron de los pliegos, con cita. Encaje con Impulsax: .",
+ "resumen": "El 2026-12-20 se publicaron **1 licitaciones** de desarrollo web, software o IA con presupuesto base de licitación inferior a 70.000 € sin IVA, por un total de 36.358,96 € sin IVA. Por origen: 1 de perfiles de PLACSP y 0 de plataformas autonómicas agregadas. El primer cierre es el 2027-01-18. De 1 candidatas, **1 están sin revisar** y se incluyen por defecto (ejecución automática: pueden contener falsos positivos), 0 excluidas con evidencia y 13 temáticas quedaron fuera por importe. Extracción pendiente en: CP00115/2026. Encaje con Impulsax: pendiente 1 (CP00115/2026).",
  "metodologia": {
   "Fuentes": {
    "Feed PLACSP (perfiles)": "Sindicación 643, licitacionesPerfilesContratanteCompleto3: ZIP mensual (y siguiente, parcial) + feed vivo como respaldo. Cabecera Accept: application/atom+xml y User-Agent de navegador (sin ello el WAF devuelve 'Request Rejected').",
@@ -50,12 +50,83 @@
   },
   "Cobertura": {
    "Contraste con el buscador web": "No se contrastó (no hay listado del buscador web guardado).",
-   "Última actualización vista en el feed placsp": "2026-12-14T20:09:30.324+01:00 (NO cubre el día completo: se reprocesará)",
-   "Última actualización vista en el feed agregadas": "2026-12-22T01:00:12.452+01:00"
+   "Última actualización vista en el feed placsp": "2026-12-21T20:08:07.940+01:00",
+   "Última actualización vista en el feed agregadas": "2026-12-23T02:00:10.966+01:00"
   }
  },
  "cobertura": {},
- "incluidas": [],
+ "incluidas": [
+  {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21166528",
+   "expediente": "CP00115/2026",
+   "organo": "Dirección Corporativa de Estrategia e Innovación de Asepeyo. Mutua Colaboradora con la Seguridad Social, nº 151",
+   "titulo": "Contratación mixta para el Servicio de desarrollo e implantación de solución de Notas Médicas con IA para ASEPEYO, Mutua Colaboradora con la Seguridad Social nº151.",
+   "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=O4rkMr0Bq2lVkTabT%2FRM8A%3D%3D",
+   "cpv": [
+    "72212180",
+    "48461000"
+   ],
+   "procedimiento": "Abierto",
+   "tipo_contrato": "Servicios",
+   "fuente": "placsp",
+   "provincia": "Extra-Regio NUTS 3",
+   "importe_sin_iva": 36358.96,
+   "importe_con_iva": 43994.34,
+   "valor_estimado": 534871.79,
+   "cierre_fecha": "2027-01-18",
+   "cierre_hora": "14:00:00",
+   "clasificacion": "INCLUIDA",
+   "motivo": "Sin revisar (inclusión por defecto)",
+   "evidencia": "",
+   "criterio_cambia": [
+    "valor_estimado"
+   ],
+   "extraccion": {
+    "expediente": "CP00115/2026",
+    "estado_extraccion": "pendiente de extracción",
+    "que_piden": {
+     "resumen": "Contratación mixta para el Servicio de desarrollo e implantación de solución de Notas Médicas con IA para ASEPEYO, Mutua Colaboradora con la Seguridad Social nº151.",
+     "citas": []
+    },
+    "cuanto_pagan": {
+     "importe_sin_iva": 36358.96,
+     "importe_con_iva": 43994.34,
+     "valor_estimado": 534871.79,
+     "duracion": "12 meses",
+     "prorrogas": "No consta en pliegos",
+     "forma_pago": "No consta en pliegos",
+     "lotes": null,
+     "discrepancias_feed": null,
+     "citas": []
+    },
+    "baremo": {
+     "criterios": [
+      {
+       "criterio": "Oferta económica y demás criterios cuantificables mediante fórmulas automáticas",
+       "puntos": 100.0,
+       "como_se_calcula": "Según feed (detalle pendiente de extracción del pliego)",
+       "tipo": "automático",
+       "cita": null
+      }
+     ],
+     "formula_precio": "No consta en pliegos",
+     "variables_formula": null,
+     "anormalidad": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "cierre": {
+     "fecha": "2027-01-18",
+     "hora": "14:00",
+     "lugar": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "encaje": null,
+    "notas": "Datos del feed CODICE; pendiente de leer los pliegos."
+   }
+  }
+ ],
  "excluidas": [],
- "sobre_umbral": 2
+ "sobre_umbral": 13
 }

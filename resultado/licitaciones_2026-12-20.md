@@ -2,24 +2,69 @@
 
 ## Resumen ejecutivo
 
-El 2026-12-20 se publicaron **0 licitaciones** de desarrollo web, software o IA con presupuesto base de licitación inferior a 70.000 € sin IVA, por un total de 0,00 € sin IVA. Por origen: 0 de perfiles de PLACSP y 0 de plataformas autonómicas agregadas. El primer cierre es el —. Se revisaron 0 candidatas: 0 se excluyeron con evidencia (temática o fecha real de publicación) y 2 temáticas quedaron fuera por importe. Los 4 bloques de todas las incluidas se extrajeron de los pliegos, con cita. Encaje con Impulsax: .
+El 2026-12-20 se publicaron **1 licitaciones** de desarrollo web, software o IA con presupuesto base de licitación inferior a 70.000 € sin IVA, por un total de 36.358,96 € sin IVA. Por origen: 1 de perfiles de PLACSP y 0 de plataformas autonómicas agregadas. El primer cierre es el 2027-01-18. De 1 candidatas, **1 están sin revisar** y se incluyen por defecto (ejecución automática: pueden contener falsos positivos), 0 excluidas con evidencia y 13 temáticas quedaron fuera por importe. Extracción pendiente en: CP00115/2026. Encaje con Impulsax: pendiente 1 (CP00115/2026).
 
 ### Embudo
 
 | Paso | Nº |
 |---|---:|
-| Entradas descargadas (todas las versiones, ambos feeds) | 1874 |
-| Licitaciones únicas (deduplicado por id) | 1841 |
-| Publicadas ese día (primer DOC_CN en perfil) | 6 |
-| Casos límite de fecha (DOC_CN repetido o solo PIN) revisados | 1 |
-| Temática web/software/IA (CPV 72/48 o palabras clave) | 2 |
-| Con importe sin IVA < 70.000 € (candidatas revisadas) | 0 |
-| INCLUIDAS tras revisión manual con evidencia | 0 |
+| Entradas descargadas (todas las versiones, ambos feeds) | 6312 |
+| Licitaciones únicas (deduplicado por id) | 6150 |
+| Publicadas ese día (primer DOC_CN en perfil) | 87 |
+| Casos límite de fecha (DOC_CN repetido o solo PIN) revisados | 11 |
+| Temática web/software/IA (CPV 72/48 o palabras clave) | 14 |
+| Con importe sin IVA < 70.000 € (candidatas revisadas) | 1 |
+| INCLUIDAS tras revisión manual con evidencia | 1 |
 
 ### Tabla general
 
 | # | Expediente | Órgano | Título | Sin IVA | Con IVA | Cierre | Fuente | Encaje Impulsax |
 |---:|---|---|---|---:|---:|---|---|---|
+| 1 | [CP00115/2026](https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=O4rkMr0Bq2lVkTabT%2FRM8A%3D%3D) | Dirección Corporativa de Estrategia e Innovación de Asepeyo. Mutua Colaboradora con la Seguridad Social, nº 151 | Contratación mixta para el Servicio de desarrollo e implantación de solución de Notas Médicas con IA para ASEPEYO, Mutua | 36.358,96 € | 43.994,34 € | 2027-01-18 14:00 | PLACSP | pendiente |
+
+## 1. Contratación mixta para el Servicio de desarrollo e implantación de solución de Notas Médicas con IA para ASEPEYO, Mutua Colaboradora con la Seguridad Social nº151.
+
+- **Expediente:** CP00115/2026
+- **Órgano de contratación:** Dirección Corporativa de Estrategia e Innovación de Asepeyo. Mutua Colaboradora con la Seguridad Social, nº 151 (ASEPEYO > MUTUAS DE ACCIDENTES DE TRABAJO COLABORADORAS DE LA SEGURIDAD SOCIAL > OTRAS ENTIDADES DEL SECTOR PÚBLICO > Sector Público)
+- **Enlace:** https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=O4rkMr0Bq2lVkTabT%2FRM8A%3D%3D
+- **CPV:** 72212180, 48461000 · **Procedimiento:** Abierto · **Tipo:** Servicios
+- **Por qué entra:** Sin revisar (inclusión por defecto)
+- **Estado de la extracción:** pendiente de extracción
+
+### Qué piden
+
+Contratación mixta para el Servicio de desarrollo e implantación de solución de Notas Médicas con IA para ASEPEYO, Mutua Colaboradora con la Seguridad Social nº151.
+
+*Fuente: *
+
+### Cuánto pagan
+
+- Importe sin IVA: **36.358,96 €** · con IVA: **43.994,34 €** · valor estimado: 534.871,79 €
+- Duración: 12 meses
+- Prórrogas: No consta en pliegos
+- Forma de pago: No consta en pliegos
+
+*Fuente: *
+
+### Baremo
+
+| Criterio | Puntos | Cómo se calcula | Tipo |
+|---|---:|---|---|
+| Oferta económica y demás criterios cuantificables mediante fórmulas automáticas | 100 | Según feed (detalle pendiente de extracción del pliego) | automático |
+
+- **Fórmula del precio:** No consta en pliegos
+- **Ofertas anormalmente bajas:** No consta en pliegos
+
+*Fuente: *
+
+### Cierre
+
+- **Fecha y hora:** 2027-01-18 14:00
+- **Dónde se presenta:** No consta en pliegos
+
+*Fuente: *
+
+> Nota: Datos del feed CODICE; pendiente de leer los pliegos.
 
 ## Metodología
 
@@ -44,8 +89,8 @@ El 2026-12-20 se publicaron **0 licitaciones** de desarrollo web, software o IA 
 **Cobertura**
 
 - *Contraste con el buscador web:* No se contrastó (no hay listado del buscador web guardado).
-- *Última actualización vista en el feed placsp:* 2026-12-14T20:09:30.324+01:00 (NO cubre el día completo: se reprocesará)
-- *Última actualización vista en el feed agregadas:* 2026-12-22T01:00:12.452+01:00
+- *Última actualización vista en el feed placsp:* 2026-12-21T20:08:07.940+01:00
+- *Última actualización vista en el feed agregadas:* 2026-12-23T02:00:10.966+01:00
 
 
 ## Descartadas tras revisión (temática o fecha)
@@ -53,4 +98,4 @@ El 2026-12-20 se publicaron **0 licitaciones** de desarrollo web, software o IA 
 | Expediente | Título | Motivo |
 |---|---|---|
 
-Las 2 licitaciones temáticas de ese día con importe ≥ 70.000 € figuran en la hoja *Descartadas* del Excel.
+Las 13 licitaciones temáticas de ese día con importe ≥ 70.000 € figuran en la hoja *Descartadas* del Excel.
