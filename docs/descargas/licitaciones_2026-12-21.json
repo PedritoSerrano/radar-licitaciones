@@ -3,19 +3,19 @@
  "embudo": [
   {
    "paso": "Entradas descargadas (todas las versiones, ambos feeds)",
-   "n": 6312
+   "n": 13129
   },
   {
    "paso": "Licitaciones únicas (deduplicado por id)",
-   "n": 6150
+   "n": 12277
   },
   {
    "paso": "Publicadas ese día (primer DOC_CN en perfil)",
-   "n": 462
+   "n": 469
   },
   {
    "paso": "Casos límite de fecha (DOC_CN repetido o solo PIN) revisados",
-   "n": 312
+   "n": 315
   },
   {
    "paso": "Temática web/software/IA (CPV 72/48 o palabras clave)",
@@ -50,8 +50,8 @@
   },
   "Cobertura": {
    "Contraste con el buscador web": "No se contrastó (no hay listado del buscador web guardado).",
-   "Última actualización vista en el feed placsp": "2026-12-21T20:08:07.940+01:00 (NO cubre el día completo: se reprocesará)",
-   "Última actualización vista en el feed agregadas": "2026-12-23T02:00:10.966+01:00"
+   "Última actualización vista en el feed placsp": "2026-12-23T20:12:48.464+01:00",
+   "Última actualización vista en el feed agregadas": "2026-12-24T02:00:32.127+01:00"
   }
  },
  "cobertura": {},

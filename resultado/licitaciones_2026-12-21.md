@@ -8,10 +8,10 @@ El 2026-12-21 se publicaron **37 licitaciones** de desarrollo web, software o IA
 
 | Paso | Nº |
 |---|---:|
-| Entradas descargadas (todas las versiones, ambos feeds) | 6312 |
-| Licitaciones únicas (deduplicado por id) | 6150 |
-| Publicadas ese día (primer DOC_CN en perfil) | 462 |
-| Casos límite de fecha (DOC_CN repetido o solo PIN) revisados | 312 |
+| Entradas descargadas (todas las versiones, ambos feeds) | 13129 |
+| Licitaciones únicas (deduplicado por id) | 12277 |
+| Publicadas ese día (primer DOC_CN en perfil) | 469 |
+| Casos límite de fecha (DOC_CN repetido o solo PIN) revisados | 315 |
 | Temática web/software/IA (CPV 72/48 o palabras clave) | 91 |
 | Con importe sin IVA < 70.000 € (candidatas revisadas) | 37 |
 | INCLUIDAS tras revisión manual con evidencia | 37 |
@@ -1717,8 +1717,8 @@ Póliza de seguros de daños materiales de bienes titularidad de Desarrollos Emp
 **Cobertura**
 
 - *Contraste con el buscador web:* No se contrastó (no hay listado del buscador web guardado).
-- *Última actualización vista en el feed placsp:* 2026-12-21T20:08:07.940+01:00 (NO cubre el día completo: se reprocesará)
-- *Última actualización vista en el feed agregadas:* 2026-12-23T02:00:10.966+01:00
+- *Última actualización vista en el feed placsp:* 2026-12-23T20:12:48.464+01:00
+- *Última actualización vista en el feed agregadas:* 2026-12-24T02:00:32.127+01:00
 
 
 ## Descartadas tras revisión (temática o fecha)
