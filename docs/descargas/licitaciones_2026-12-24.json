@@ -1,0 +1,375 @@
+{
+ "fecha": "2026-12-24",
+ "embudo": [
+  {
+   "paso": "Entradas descargadas (todas las versiones, ambos feeds)",
+   "n": 5711
+  },
+  {
+   "paso": "Licitaciones únicas (deduplicado por id)",
+   "n": 5594
+  },
+  {
+   "paso": "Publicadas ese día (primer DOC_CN en perfil)",
+   "n": 194
+  },
+  {
+   "paso": "Casos límite de fecha (DOC_CN repetido o solo PIN) revisados",
+   "n": 70
+  },
+  {
+   "paso": "Temática web/software/IA (CPV 72/48 o palabras clave)",
+   "n": 35
+  },
+  {
+   "paso": "Con importe sin IVA < 70.000 € (candidatas revisadas)",
+   "n": 5
+  },
+  {
+   "paso": "INCLUIDAS tras revisión manual con evidencia",
+   "n": 4
+  }
+ ],
+ "resumen": "El 2026-12-24 se publicaron **4 licitaciones** de desarrollo web, software o IA con presupuesto base de licitación inferior a 70.000 € sin IVA, por un total de 415.002,26 € sin IVA. Por origen: 3 de perfiles de PLACSP y 1 de plataformas autonómicas agregadas. El primer cierre es el 2027-01-07. De 5 candidatas, **4 están sin revisar** y se incluyen por defecto (ejecución automática: pueden contener falsos positivos), 1 excluidas con evidencia y 30 temáticas quedaron fuera por importe. Extracción pendiente en: LIC 04-2026-Expte. 26-00016, SUM/2026/0000222705, 23/2025/1408, 2026/AR43U/00003114E. Encaje con Impulsax: pendiente 4 (LIC 04-2026-Expte. 26-00016, SUM/2026/0000222705, 23/2025/1408, 2026/AR43U/00003114E).",
+ "metodologia": {
+  "Fuentes": {
+   "Feed PLACSP (perfiles)": "Sindicación 643, licitacionesPerfilesContratanteCompleto3: ZIP mensual (y siguiente, parcial) + feed vivo como respaldo. Cabecera Accept: application/atom+xml y User-Agent de navegador (sin ello el WAF devuelve 'Request Rejected').",
+   "Feed plataformas autonómicas": "Sindicación 1044, PlataformasAgregadasSinMenores (Cataluña, Euskadi, Madrid, Andalucía, Galicia, Navarra, La Rioja…).",
+   "Contratos menores": "No se mezclan: la sindicación 1143 queda fuera y en 643/1044 se descarta el procedimiento 6.",
+   "TED/DOUE": "No aplica: por debajo de 70.000 € no hay obligación de publicar en el DOUE (los umbrales armonizados son muy superiores), salvo que el valor estimado con prórrogas supere el umbral (caso de 006_26001719, que por eso se anuncia también en el DOUE). Todo contrato del sector público español sale en PLACSP o en su plataforma autonómica, agregada en 1044.",
+   "Caché": "data/raw/ (ZIPs y páginas .atom). Descargas secuenciales con pausa; no se repite lo ya descargado."
+  },
+  "Reglas": {
+   "Fecha de publicación": "Primer DOC_CN del medio 'Perfil del contratante' (si no hay, el primer DOC_CN). Un DOC_CN repetido ese día (las autonómicas lo reemiten al actualizar) no cuenta como publicación nueva; esos casos límite se revisaron uno a uno.",
+   "Deduplicación": "Por <id> de entrada, con la versión de <updated> más reciente (se conserva también la primera).",
+   "Temática": "CPV 72* o 48*, o palabras clave en título, descripción y lotes (castellano, catalán, gallego y euskera). Después, revisión manual de cada candidata con evidencia: config/decisiones.json.",
+   "Importe": "Presupuesto base de licitación sin IVA < 70.000 €. Si otro criterio (con IVA o valor estimado) cambiaría el resultado, se indica en la columna de notas.",
+   "Clasificación": "Solo INCLUIDA o EXCLUIDA. Ante duda razonable, se incluye.",
+   "Extracción": "Texto de los PDF con PyMuPDF y marcas de página. Los 4 bloques se validan con pydantic (src/extract_pliegos.py) según prompts/extraccion_pliego.md. Sin dato: 'No consta en pliegos'.",
+   "Cruces": "Baremo frente a AwardingCriteria y cierre frente a TenderSubmissionDeadlinePeriod del feed, anotados en cada licitación."
+  },
+  "Cobertura": {
+   "Contraste con el buscador web": "No se contrastó (no hay listado del buscador web guardado).",
+   "Última actualización vista en el feed placsp": "2026-12-24T19:59:25.909+01:00 (NO cubre el día completo: se reprocesará)",
+   "Última actualización vista en el feed agregadas": "2026-12-25T01:00:08.032+01:00"
+  }
+ },
+ "cobertura": {},
+ "incluidas": [
+  {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21204354",
+   "expediente": "SUM/2026/0000222705",
+   "organo": "Consejería de Bienestar Social, Igualdad, Juventud, Infancia y Familias",
+   "titulo": "Suministro de equipos informaticos destinados a la Consejeria de Bienestar Social, Igualdad, Juventud, Infancia y Familias.",
+   "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=bmMYAMHLoRu9Hd5zqvq9cg%3D%3D",
+   "cpv": [
+    "30213100",
+    "30213300"
+   ],
+   "procedimiento": "Abierto",
+   "tipo_contrato": "Suministros",
+   "fuente": "placsp",
+   "provincia": "Canarias",
+   "importe_sin_iva": 288000.0,
+   "importe_con_iva": 308160.0,
+   "valor_estimado": 316800.0,
+   "cierre_fecha": "2027-01-27",
+   "cierre_hora": "23:59:00",
+   "clasificacion": "INCLUIDA",
+   "motivo": "Sin revisar (inclusión por defecto)",
+   "evidencia": "",
+   "criterio_cambia": [],
+   "extraccion": {
+    "expediente": "SUM/2026/0000222705",
+    "estado_extraccion": "pendiente de extracción",
+    "que_piden": {
+     "resumen": "Suministro de equipos informaticos destinados a la Consejeria de Bienestar Social, Igualdad, Juventud, Infancia y Familias.",
+     "citas": []
+    },
+    "cuanto_pagan": {
+     "importe_sin_iva": 288000.0,
+     "importe_con_iva": 308160.0,
+     "valor_estimado": 316800.0,
+     "duracion": "30 días",
+     "prorrogas": "No consta en pliegos",
+     "forma_pago": "No consta en pliegos",
+     "lotes": null,
+     "discrepancias_feed": null,
+     "citas": []
+    },
+    "baremo": {
+     "criterios": [
+      {
+       "criterio": "Ampliación del plazo de garantía",
+       "puntos": 25.0,
+       "como_se_calcula": "Según feed (detalle pendiente de extracción del pliego)",
+       "tipo": "automático",
+       "cita": null
+      },
+      {
+       "criterio": "Precio",
+       "puntos": 75.0,
+       "como_se_calcula": "Según feed (detalle pendiente de extracción del pliego)",
+       "tipo": "automático",
+       "cita": null
+      }
+     ],
+     "formula_precio": "No consta en pliegos",
+     "variables_formula": null,
+     "anormalidad": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "cierre": {
+     "fecha": "2027-01-27",
+     "hora": "23:59",
+     "lugar": "https://contrataciondelestado.es",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "encaje": null,
+    "notas": "Datos del feed CODICE; pendiente de leer los pliegos."
+   }
+  },
+  {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21178834",
+   "expediente": "2026/AR43U/00003114E",
+   "organo": "Intendente de San Fernando",
+   "titulo": "Contrato de mantenimiento de Licencias De Software necesarias para el sistema de producción cartográfica del Instituto Hidrográfico de la Marina.",
+   "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=%2BnfhlNSwQ0jECtSnloz%2BZQ%3D%3D",
+   "cpv": [
+    "72267000"
+   ],
+   "procedimiento": "Abierto",
+   "tipo_contrato": "Servicios",
+   "fuente": "placsp",
+   "provincia": "Cádiz",
+   "importe_sin_iva": 49586.77,
+   "importe_con_iva": 60000.0,
+   "valor_estimado": 198347.11,
+   "cierre_fecha": "2027-01-20",
+   "cierre_hora": "09:00:00",
+   "clasificacion": "INCLUIDA",
+   "motivo": "Sin revisar (inclusión por defecto). Revisar: primer anuncio (DOC_CN) del 2026-12-16: posible actualización, no publicación nueva",
+   "evidencia": "",
+   "criterio_cambia": [
+    "valor_estimado"
+   ],
+   "extraccion": {
+    "expediente": "2026/AR43U/00003114E",
+    "estado_extraccion": "pendiente de extracción",
+    "que_piden": {
+     "resumen": "Contrato de mantenimiento de Licencias De Software necesarias para el sistema de producción cartográfica del Instituto Hidrográfico de la Marina.",
+     "citas": []
+    },
+    "cuanto_pagan": {
+     "importe_sin_iva": 49586.77,
+     "importe_con_iva": 60000.0,
+     "valor_estimado": 198347.11,
+     "duracion": "11 meses",
+     "prorrogas": "Tres años en las mismas condiciones que el contrato inicial",
+     "forma_pago": "No consta en pliegos",
+     "lotes": null,
+     "discrepancias_feed": null,
+     "citas": []
+    },
+    "baremo": {
+     "criterios": [],
+     "formula_precio": "No consta en pliegos",
+     "variables_formula": null,
+     "anormalidad": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "cierre": {
+     "fecha": "2027-01-20",
+     "hora": "09:00",
+     "lugar": "https://contrataciondelestado.es",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "encaje": null,
+    "notas": "Datos del feed CODICE; pendiente de leer los pliegos."
+   }
+  },
+  {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21204335",
+   "expediente": "LIC 04-2026-Expte. 26-00016",
+   "organo": "Consejo de Administración de Gestión Integral de Residuos Sólidos, S.A. (GIRSA)",
+   "titulo": "Contratación de un servicio integral de gestión, asesoramiento y asistencia en materia laboral y Seguridad Social que permita garantizar la adecuada gestión de las relaciones laborales y el correcto cumplimiento de las obligaciones laborales y de la Seguridad Social que resulten de aplicación.",
+   "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=%2F70RXr2wUzj%2Fa9DgO%2BoYKQ%3D%3D",
+   "cpv": [
+    "79140000"
+   ],
+   "procedimiento": "Abierto",
+   "tipo_contrato": "Servicios",
+   "fuente": "placsp",
+   "provincia": "Valencia/València",
+   "importe_sin_iva": 43200.0,
+   "importe_con_iva": 52272.0,
+   "valor_estimado": 43200.0,
+   "cierre_fecha": "2027-01-07",
+   "cierre_hora": "12:00:00",
+   "clasificacion": "INCLUIDA",
+   "motivo": "Sin revisar (inclusión por defecto)",
+   "evidencia": "",
+   "criterio_cambia": [],
+   "extraccion": {
+    "expediente": "LIC 04-2026-Expte. 26-00016",
+    "estado_extraccion": "pendiente de extracción",
+    "que_piden": {
+     "resumen": "Contratación de un servicio integral de gestión, asesoramiento y asistencia en materia laboral y Seguridad Social que permita garantizar la adecuada gestión de las relaciones laborales y el correcto cumplimiento de las obligaciones laborales y de la Seguridad Social que resulten de aplicación.",
+     "citas": []
+    },
+    "cuanto_pagan": {
+     "importe_sin_iva": 43200.0,
+     "importe_con_iva": 52272.0,
+     "valor_estimado": 43200.0,
+     "duracion": "4 años",
+     "prorrogas": "No consta en pliegos",
+     "forma_pago": "No consta en pliegos",
+     "lotes": null,
+     "discrepancias_feed": null,
+     "citas": []
+    },
+    "baremo": {
+     "criterios": [
+      {
+       "criterio": "EXPERIENCIA EMPRESAS SECTOR PÚBLICO",
+       "puntos": 15.0,
+       "como_se_calcula": "Según feed (detalle pendiente de extracción del pliego)",
+       "tipo": "automático",
+       "cita": null
+      },
+      {
+       "criterio": "PRECIO",
+       "puntos": 30.0,
+       "como_se_calcula": "Según feed (detalle pendiente de extracción del pliego)",
+       "tipo": "automático",
+       "cita": null
+      },
+      {
+       "criterio": "EXPERIENCIA ASESORÍA LITIGIOS - GESTIÓN DE RESIDUOS",
+       "puntos": 15.0,
+       "como_se_calcula": "Según feed (detalle pendiente de extracción del pliego)",
+       "tipo": "automático",
+       "cita": null
+      },
+      {
+       "criterio": "EQUIPO ESPECIALIZADO",
+       "puntos": 10.0,
+       "como_se_calcula": "Según feed (detalle pendiente de extracción del pliego)",
+       "tipo": "automático",
+       "cita": null
+      },
+      {
+       "criterio": "INTERLOCUCIÓN",
+       "puntos": 5.0,
+       "como_se_calcula": "Según feed (detalle pendiente de extracción del pliego)",
+       "tipo": "juicio de valor",
+       "cita": null
+      },
+      {
+       "criterio": "ACCESO Y TRATAMIENTO DE LA INFORMACIÓN",
+       "puntos": 5.0,
+       "como_se_calcula": "Según feed (detalle pendiente de extracción del pliego)",
+       "tipo": "juicio de valor",
+       "cita": null
+      },
+      {
+       "criterio": "MEMORIA Y DESCRIPCIÓN GLOBAL DEL PROYECTO",
+       "puntos": 20.0,
+       "como_se_calcula": "Según feed (detalle pendiente de extracción del pliego)",
+       "tipo": "juicio de valor",
+       "cita": null
+      }
+     ],
+     "formula_precio": "No consta en pliegos",
+     "variables_formula": null,
+     "anormalidad": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "cierre": {
+     "fecha": "2027-01-07",
+     "hora": "12:00",
+     "lugar": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "encaje": null,
+    "notas": "Datos del feed CODICE; pendiente de leer los pliegos."
+   }
+  },
+  {
+   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/21204153",
+   "expediente": "23/2025/1408",
+   "organo": "Ajuntament de Vilafranca del Penedès",
+   "titulo": "Servei de gestió i desenvolupament de Tallers de suport i acompanyament educatiu (TSAE) als 10 centres educatius de primària de Vilafranca",
+   "link": "https://contractaciopublica.cat/ca/detall-publicacio/35f3acec-9156-47f0-8b46-95a0c2043fe8/300969002",
+   "cpv": [
+    "80500000"
+   ],
+   "procedimiento": "Abierto",
+   "tipo_contrato": "Servicios",
+   "fuente": "agregadas",
+   "provincia": null,
+   "importe_sin_iva": 34215.49,
+   "importe_con_iva": null,
+   "valor_estimado": 41058.59,
+   "cierre_fecha": "2027-01-11",
+   "cierre_hora": "23:59:59",
+   "clasificacion": "INCLUIDA",
+   "motivo": "Sin revisar (inclusión por defecto)",
+   "evidencia": "",
+   "criterio_cambia": [],
+   "extraccion": {
+    "expediente": "23/2025/1408",
+    "estado_extraccion": "pendiente de extracción",
+    "que_piden": {
+     "resumen": "Servei de gestió i desenvolupament de Tallers de suport i acompanyament educatiu (TSAE) als 10 centres educatius de primària de Vilafranca",
+     "citas": []
+    },
+    "cuanto_pagan": {
+     "importe_sin_iva": 34215.49,
+     "importe_con_iva": null,
+     "valor_estimado": 41058.59,
+     "duracion": "17 meses",
+     "prorrogas": "No consta en pliegos",
+     "forma_pago": "No consta en pliegos",
+     "lotes": null,
+     "discrepancias_feed": null,
+     "citas": []
+    },
+    "baremo": {
+     "criterios": [],
+     "formula_precio": "No consta en pliegos",
+     "variables_formula": null,
+     "anormalidad": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "cierre": {
+     "fecha": "2027-01-11",
+     "hora": "23:59",
+     "lugar": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "encaje": null,
+    "notas": "Datos del feed CODICE; pendiente de leer los pliegos."
+   }
+  }
+ ],
+ "excluidas": [
+  {
+   "expediente": "P4103400J-2026/000463-PCA",
+   "organo": "Alcaldía del Ayuntamiento de Coria del Río",
+   "titulo": "Suministro, instalación, integración y puesta en servicio de las soluciones de territorio inteligente, proactivo y saludable (TIPS)- PLAN TIPS \"CORIA DEL RIO AVANZA\" PAI EDIL, en cinco lotes, a adjudicar por procedimiento abierto sujeto a regulación armonizada.",
+   "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=emg7X5g3yjydkQsA7ROvsg%3D%3D",
+   "importe_sin_iva": 675000.0,
+   "motivo": "Total de 675.000 €. Único lote por debajo de 70 k€: el C (68.471,13 €), que es equipamiento de red, tótems y megafonía IP (hardware y telecomunicaciones). El lote de software (E, Plataforma Municipal de Gestión Urbana) cuesta 96.038,57 € y supera el umbral."
+  }
+ ],
+ "sobre_umbral": 30
+}

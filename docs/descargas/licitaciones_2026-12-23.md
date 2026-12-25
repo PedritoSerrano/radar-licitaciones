@@ -2,17 +2,17 @@
 
 ## Resumen ejecutivo
 
-El 2026-12-23 se publicaron **42 licitaciones** de desarrollo web, software o IA con presupuesto base de licitación inferior a 70.000 € sin IVA, por un total de 5.459.862,13 € sin IVA. Por origen: 25 de perfiles de PLACSP y 17 de plataformas autonómicas agregadas. El primer cierre es el 2027-01-05. De 43 candidatas, **42 están sin revisar** y se incluyen por defecto (ejecución automática: pueden contener falsos positivos), 1 excluidas con evidencia y 71 temáticas quedaron fuera por importe. Extracción pendiente en: SAS_Z2_2027_PA_89, 87127/2026, 11343/2026, 46/2026, 300/2026/01518, L1167-26, 2026-01357, MY26/ETSIADI/S/117, Consorcio exp 9/2026, 031/2026, CON/2026/120, 03-26 PAS Servicio Megafonía sin Hilos Playas, 2026_EPICSA_CSASS_00002, SSCC PASA 385/26, 2026/13, 4-2026, 1656126A, SU0182026, 5100076326 Serv Desa Contin Comp Contrato Lote 1, 2026/044908, 034-2026-0421, 5100076326 Serv Desa Contin Comp AM Lote 2 y 3, N774260092, 1881, B014-2026-00005, GESAT 7/26, 42/2026-08892, CCS12026000089, IEEC/221/2026, CONTR 2026 0000349291, 10-2027, 6902, SP26-00431, 107/2026, NK 09/26, 84/26, 2026CONTR006, 2026CONTR007, DT_008_26 CRM, 202617, 2026/CO_ASER/0111, 2026/CO_ASER/0119. Encaje con Impulsax: pendiente 42 (SAS_Z2_2027_PA_89, 87127/2026, 11343/2026, 46/2026, 300/2026/01518, L1167-26, 2026-01357, MY26/ETSIADI/S/117, Consorcio exp 9/2026, 031/2026, CON/2026/120, 03-26 PAS Servicio Megafonía sin Hilos Playas, 2026_EPICSA_CSASS_00002, SSCC PASA 385/26, 2026/13, 4-2026, 1656126A, SU0182026, 5100076326 Serv Desa Contin Comp Contrato Lote 1, 2026/044908, 034-2026-0421, 5100076326 Serv Desa Contin Comp AM Lote 2 y 3, N774260092, 1881, B014-2026-00005, GESAT 7/26, 42/2026-08892, CCS12026000089, IEEC/221/2026, CONTR 2026 0000349291, 10-2027, 6902, SP26-00431, 107/2026, NK 09/26, 84/26, 2026CONTR006, 2026CONTR007, DT_008_26 CRM, 202617, 2026/CO_ASER/0111, 2026/CO_ASER/0119).
+El 2026-12-23 se publicaron **42 licitaciones** de desarrollo web, software o IA con presupuesto base de licitación inferior a 70.000 € sin IVA, por un total de 5.459.862,13 € sin IVA. Por origen: 25 de perfiles de PLACSP y 17 de plataformas autonómicas agregadas. El primer cierre es el 2027-01-05. De 43 candidatas, **42 están sin revisar** y se incluyen por defecto (ejecución automática: pueden contener falsos positivos), 1 excluidas con evidencia y 72 temáticas quedaron fuera por importe. Extracción pendiente en: SAS_Z2_2027_PA_89, 87127/2026, 11343/2026, 46/2026, 300/2026/01518, L1167-26, 2026-01357, MY26/ETSIADI/S/117, Consorcio exp 9/2026, 031/2026, CON/2026/120, 03-26 PAS Servicio Megafonía sin Hilos Playas, 2026_EPICSA_CSASS_00002, SSCC PASA 385/26, 2026/13, 4-2026, 1656126A, SU0182026, 5100076326 Serv Desa Contin Comp Contrato Lote 1, 2026/044908, 034-2026-0421, 5100076326 Serv Desa Contin Comp AM Lote 2 y 3, N774260092, 1881, B014-2026-00005, GESAT 7/26, 42/2026-08892, CCS12026000089, IEEC/221/2026, CONTR 2026 0000349291, 10-2027, 6902, SP26-00431, 107/2026, NK 09/26, 84/26, 2026CONTR006, 2026CONTR007, DT_008_26 CRM, 202617, 2026/CO_ASER/0111, 2026/CO_ASER/0119. Encaje con Impulsax: pendiente 42 (SAS_Z2_2027_PA_89, 87127/2026, 11343/2026, 46/2026, 300/2026/01518, L1167-26, 2026-01357, MY26/ETSIADI/S/117, Consorcio exp 9/2026, 031/2026, CON/2026/120, 03-26 PAS Servicio Megafonía sin Hilos Playas, 2026_EPICSA_CSASS_00002, SSCC PASA 385/26, 2026/13, 4-2026, 1656126A, SU0182026, 5100076326 Serv Desa Contin Comp Contrato Lote 1, 2026/044908, 034-2026-0421, 5100076326 Serv Desa Contin Comp AM Lote 2 y 3, N774260092, 1881, B014-2026-00005, GESAT 7/26, 42/2026-08892, CCS12026000089, IEEC/221/2026, CONTR 2026 0000349291, 10-2027, 6902, SP26-00431, 107/2026, NK 09/26, 84/26, 2026CONTR006, 2026CONTR007, DT_008_26 CRM, 202617, 2026/CO_ASER/0111, 2026/CO_ASER/0119).
 
 ### Embudo
 
 | Paso | Nº |
 |---|---:|
-| Entradas descargadas (todas las versiones, ambos feeds) | 8800 |
-| Licitaciones únicas (deduplicado por id) | 8598 |
-| Publicadas ese día (primer DOC_CN en perfil) | 663 |
-| Casos límite de fecha (DOC_CN repetido o solo PIN) revisados | 224 |
-| Temática web/software/IA (CPV 72/48 o palabras clave) | 114 |
+| Entradas descargadas (todas las versiones, ambos feeds) | 9619 |
+| Licitaciones únicas (deduplicado por id) | 9275 |
+| Publicadas ese día (primer DOC_CN en perfil) | 670 |
+| Casos límite de fecha (DOC_CN repetido o solo PIN) revisados | 225 |
+| Temática web/software/IA (CPV 72/48 o palabras clave) | 115 |
 | Con importe sin IVA < 70.000 € (candidatas revisadas) | 43 |
 | INCLUIDAS tras revisión manual con evidencia | 42 |
 
@@ -1979,8 +1979,8 @@ El objeto del Sistema Dinámico de Adquisición (en adelante, SDA) es la selecci
 **Cobertura**
 
 - *Contraste con el buscador web:* No se contrastó (no hay listado del buscador web guardado).
-- *Última actualización vista en el feed placsp:* 2026-12-23T20:12:48.464+01:00 (NO cubre el día completo: se reprocesará)
-- *Última actualización vista en el feed agregadas:* 2026-12-24T02:00:32.127+01:00
+- *Última actualización vista en el feed placsp:* 2026-12-24T19:59:25.909+01:00
+- *Última actualización vista en el feed agregadas:* 2026-12-25T01:00:08.032+01:00
 
 
 ## Descartadas tras revisión (temática o fecha)
@@ -1989,4 +1989,4 @@ El objeto del Sistema Dinámico de Adquisición (en adelante, SDA) es la selecci
 |---|---|---|
 | [P4103400J-2026/000463-PCA](https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=emg7X5g3yjydkQsA7ROvsg%3D%3D) | Suministro, instalación, integración y puesta en servicio de las soluciones de territorio  | Total de 675.000 €. Único lote por debajo de 70 k€: el C (68.471,13 €), que es equipamiento de red, tótems y megafonía IP (hardware y telecomunicaciones). El lote de software (E, Plataforma Municipal de Gestión Urbana) cuesta 96.038,57 € y supera el umbral. |
 
-Las 71 licitaciones temáticas de ese día con importe ≥ 70.000 € figuran en la hoja *Descartadas* del Excel.
+Las 72 licitaciones temáticas de ese día con importe ≥ 70.000 € figuran en la hoja *Descartadas* del Excel.

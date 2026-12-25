@@ -8,10 +8,10 @@ El 2026-12-22 se publicaron **41 licitaciones** de desarrollo web, software o IA
 
 | Paso | Nº |
 |---|---:|
-| Entradas descargadas (todas las versiones, ambos feeds) | 13129 |
-| Licitaciones únicas (deduplicado por id) | 12277 |
-| Publicadas ese día (primer DOC_CN en perfil) | 570 |
-| Casos límite de fecha (DOC_CN repetido o solo PIN) revisados | 233 |
+| Entradas descargadas (todas las versiones, ambos feeds) | 13948 |
+| Licitaciones únicas (deduplicado por id) | 12893 |
+| Publicadas ese día (primer DOC_CN en perfil) | 571 |
+| Casos límite de fecha (DOC_CN repetido o solo PIN) revisados | 234 |
 | Temática web/software/IA (CPV 72/48 o palabras clave) | 99 |
 | Con importe sin IVA < 70.000 € (candidatas revisadas) | 42 |
 | INCLUIDAS tras revisión manual con evidencia | 41 |
@@ -55,7 +55,7 @@ El 2026-12-22 se publicaron **41 licitaciones** de desarrollo web, software o IA
 | 33 | [CP-2026-66](https://contractaciopublica.cat/ca/detall-publicacio/0894ec75-3a33-492d-b651-5aa718cb3c95/300978702) | Institut Català d'Oncologia (ICO) | Servei d’auditories externes d’assoliment i manteniment de la certificació UNE-EN-ISO 9001:2026 de Sistemes de Gestió de | 16.000,00 € | — | 2027-01-15 13:00 | Autonómica | pendiente |
 | 34 | [48/2026](https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso770156/es_doc/index.html) | Bilbao Kirolak -Director General | Suscripciones de teams shared devices y power bi | 15.200,00 € | — | 2026-12-22 13:00 | Autonómica | pendiente |
 | 35 | [2030500P](https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=RSAuCXVNlsWIzo3LHNPGcQ%3D%3D) | Concejalía Delegada de Hacienda y Régimen Interior del Ayuntamiento de Barbastro | Constituye el objeto del presente contrato la prestación del servicio de control de entrada y apoyo en el desarrollo de  | 14.737,61 € | 17.832,51 € | 2027-01-07 23:59 | PLACSP | pendiente |
-| 36 | [X2026004011](https://contractaciopublica.cat/ca/detall-publicacio/8f22d4ef-a7b0-4860-b0b7-d15791ac8f38/300978860) | Ajuntament de Maçanet de la Selva | L'objecte del contracte és la prestació del servei d'assistència tècnica de sonorització, il·luminació, audiovisuals, su | 14.052,00 € | — | 2027-01-12 14:00 | Autonómica | pendiente |
+| 36 | [X2026004011](https://contractaciopublica.cat/ca/detall-publicacio/8f22d4ef-a7b0-4860-b0b7-d15791ac8f38/300982059) | Ajuntament de Maçanet de la Selva | L'objecte del contracte és la prestació del servei d'assistència tècnica de sonorització, il·luminació, audiovisuals, su | 14.052,00 € | — | 2027-01-11 14:00 | Autonómica | pendiente |
 | 37 | [2026041978 (Ref. 2836)](https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=gEs7gT7CQps36J9Lctlsuw%3D%3D) | Junta de Gobierno del Ayuntamiento de Ourense | Servicio de mantenimiento del gestor de bases de datos ORACLE del Ayuntamiento de Ourense | 13.500,00 € | 16.335,00 € | 2027-01-11 14:00 | PLACSP | pendiente |
 | 38 | [SDA000/2026/IVASS/0010/CES](https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=bUTTqYfPd839pbnDwlaUlg%3D%3D) | Dirección General del Instituto Valenciano de Servicios Sociales (IVASS) | Suministro, en régimen de alquiler, de un paquete de software y de los servicios asociados necesarios para el mantenimie | 12.000,00 € | 14.520,00 € | 2027-01-04 23:59 | PLACSP | pendiente |
 | 39 | [26/ANT/67482](https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Py%2BZdMwYThd%2FP7lJ7Fu0SA%3D%3D) | Rectorado de la Universidad de Sevilla | Servicio de gestión, publicación y explotación de informes Microsoft Power BI en modalidad SaaS (Software
@@ -1658,8 +1658,8 @@ Constituye el objeto del presente contrato la prestación del servicio de contro
 
 - **Expediente:** X2026004011
 - **Órgano de contratación:** Ajuntament de Maçanet de la Selva (Entitats de l'administració local)
-- **Enlace:** https://contractaciopublica.cat/ca/detall-publicacio/8f22d4ef-a7b0-4860-b0b7-d15791ac8f38/300978860
-- **CPV:** 92370000, 79952100, 31500000, 51313000, 32342410 · **Procedimiento:** Abierto simplificado · **Tipo:** Servicios
+- **Enlace:** https://contractaciopublica.cat/ca/detall-publicacio/8f22d4ef-a7b0-4860-b0b7-d15791ac8f38/300982059
+- **CPV:** 92370000, 31500000, 32342410, 51313000, 79952100 · **Procedimiento:** Abierto simplificado · **Tipo:** Servicios
 - **Por qué entra:** Sin revisar (inclusión por defecto)
 - **Estado de la extracción:** pendiente de extracción
 
@@ -1690,7 +1690,7 @@ L'objecte del contracte és la prestació del servei d'assistència tècnica de 
 
 ### Cierre
 
-- **Fecha y hora:** 2027-01-12 14:00
+- **Fecha y hora:** 2027-01-11 14:00
 - **Dónde se presenta:** No consta en pliegos
 
 *Fuente: *
@@ -1956,8 +1956,8 @@ licencia uso común especial quiosco parque Campoamor de Navia
 **Cobertura**
 
 - *Contraste con el buscador web:* No se contrastó (no hay listado del buscador web guardado).
-- *Última actualización vista en el feed placsp:* 2026-12-23T20:12:48.464+01:00
-- *Última actualización vista en el feed agregadas:* 2026-12-24T02:00:32.127+01:00
+- *Última actualización vista en el feed placsp:* 2026-12-24T19:59:25.909+01:00
+- *Última actualización vista en el feed agregadas:* 2026-12-25T01:00:08.032+01:00
 
 
 ## Descartadas tras revisión (temática o fecha)

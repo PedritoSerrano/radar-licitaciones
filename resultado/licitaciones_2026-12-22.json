@@ -3,19 +3,19 @@
  "embudo": [
   {
    "paso": "Entradas descargadas (todas las versiones, ambos feeds)",
-   "n": 13129
+   "n": 13948
   },
   {
    "paso": "Licitaciones únicas (deduplicado por id)",
-   "n": 12277
+   "n": 12893
   },
   {
    "paso": "Publicadas ese día (primer DOC_CN en perfil)",
-   "n": 570
+   "n": 571
   },
   {
    "paso": "Casos límite de fecha (DOC_CN repetido o solo PIN) revisados",
-   "n": 233
+   "n": 234
   },
   {
    "paso": "Temática web/software/IA (CPV 72/48 o palabras clave)",
@@ -50,8 +50,8 @@
   },
   "Cobertura": {
    "Contraste con el buscador web": "No se contrastó (no hay listado del buscador web guardado).",
-   "Última actualización vista en el feed placsp": "2026-12-23T20:12:48.464+01:00",
-   "Última actualización vista en el feed agregadas": "2026-12-24T02:00:32.127+01:00"
+   "Última actualización vista en el feed placsp": "2026-12-24T19:59:25.909+01:00",
+   "Última actualización vista en el feed agregadas": "2026-12-25T01:00:08.032+01:00"
   }
  },
  "cobertura": {},
@@ -2730,13 +2730,13 @@
    "expediente": "X2026004011",
    "organo": "Ajuntament de Maçanet de la Selva",
    "titulo": "L'objecte del contracte és la prestació del servei d'assistència tècnica de sonorització, il·luminació, audiovisuals, suport escènic i, si escau, subministrament en règim de lloguer de material tècnic complementari necessariper al desenvolupament de les activitats que es duguin a terme al Teatre La Societat de Maçanet de la Selva.",
-   "link": "https://contractaciopublica.cat/ca/detall-publicacio/8f22d4ef-a7b0-4860-b0b7-d15791ac8f38/300978860",
+   "link": "https://contractaciopublica.cat/ca/detall-publicacio/8f22d4ef-a7b0-4860-b0b7-d15791ac8f38/300982059",
    "cpv": [
     "92370000",
-    "79952100",
     "31500000",
+    "32342410",
     "51313000",
-    "32342410"
+    "79952100"
    ],
    "procedimiento": "Abierto simplificado",
    "tipo_contrato": "Servicios",
@@ -2745,7 +2745,7 @@
    "importe_sin_iva": 14052.0,
    "importe_con_iva": null,
    "valor_estimado": 44966.4,
-   "cierre_fecha": "2027-01-12",
+   "cierre_fecha": "2027-01-11",
    "cierre_hora": "14:00:00",
    "clasificacion": "INCLUIDA",
    "motivo": "Sin revisar (inclusión por defecto)",
@@ -2778,7 +2778,7 @@
      "citas": []
     },
     "cierre": {
-     "fecha": "2027-01-12",
+     "fecha": "2027-01-11",
      "hora": "14:00",
      "lugar": "No consta en pliegos",
      "cruce_feed": null,
