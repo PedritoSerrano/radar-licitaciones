@@ -8,9 +8,9 @@ El 2026-12-27 se publicaron **1 licitaciones** de desarrollo web, software o IA 
 
 | Paso | Nº |
 |---|---:|
-| Entradas descargadas (todas las versiones, ambos feeds) | 1000 |
-| Licitaciones únicas (deduplicado por id) | 978 |
-| Publicadas ese día (primer DOC_CN en perfil) | 12 |
+| Entradas descargadas (todas las versiones, ambos feeds) | 4170 |
+| Licitaciones únicas (deduplicado por id) | 4005 |
+| Publicadas ese día (primer DOC_CN en perfil) | 13 |
 | Casos límite de fecha (DOC_CN repetido o solo PIN) revisados | 1 |
 | Temática web/software/IA (CPV 72/48 o palabras clave) | 3 |
 | Con importe sin IVA < 70.000 € (candidatas revisadas) | 1 |
@@ -88,8 +88,8 @@ Servicios de consultoría especializada para el desarrollo del Programa Tolosald
 **Cobertura**
 
 - *Contraste con el buscador web:* No se contrastó (no hay listado del buscador web guardado).
-- *Última actualización vista en el feed placsp:* 2026-12-27T19:52:19.039+01:00 (NO cubre el día completo: se reprocesará)
-- *Última actualización vista en el feed agregadas:* 2026-12-28T01:00:08.798+01:00
+- *Última actualización vista en el feed placsp:* 2026-12-28T20:03:00.665+01:00
+- *Última actualización vista en el feed agregadas:* 2026-12-29T02:00:02.485+01:00
 
 
 ## Descartadas tras revisión (temática o fecha)

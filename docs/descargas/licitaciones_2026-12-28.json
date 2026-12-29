@@ -1,0 +1,2796 @@
+{
+ "fecha": "2026-12-28",
+ "embudo": [
+  {
+   "paso": "Entradas descargadas (todas las versiones, ambos feeds)",
+   "n": 4170
+  },
+  {
+   "paso": "Licitaciones únicas (deduplicado por id)",
+   "n": 4005
+  },
+  {
+   "paso": "Publicadas ese día (primer DOC_CN en perfil)",
+   "n": 395
+  },
+  {
+   "paso": "Casos límite de fecha (DOC_CN repetido o solo PIN) revisados",
+   "n": 179
+  },
+  {
+   "paso": "Temática web/software/IA (CPV 72/48 o palabras clave)",
+   "n": 68
+  },
+  {
+   "paso": "Con importe sin IVA < 70.000 € (candidatas revisadas)",
+   "n": 38
+  },
+  {
+   "paso": "INCLUIDAS tras revisión manual con evidencia",
+   "n": 38
+  }
+ ],
+ "resumen": "El 2026-12-28 se publicaron **38 licitaciones** de desarrollo web, software o IA con presupuesto base de licitación inferior a 70.000 € sin IVA, por un total de 1.218.839,53 € sin IVA. Por origen: 25 de perfiles de PLACSP y 13 de plataformas autonómicas agregadas. El primer cierre es el 2026-12-28. De 38 candidatas, **38 están sin revisar** y se incluyen por defecto (ejecución automática: pueden contener falsos positivos), 0 excluidas con evidencia y 30 temáticas quedaron fuera por importe. Extracción pendiente en: 26-803, AYAL-2026000226, CMAYOR/2026/ARTES/2, SC/17/2026, P/0266/R/26/2, 2026/0079, CG-2027/2815/0008, PO26-0109, SC/11/2026, 18180/2026, 2273/2026.- SERVICIO  INFORMÁTICA., 2026000150/SERV/HAC, 2026/000951-PeA, 42469/2026, 174834T/2026, P/0248/Y/26/2, 13055/2026, MY26/53700/SE/122, MY26/ASIC/S/119, 5730/2026, CONSER-0346/2026, 002_26000172, 2026-0-90, CT010-26-009, PL-2026.005, 914967/26, 15-4-9.01-0031/2027, LIC 04-2026-Expte. 26-00016, 4521/2026, SER-26-0390-MIC, 11343/2026, 515/2026, 2026IKIS0002, 202617, 202701006GB, 14/2026/PA, 84/26, 8603_PL26_0020. Encaje con Impulsax: pendiente 38 (26-803, AYAL-2026000226, CMAYOR/2026/ARTES/2, SC/17/2026, P/0266/R/26/2, 2026/0079, CG-2027/2815/0008, PO26-0109, SC/11/2026, 18180/2026, 2273/2026.- SERVICIO  INFORMÁTICA., 2026000150/SERV/HAC, 2026/000951-PeA, 42469/2026, 174834T/2026, P/0248/Y/26/2, 13055/2026, MY26/53700/SE/122, MY26/ASIC/S/119, 5730/2026, CONSER-0346/2026, 002_26000172, 2026-0-90, CT010-26-009, PL-2026.005, 914967/26, 15-4-9.01-0031/2027, LIC 04-2026-Expte. 26-00016, 4521/2026, SER-26-0390-MIC, 11343/2026, 515/2026, 2026IKIS0002, 202617, 202701006GB, 14/2026/PA, 84/26, 8603_PL26_0020).",
+ "metodologia": {
+  "Fuentes": {
+   "Feed PLACSP (perfiles)": "Sindicación 643, licitacionesPerfilesContratanteCompleto3: ZIP mensual (y siguiente, parcial) + feed vivo como respaldo. Cabecera Accept: application/atom+xml y User-Agent de navegador (sin ello el WAF devuelve 'Request Rejected').",
+   "Feed plataformas autonómicas": "Sindicación 1044, PlataformasAgregadasSinMenores (Cataluña, Euskadi, Madrid, Andalucía, Galicia, Navarra, La Rioja…).",
+   "Contratos menores": "No se mezclan: la sindicación 1143 queda fuera y en 643/1044 se descarta el procedimiento 6.",
+   "TED/DOUE": "No aplica: por debajo de 70.000 € no hay obligación de publicar en el DOUE (los umbrales armonizados son muy superiores), salvo que el valor estimado con prórrogas supere el umbral (caso de 006_26001719, que por eso se anuncia también en el DOUE). Todo contrato del sector público español sale en PLACSP o en su plataforma autonómica, agregada en 1044.",
+   "Caché": "data/raw/ (ZIPs y páginas .atom). Descargas secuenciales con pausa; no se repite lo ya descargado."
+  },
+  "Reglas": {
+   "Fecha de publicación": "Primer DOC_CN del medio 'Perfil del contratante' (si no hay, el primer DOC_CN). Un DOC_CN repetido ese día (las autonómicas lo reemiten al actualizar) no cuenta como publicación nueva; esos casos límite se revisaron uno a uno.",
+   "Deduplicación": "Por <id> de entrada, con la versión de <updated> más reciente (se conserva también la primera).",
+   "Temática": "CPV 72* o 48*, o palabras clave en título, descripción y lotes (castellano, catalán, gallego y euskera). Después, revisión manual de cada candidata con evidencia: config/decisiones.json.",
+   "Importe": "Presupuesto base de licitación sin IVA < 70.000 €. Si otro criterio (con IVA o valor estimado) cambiaría el resultado, se indica en la columna de notas.",
+   "Clasificación": "Solo INCLUIDA o EXCLUIDA. Ante duda razonable, se incluye.",
+   "Extracción": "Texto de los PDF con PyMuPDF y marcas de página. Los 4 bloques se validan con pydantic (src/extract_pliegos.py) según prompts/extraccion_pliego.md. Sin dato: 'No consta en pliegos'.",
+   "Cruces": "Baremo frente a AwardingCriteria y cierre frente a TenderSubmissionDeadlinePeriod del feed, anotados en cada licitación."
+  },
+  "Cobertura": {
+   "Contraste con el buscador web": "No se contrastó (no hay listado del buscador web guardado).",
+   "Última actualización vista en el feed placsp": "2026-12-28T20:03:00.665+01:00 (NO cubre el día completo: se reprocesará)",
+   "Última actualización vista en el feed agregadas": "2026-12-29T02:00:02.485+01:00"
+  }
+ },
+ "cobertura": {},
+ "incluidas": [
+  {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21077002",
+   "expediente": "SER-26-0390-MIC",
+   "organo": "Gerencia umivale Activa, Mutua Colaboradora con la Seguridad Social número 3",
+   "titulo": "Contratación del suministro y servicios necesarios para la implantación piloto y validación de una solución integral de atención digital y gestión de turnos en los Centros Asistenciales de umivale Activa.",
+   "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=7pMRBObXT7%2FzAq95uGTrDQ%3D%3D",
+   "cpv": [
+    "72200000",
+    "72260000",
+    "50312000",
+    "51611100"
+   ],
+   "procedimiento": "Abierto",
+   "tipo_contrato": "Servicios",
+   "fuente": "placsp",
+   "provincia": null,
+   "importe_sin_iva": 124000.0,
+   "importe_con_iva": 150040.0,
+   "valor_estimado": 124000.0,
+   "cierre_fecha": "2027-01-19",
+   "cierre_hora": "14:00:00",
+   "clasificacion": "INCLUIDA",
+   "motivo": "Sin revisar (inclusión por defecto). Revisar: primer anuncio (DOC_CN) del 2026-12-07: posible actualización, no publicación nueva",
+   "evidencia": "",
+   "criterio_cambia": [],
+   "extraccion": {
+    "expediente": "SER-26-0390-MIC",
+    "estado_extraccion": "pendiente de extracción",
+    "que_piden": {
+     "resumen": "Contratación del suministro y servicios necesarios para la implantación piloto y validación de una solución integral de atención digital y gestión de turnos en los Centros Asistenciales de umivale Activa.",
+     "citas": []
+    },
+    "cuanto_pagan": {
+     "importe_sin_iva": 124000.0,
+     "importe_con_iva": 150040.0,
+     "valor_estimado": 124000.0,
+     "duracion": "6 meses",
+     "prorrogas": "No consta en pliegos",
+     "forma_pago": "No consta en pliegos",
+     "lotes": null,
+     "discrepancias_feed": null,
+     "citas": []
+    },
+    "baremo": {
+     "criterios": [],
+     "formula_precio": "No consta en pliegos",
+     "variables_formula": null,
+     "anormalidad": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "cierre": {
+     "fecha": "2027-01-19",
+     "hora": "14:00",
+     "lugar": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "encaje": null,
+    "notas": "Datos del feed CODICE; pendiente de leer los pliegos."
+   }
+  },
+  {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21211772",
+   "expediente": "26-803",
+   "organo": "Consejero Delegado de la Empresa Municipal de Aguas de Málaga S.A.",
+   "titulo": "Acuerdo marco del servicio de gestión e impartición del programa de formación de EMASA",
+   "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=hgpWXbW3lTgtm4eBPtV6eQ%3D%3D",
+   "cpv": [
+    "79632000"
+   ],
+   "procedimiento": "Abierto",
+   "tipo_contrato": "Servicios",
+   "fuente": "placsp",
+   "provincia": "Málaga",
+   "importe_sin_iva": 81970.0,
+   "importe_con_iva": 99183.7,
+   "valor_estimado": 344274.0,
+   "cierre_fecha": "2027-01-15",
+   "cierre_hora": "18:00:00",
+   "clasificacion": "INCLUIDA",
+   "motivo": "Sin revisar (inclusión por defecto)",
+   "evidencia": "",
+   "criterio_cambia": [],
+   "extraccion": {
+    "expediente": "26-803",
+    "estado_extraccion": "pendiente de extracción",
+    "que_piden": {
+     "resumen": "Acuerdo marco del servicio de gestión e impartición del programa de formación de EMASA",
+     "citas": []
+    },
+    "cuanto_pagan": {
+     "importe_sin_iva": 81970.0,
+     "importe_con_iva": 99183.7,
+     "valor_estimado": 344274.0,
+     "duracion": "1 años",
+     "prorrogas": "Tres posibles prórrogas de un año cada una.",
+     "forma_pago": "No consta en pliegos",
+     "lotes": null,
+     "discrepancias_feed": null,
+     "citas": []
+    },
+    "baremo": {
+     "criterios": [
+      {
+       "criterio": "Otros criterios evaluables automáticamente",
+       "puntos": 25.0,
+       "como_se_calcula": "Según feed (detalle pendiente de extracción del pliego)",
+       "tipo": "automático",
+       "cita": null
+      },
+      {
+       "criterio": "Criterios de adjudicación cuya ponderación dependa de un juicio de valor",
+       "puntos": 35.0,
+       "como_se_calcula": "Según feed (detalle pendiente de extracción del pliego)",
+       "tipo": "juicio de valor",
+       "cita": null
+      },
+      {
+       "criterio": "Valoración económica",
+       "puntos": 40.0,
+       "como_se_calcula": "Según feed (detalle pendiente de extracción del pliego)",
+       "tipo": "automático",
+       "cita": null
+      }
+     ],
+     "formula_precio": "No consta en pliegos",
+     "variables_formula": null,
+     "anormalidad": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "cierre": {
+     "fecha": "2027-01-15",
+     "hora": "18:00",
+     "lugar": "https://contrataciondelestado.es",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "encaje": null,
+    "notas": "Datos del feed CODICE; pendiente de leer los pliegos."
+   }
+  },
+  {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21212058",
+   "expediente": "2026/000951-PeA",
+   "organo": "Presidencia de la Diputación Provincial de Sevilla",
+   "titulo": "Servicios de organización, control y desarrollo de los Circuitos Deportivos Provinciales Acuáticos y sus actividades complementarias 2027.",
+   "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=YTqIfX1UO199PLkba5eRog%3D%3D",
+   "cpv": [
+    "92620000"
+   ],
+   "procedimiento": "Abierto",
+   "tipo_contrato": "Servicios",
+   "fuente": "placsp",
+   "provincia": null,
+   "importe_sin_iva": 67822.0,
+   "importe_con_iva": 82064.62,
+   "valor_estimado": 203466.0,
+   "cierre_fecha": "2027-01-15",
+   "cierre_hora": "23:59:00",
+   "clasificacion": "INCLUIDA",
+   "motivo": "Sin revisar (inclusión por defecto)",
+   "evidencia": "",
+   "criterio_cambia": [
+    "con_iva",
+    "valor_estimado"
+   ],
+   "extraccion": {
+    "expediente": "2026/000951-PeA",
+    "estado_extraccion": "pendiente de extracción",
+    "que_piden": {
+     "resumen": "Servicios de organización, control y desarrollo de los Circuitos Deportivos Provinciales Acuáticos y sus actividades complementarias 2027.",
+     "citas": []
+    },
+    "cuanto_pagan": {
+     "importe_sin_iva": 67822.0,
+     "importe_con_iva": 82064.62,
+     "valor_estimado": 203466.0,
+     "duracion": "12 meses",
+     "prorrogas": "No consta en pliegos",
+     "forma_pago": "No consta en pliegos",
+     "lotes": null,
+     "discrepancias_feed": null,
+     "citas": []
+    },
+    "baremo": {
+     "criterios": [
+      {
+       "criterio": "Propuesta Técnica [2]",
+       "puntos": 51.0,
+       "como_se_calcula": "Según feed (detalle pendiente de extracción del pliego)",
+       "tipo": "automático",
+       "cita": null
+      },
+      {
+       "criterio": "Aspecto Económico (precio) [1]",
+       "puntos": 49.0,
+       "como_se_calcula": "Según feed (detalle pendiente de extracción del pliego)",
+       "tipo": "automático",
+       "cita": null
+      }
+     ],
+     "formula_precio": "No consta en pliegos",
+     "variables_formula": null,
+     "anormalidad": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "cierre": {
+     "fecha": "2027-01-15",
+     "hora": "23:59",
+     "lugar": "https://contrataciondelestado.es",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "encaje": null,
+    "notas": "Datos del feed CODICE; pendiente de leer los pliegos."
+   }
+  },
+  {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21211682",
+   "expediente": "13055/2026",
+   "organo": "Alcaldía del Ayuntamiento de Xàtiva",
+   "titulo": "Suministro de material informático para el Ayuntamiento de Xàtiva, LOTE I ( material fungible) y LOTE 2 ( material inventariable) para una anualidad.",
+   "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=pljU0XYg6sxeKgd8LfVV9g%3D%3D",
+   "cpv": [
+    "30200000"
+   ],
+   "procedimiento": "Abierto",
+   "tipo_contrato": "Suministros",
+   "fuente": "placsp",
+   "provincia": "Valencia/València",
+   "importe_sin_iva": 67440.33,
+   "importe_con_iva": 81602.8,
+   "valor_estimado": 134880.66,
+   "cierre_fecha": "2027-01-12",
+   "cierre_hora": "23:59:00",
+   "clasificacion": "INCLUIDA",
+   "motivo": "Sin revisar (inclusión por defecto)",
+   "evidencia": "",
+   "criterio_cambia": [
+    "con_iva",
+    "valor_estimado"
+   ],
+   "extraccion": {
+    "expediente": "13055/2026",
+    "estado_extraccion": "pendiente de extracción",
+    "que_piden": {
+     "resumen": "Suministro de material informático para el Ayuntamiento de Xàtiva, LOTE I ( material fungible) y LOTE 2 ( material inventariable) para una anualidad.",
+     "citas": []
+    },
+    "cuanto_pagan": {
+     "importe_sin_iva": 67440.33,
+     "importe_con_iva": 81602.8,
+     "valor_estimado": 134880.66,
+     "duracion": "1 años",
+     "prorrogas": "Posibilidad de una prórroga  de un año de duración.",
+     "forma_pago": "No consta en pliegos",
+     "lotes": null,
+     "discrepancias_feed": null,
+     "citas": []
+    },
+    "baremo": {
+     "criterios": [],
+     "formula_precio": "No consta en pliegos",
+     "variables_formula": null,
+     "anormalidad": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "cierre": {
+     "fecha": "2027-01-12",
+     "hora": "23:59",
+     "lugar": "https://contrataciondelestado.es",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "encaje": null,
+    "notas": "Datos del feed CODICE; pendiente de leer los pliegos."
+   }
+  },
+  {
+   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/21215337",
+   "expediente": "15-4-9.01-0031/2027",
+   "organo": "Servicio Riojano de Salud",
+   "titulo": "Contratación de equipamiento y los servicios de despliegue necesarios para implantar una red de radiocomunicación en los Centros Sanitarios del Servicio Riojano de Salud. Contrato financiado por el Ministerio de Sanidad con los PGE, en el marco estratégico de Atención Primaria y Comunitaria.",
+   "link": "https://www.larioja.org/contratacion-publica/es/licitaciones/consulta-expedientes?homepage=?p_colateral%3D15-4-9.01-0031%2F2027%26p_dia_ini%3D28%26p_mes_ini%3D12%26p_ano_ini%3D2026%26p_dia_fin%3D28%26p_mes_fin%3D12%26p_ano_fin%3D2026%26p_todas%3DN",
+   "cpv": [
+    "30236000",
+    "72260000"
+   ],
+   "procedimiento": "Abierto simplificado",
+   "tipo_contrato": "Suministros",
+   "fuente": "agregadas",
+   "provincia": null,
+   "importe_sin_iva": 66869.0,
+   "importe_con_iva": null,
+   "valor_estimado": 92742.8,
+   "cierre_fecha": "2027-01-15",
+   "cierre_hora": "14:00:00",
+   "clasificacion": "INCLUIDA",
+   "motivo": "Sin revisar (inclusión por defecto)",
+   "evidencia": "",
+   "criterio_cambia": [
+    "valor_estimado"
+   ],
+   "extraccion": {
+    "expediente": "15-4-9.01-0031/2027",
+    "estado_extraccion": "pendiente de extracción",
+    "que_piden": {
+     "resumen": "Contratación de equipamiento y los servicios de despliegue necesarios para implantar una red de radiocomunicación en los Centros Sanitarios del Servicio Riojano de Salud. Contrato financiado por el Ministerio de Sanidad con los PGE, en el marco estratégico de Atención Primaria y Comunitaria.",
+     "citas": []
+    },
+    "cuanto_pagan": {
+     "importe_sin_iva": 66869.0,
+     "importe_con_iva": null,
+     "valor_estimado": 92742.8,
+     "duracion": "10 meses",
+     "prorrogas": "No consta en pliegos",
+     "forma_pago": "No consta en pliegos",
+     "lotes": null,
+     "discrepancias_feed": null,
+     "citas": []
+    },
+    "baremo": {
+     "criterios": [],
+     "formula_precio": "No consta en pliegos",
+     "variables_formula": null,
+     "anormalidad": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "cierre": {
+     "fecha": "2027-01-15",
+     "hora": "14:00",
+     "lugar": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "encaje": null,
+    "notas": "Datos del feed CODICE; pendiente de leer los pliegos."
+   }
+  },
+  {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21211738",
+   "expediente": "MY26/ASIC/S/119",
+   "organo": "Rectorado de la Universitat Politècnica de València",
+   "titulo": "Suministro licencia ALFRESCO para la UPV",
+   "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=xPPpRxpP1k%2FE6P%2FuLemXRw%3D%3D",
+   "cpv": [
+    "48000000"
+   ],
+   "procedimiento": "Abierto",
+   "tipo_contrato": "Suministros",
+   "fuente": "placsp",
+   "provincia": "Valencia/València",
+   "importe_sin_iva": 59500.0,
+   "importe_con_iva": 71995.0,
+   "valor_estimado": 119000.0,
+   "cierre_fecha": "2027-01-19",
+   "cierre_hora": "23:59:00",
+   "clasificacion": "INCLUIDA",
+   "motivo": "Sin revisar (inclusión por defecto)",
+   "evidencia": "",
+   "criterio_cambia": [
+    "con_iva",
+    "valor_estimado"
+   ],
+   "extraccion": {
+    "expediente": "MY26/ASIC/S/119",
+    "estado_extraccion": "pendiente de extracción",
+    "que_piden": {
+     "resumen": "Suministro licencia ALFRESCO para la UPV",
+     "citas": []
+    },
+    "cuanto_pagan": {
+     "importe_sin_iva": 59500.0,
+     "importe_con_iva": 71995.0,
+     "valor_estimado": 119000.0,
+     "duracion": "2 años",
+     "prorrogas": "Se admite prórroga: Si (de forma obligatoria para el contratista)\r\nDuración máxima del periodo de cada prorroga: 2 años",
+     "forma_pago": "No consta en pliegos",
+     "lotes": null,
+     "discrepancias_feed": null,
+     "citas": []
+    },
+    "baremo": {
+     "criterios": [
+      {
+       "criterio": "Oferta económica",
+       "puntos": 100.0,
+       "como_se_calcula": "Según feed (detalle pendiente de extracción del pliego)",
+       "tipo": "automático",
+       "cita": null
+      }
+     ],
+     "formula_precio": "No consta en pliegos",
+     "variables_formula": null,
+     "anormalidad": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "cierre": {
+     "fecha": "2027-01-19",
+     "hora": "23:59",
+     "lugar": "https://contrataciondelestado.es",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "encaje": null,
+    "notas": "Datos del feed CODICE; pendiente de leer los pliegos."
+   }
+  },
+  {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21211836",
+   "expediente": "2026/0079",
+   "organo": "Alcaldia del Ayuntamiento de Ponferrada",
+   "titulo": "Servicio de gestión, coordinación y desarrollo de actividades y dinamización del FAB-LAB Estación Arte",
+   "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=egNfGiRqHc3pxJFXpLZ%2B2A%3D%3D",
+   "cpv": [
+    "79420000",
+    "79340000",
+    "79993000",
+    "72510000",
+    "80533100",
+    "80531200",
+    "79341100",
+    "80521000"
+   ],
+   "procedimiento": "Abierto simplificado",
+   "tipo_contrato": "Servicios",
+   "fuente": "placsp",
+   "provincia": "León",
+   "importe_sin_iva": 56553.67,
+   "importe_con_iva": 68429.94,
+   "valor_estimado": 56553.67,
+   "cierre_fecha": "2027-01-12",
+   "cierre_hora": "19:00:00",
+   "clasificacion": "INCLUIDA",
+   "motivo": "Sin revisar (inclusión por defecto)",
+   "evidencia": "",
+   "criterio_cambia": [],
+   "extraccion": {
+    "expediente": "2026/0079",
+    "estado_extraccion": "pendiente de extracción",
+    "que_piden": {
+     "resumen": "Servicio de gestión, coordinación y desarrollo de actividades y dinamización del FAB-LAB Estación Arte",
+     "citas": []
+    },
+    "cuanto_pagan": {
+     "importe_sin_iva": 56553.67,
+     "importe_con_iva": 68429.94,
+     "valor_estimado": 56553.67,
+     "duracion": "1 años",
+     "prorrogas": "No consta en pliegos",
+     "forma_pago": "No consta en pliegos",
+     "lotes": null,
+     "discrepancias_feed": null,
+     "citas": []
+    },
+    "baremo": {
+     "criterios": [
+      {
+       "criterio": "Precio",
+       "puntos": 75.0,
+       "como_se_calcula": "Según feed (detalle pendiente de extracción del pliego)",
+       "tipo": "automático",
+       "cita": null
+      },
+      {
+       "criterio": "Memoria técnica",
+       "puntos": 25.0,
+       "como_se_calcula": "Según feed (detalle pendiente de extracción del pliego)",
+       "tipo": "juicio de valor",
+       "cita": null
+      }
+     ],
+     "formula_precio": "No consta en pliegos",
+     "variables_formula": null,
+     "anormalidad": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "cierre": {
+     "fecha": "2027-01-12",
+     "hora": "19:00",
+     "lugar": "https://contrataciondelestado.es",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "encaje": null,
+    "notas": "Datos del feed CODICE; pendiente de leer los pliegos."
+   }
+  },
+  {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21211990",
+   "expediente": "18180/2026",
+   "organo": "Presidencia de la Autoridad Portuaria de Bilbao",
+   "titulo": "Implantación de una solución de automatización de marketing.",
+   "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=OLP8v1b78op6nTs9LZ9RhQ%3D%3D",
+   "cpv": [
+    "72263000",
+    "72268000"
+   ],
+   "procedimiento": "Abierto",
+   "tipo_contrato": "Servicios",
+   "fuente": "placsp",
+   "provincia": "Bizkaia",
+   "importe_sin_iva": 55000.0,
+   "importe_con_iva": 66550.0,
+   "valor_estimado": 55000.0,
+   "cierre_fecha": "2027-01-15",
+   "cierre_hora": "15:00:00",
+   "clasificacion": "INCLUIDA",
+   "motivo": "Sin revisar (inclusión por defecto)",
+   "evidencia": "",
+   "criterio_cambia": [],
+   "extraccion": {
+    "expediente": "18180/2026",
+    "estado_extraccion": "pendiente de extracción",
+    "que_piden": {
+     "resumen": "Implantación de una solución de automatización de marketing.",
+     "citas": []
+    },
+    "cuanto_pagan": {
+     "importe_sin_iva": 55000.0,
+     "importe_con_iva": 66550.0,
+     "valor_estimado": 55000.0,
+     "duracion": "1 años",
+     "prorrogas": "El presente contrato no está sujeto a prórroga, de conformidad con el informe propuesta de inicio.",
+     "forma_pago": "No consta en pliegos",
+     "lotes": null,
+     "discrepancias_feed": null,
+     "citas": []
+    },
+    "baremo": {
+     "criterios": [
+      {
+       "criterio": "Puntuación económica de las ofertas",
+       "puntos": 30.0,
+       "como_se_calcula": "Según feed (detalle pendiente de extracción del pliego)",
+       "tipo": "automático",
+       "cita": null
+      },
+      {
+       "criterio": "Calidad técnica de la oferta",
+       "puntos": 50.0,
+       "como_se_calcula": "Según feed (detalle pendiente de extracción del pliego)",
+       "tipo": "juicio de valor",
+       "cita": null
+      },
+      {
+       "criterio": "Organigrama propuesto para la ejecución del contrato y calidad técnica del equipo de trabajo adscrito al contrato",
+       "puntos": 20.0,
+       "como_se_calcula": "Según feed (detalle pendiente de extracción del pliego)",
+       "tipo": "juicio de valor",
+       "cita": null
+      }
+     ],
+     "formula_precio": "No consta en pliegos",
+     "variables_formula": null,
+     "anormalidad": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "cierre": {
+     "fecha": "2027-01-15",
+     "hora": "15:00",
+     "lugar": "https://contrataciondelestado.es",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "encaje": null,
+    "notas": "Datos del feed CODICE; pendiente de leer los pliegos."
+   }
+  },
+  {
+   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/21215249",
+   "expediente": "002_26000172",
+   "organo": "Institut Municipal Barcelona Innovació i Tecnologia",
+   "titulo": "Renovació de la subscripció del dret d’ús de llicències Ivanti ISA per a connexions remotes VSSL de l’Ajuntament de Barcelona, amb mesures de contractació pública sostenible.",
+   "link": "https://contractaciopublica.cat/ca/detall-publicacio/98e09d49-1869-4329-8ac0-9305f84d1470/300983154",
+   "cpv": [
+    "48000000"
+   ],
+   "procedimiento": "Otros",
+   "tipo_contrato": "Suministros",
+   "fuente": "agregadas",
+   "provincia": null,
+   "importe_sin_iva": 48072.0,
+   "importe_con_iva": null,
+   "valor_estimado": 48072.0,
+   "cierre_fecha": "2027-01-13",
+   "cierre_hora": "13:00:00",
+   "clasificacion": "INCLUIDA",
+   "motivo": "Sin revisar (inclusión por defecto)",
+   "evidencia": "",
+   "criterio_cambia": [],
+   "extraccion": {
+    "expediente": "002_26000172",
+    "estado_extraccion": "pendiente de extracción",
+    "que_piden": {
+     "resumen": "Renovació de la subscripció del dret d’ús de llicències Ivanti ISA per a connexions remotes VSSL de l’Ajuntament de Barcelona, amb mesures de contractació pública sostenible.",
+     "citas": []
+    },
+    "cuanto_pagan": {
+     "importe_sin_iva": 48072.0,
+     "importe_con_iva": null,
+     "valor_estimado": 48072.0,
+     "duracion": "2 años",
+     "prorrogas": "No consta en pliegos",
+     "forma_pago": "No consta en pliegos",
+     "lotes": null,
+     "discrepancias_feed": null,
+     "citas": []
+    },
+    "baremo": {
+     "criterios": [],
+     "formula_precio": "No consta en pliegos",
+     "variables_formula": null,
+     "anormalidad": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "cierre": {
+     "fecha": "2027-01-13",
+     "hora": "13:00",
+     "lugar": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "encaje": null,
+    "notas": "Datos del feed CODICE; pendiente de leer los pliegos."
+   }
+  },
+  {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21204335",
+   "expediente": "LIC 04-2026-Expte. 26-00016",
+   "organo": "Consejo de Administración de Gestión Integral de Residuos Sólidos, S.A. (GIRSA)",
+   "titulo": "Contratación de un servicio integral de gestión, asesoramiento y asistencia en materia laboral y Seguridad Social que permita garantizar la adecuada gestión de las relaciones laborales y el correcto cumplimiento de las obligaciones laborales y de la Seguridad Social que resulten de aplicación.",
+   "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=%2F70RXr2wUzj%2Fa9DgO%2BoYKQ%3D%3D",
+   "cpv": [
+    "79140000"
+   ],
+   "procedimiento": "Abierto",
+   "tipo_contrato": "Servicios",
+   "fuente": "placsp",
+   "provincia": "Valencia/València",
+   "importe_sin_iva": 43200.0,
+   "importe_con_iva": 52272.0,
+   "valor_estimado": 43200.0,
+   "cierre_fecha": "2027-01-07",
+   "cierre_hora": "12:00:00",
+   "clasificacion": "INCLUIDA",
+   "motivo": "Sin revisar (inclusión por defecto). Revisar: primer anuncio (DOC_CN) del 2026-12-24: posible actualización, no publicación nueva",
+   "evidencia": "",
+   "criterio_cambia": [],
+   "extraccion": {
+    "expediente": "LIC 04-2026-Expte. 26-00016",
+    "estado_extraccion": "pendiente de extracción",
+    "que_piden": {
+     "resumen": "Contratación de un servicio integral de gestión, asesoramiento y asistencia en materia laboral y Seguridad Social que permita garantizar la adecuada gestión de las relaciones laborales y el correcto cumplimiento de las obligaciones laborales y de la Seguridad Social que resulten de aplicación.",
+     "citas": []
+    },
+    "cuanto_pagan": {
+     "importe_sin_iva": 43200.0,
+     "importe_con_iva": 52272.0,
+     "valor_estimado": 43200.0,
+     "duracion": "4 años",
+     "prorrogas": "No consta en pliegos",
+     "forma_pago": "No consta en pliegos",
+     "lotes": null,
+     "discrepancias_feed": null,
+     "citas": []
+    },
+    "baremo": {
+     "criterios": [
+      {
+       "criterio": "MEMORIA Y DESCRIPCIÓN GLOBAL DEL PROYECTO",
+       "puntos": 20.0,
+       "como_se_calcula": "Según feed (detalle pendiente de extracción del pliego)",
+       "tipo": "juicio de valor",
+       "cita": null
+      },
+      {
+       "criterio": "EXPERIENCIA ASESORÍA LITIGIOS - GESTIÓN DE RESIDUOS",
+       "puntos": 15.0,
+       "como_se_calcula": "Según feed (detalle pendiente de extracción del pliego)",
+       "tipo": "automático",
+       "cita": null
+      },
+      {
+       "criterio": "INTERLOCUCIÓN",
+       "puntos": 5.0,
+       "como_se_calcula": "Según feed (detalle pendiente de extracción del pliego)",
+       "tipo": "juicio de valor",
+       "cita": null
+      },
+      {
+       "criterio": "EQUIPO ESPECIALIZADO",
+       "puntos": 10.0,
+       "como_se_calcula": "Según feed (detalle pendiente de extracción del pliego)",
+       "tipo": "automático",
+       "cita": null
+      },
+      {
+       "criterio": "PRECIO",
+       "puntos": 30.0,
+       "como_se_calcula": "Según feed (detalle pendiente de extracción del pliego)",
+       "tipo": "automático",
+       "cita": null
+      },
+      {
+       "criterio": "EXPERIENCIA EMPRESAS SECTOR PÚBLICO",
+       "puntos": 15.0,
+       "como_se_calcula": "Según feed (detalle pendiente de extracción del pliego)",
+       "tipo": "automático",
+       "cita": null
+      },
+      {
+       "criterio": "ACCESO Y TRATAMIENTO DE LA INFORMACIÓN",
+       "puntos": 5.0,
+       "como_se_calcula": "Según feed (detalle pendiente de extracción del pliego)",
+       "tipo": "juicio de valor",
+       "cita": null
+      }
+     ],
+     "formula_precio": "No consta en pliegos",
+     "variables_formula": null,
+     "anormalidad": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "cierre": {
+     "fecha": "2027-01-07",
+     "hora": "12:00",
+     "lugar": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "encaje": null,
+    "notas": "Datos del feed CODICE; pendiente de leer los pliegos."
+   }
+  },
+  {
+   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/21171691",
+   "expediente": "202617",
+   "organo": "Fundación Artium de Álava-Directora",
+   "titulo": "Servicio de actualización, mantenimiento y soporte del sistema integrado de gestión bibliotecaria Koha y del catálogo de descubrimiento VuFind de la Biblioteca y Centro de Documentación de Artium Museoa, Museo de Arte Contemporáneo del País Vasco",
+   "link": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso774018/es_doc/index.html",
+   "cpv": [
+    "72610000"
+   ],
+   "procedimiento": "Abierto",
+   "tipo_contrato": "Servicios",
+   "fuente": "agregadas",
+   "provincia": null,
+   "importe_sin_iva": 41500.0,
+   "importe_con_iva": null,
+   "valor_estimado": 68000.0,
+   "cierre_fecha": "2027-01-11",
+   "cierre_hora": "14:00:00",
+   "clasificacion": "INCLUIDA",
+   "motivo": "Sin revisar (inclusión por defecto). Revisar: primer anuncio (DOC_CN) del 2026-12-21: posible actualización, no publicación nueva",
+   "evidencia": "",
+   "criterio_cambia": [],
+   "extraccion": {
+    "expediente": "202617",
+    "estado_extraccion": "pendiente de extracción",
+    "que_piden": {
+     "resumen": "Servicio de actualización, mantenimiento y soporte del sistema integrado de gestión bibliotecaria Koha y del catálogo de descubrimiento VuFind de la Biblioteca y Centro de Documentación de Artium Museoa, Museo de Arte Contemporáneo del País Vasco",
+     "citas": []
+    },
+    "cuanto_pagan": {
+     "importe_sin_iva": 41500.0,
+     "importe_con_iva": null,
+     "valor_estimado": 68000.0,
+     "duracion": "2 años",
+     "prorrogas": "No consta en pliegos",
+     "forma_pago": "No consta en pliegos",
+     "lotes": null,
+     "discrepancias_feed": null,
+     "citas": []
+    },
+    "baremo": {
+     "criterios": [],
+     "formula_precio": "No consta en pliegos",
+     "variables_formula": null,
+     "anormalidad": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "cierre": {
+     "fecha": "2027-01-11",
+     "hora": "14:00",
+     "lugar": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "encaje": null,
+    "notas": "Datos del feed CODICE; pendiente de leer los pliegos."
+   }
+  },
+  {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21211864",
+   "expediente": "PO26-0109",
+   "organo": "Presidencia de la Autoridad Portuaria de Castellón",
+   "titulo": "Desarrollo e implantación de un visor de documentos para las aplicaciones de negocio integradas con el gestor documental Alfresco Content Service",
+   "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Z5V5KxUlIOleKgd8LfVV9g%3D%3D",
+   "cpv": [
+    "72000000"
+   ],
+   "procedimiento": "Abierto",
+   "tipo_contrato": "Servicios",
+   "fuente": "placsp",
+   "provincia": "Castellón/Castelló",
+   "importe_sin_iva": 41200.0,
+   "importe_con_iva": 49852.0,
+   "valor_estimado": 41200.0,
+   "cierre_fecha": "2027-01-12",
+   "cierre_hora": "18:00:00",
+   "clasificacion": "INCLUIDA",
+   "motivo": "Sin revisar (inclusión por defecto)",
+   "evidencia": "",
+   "criterio_cambia": [],
+   "extraccion": {
+    "expediente": "PO26-0109",
+    "estado_extraccion": "pendiente de extracción",
+    "que_piden": {
+     "resumen": "Desarrollo e implantación de un visor de documentos para las aplicaciones de negocio integradas con el gestor documental Alfresco Content Service",
+     "citas": []
+    },
+    "cuanto_pagan": {
+     "importe_sin_iva": 41200.0,
+     "importe_con_iva": 49852.0,
+     "valor_estimado": 41200.0,
+     "duracion": "1 años",
+     "prorrogas": "no proceden prórrogas",
+     "forma_pago": "No consta en pliegos",
+     "lotes": null,
+     "discrepancias_feed": null,
+     "citas": []
+    },
+    "baremo": {
+     "criterios": [
+      {
+       "criterio": "Adecuación y calidad de la solución propuesta respecto a los requisitos y funcionalidades exigidos en el Pliego de Prescripciones Técnicas.",
+       "puntos": 30.0,
+       "como_se_calcula": "Según feed (detalle pendiente de extracción del pliego)",
+       "tipo": "juicio de valor",
+       "cita": null
+      },
+      {
+       "criterio": "Oferta económica",
+       "puntos": 40.0,
+       "como_se_calcula": "Según feed (detalle pendiente de extracción del pliego)",
+       "tipo": "automático",
+       "cita": null
+      },
+      {
+       "criterio": "Experiencia en implantación e integraciones, de Alfresco Content Services y de Archive, adicional a la mínima requerida en solvencia técnica y profesional",
+       "puntos": 10.0,
+       "como_se_calcula": "Según feed (detalle pendiente de extracción del pliego)",
+       "tipo": "juicio de valor",
+       "cita": null
+      },
+      {
+       "criterio": "Plazo de Primera Implantación del Visor:",
+       "puntos": 20.0,
+       "como_se_calcula": "Según feed (detalle pendiente de extracción del pliego)",
+       "tipo": "automático",
+       "cita": null
+      }
+     ],
+     "formula_precio": "No consta en pliegos",
+     "variables_formula": null,
+     "anormalidad": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "cierre": {
+     "fecha": "2027-01-12",
+     "hora": "18:00",
+     "lugar": "https://contrataciondelestado.es",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "encaje": null,
+    "notas": "Datos del feed CODICE; pendiente de leer los pliegos."
+   }
+  },
+  {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21154269",
+   "expediente": "515/2026",
+   "organo": "Alcaldía del Ayuntamiento de Malpartida de Cáceres",
+   "titulo": "Servicios externos para la ejecución de las actuaciones incluidas en el proyecto aprobado por Resolución de la Dirección General de Digitalización Regional de la Consejería de Economía, Empleo y Transformación Digital (Junta de Extremadura) relativa a las Ayudas para entidades locales de menos de 20.000 habitantes destinadas al desarrollo de pueblos inteligentes.",
+   "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=ck9QegbRnUo7%2B9FIQYNjeQ%3D%3D",
+   "cpv": [
+    "72000000",
+    "72262000"
+   ],
+   "procedimiento": "Abierto simplificado",
+   "tipo_contrato": "Servicios",
+   "fuente": "placsp",
+   "provincia": "Cáceres",
+   "importe_sin_iva": 40893.39,
+   "importe_con_iva": 49481.0,
+   "valor_estimado": 40893.39,
+   "cierre_fecha": "2027-01-13",
+   "cierre_hora": "23:59:00",
+   "clasificacion": "INCLUIDA",
+   "motivo": "Sin revisar (inclusión por defecto). Revisar: primer anuncio (DOC_CN) del 2026-12-18: posible actualización, no publicación nueva",
+   "evidencia": "",
+   "criterio_cambia": [],
+   "extraccion": {
+    "expediente": "515/2026",
+    "estado_extraccion": "pendiente de extracción",
+    "que_piden": {
+     "resumen": "Servicios externos para la ejecución de las actuaciones incluidas en el proyecto aprobado por Resolución de la Dirección General de Digitalización Regional de la Consejería de Economía, Empleo y Transformación Digital (Junta de Extremadura) relativa a las Ayudas para entidades locales de menos de 20.000 habitantes destinadas al desarrollo de pueblos inteligentes.",
+     "citas": []
+    },
+    "cuanto_pagan": {
+     "importe_sin_iva": 40893.39,
+     "importe_con_iva": 49481.0,
+     "valor_estimado": 40893.39,
+     "duracion": "8 meses",
+     "prorrogas": "No consta en pliegos",
+     "forma_pago": "No consta en pliegos",
+     "lotes": null,
+     "discrepancias_feed": null,
+     "citas": []
+    },
+    "baremo": {
+     "criterios": [
+      {
+       "criterio": "5. Con respecto a la actuación 2. Streaming municipal y sistema de bandos y comunicaciones. Asistencia durante las retransmisiones en streaming (edición en directo)",
+       "puntos": 15.0,
+       "como_se_calcula": "Según feed (detalle pendiente de extracción del pliego)",
+       "tipo": "automático",
+       "cita": null
+      },
+      {
+       "criterio": "1. Oferta económica:",
+       "puntos": 35.0,
+       "como_se_calcula": "Según feed (detalle pendiente de extracción del pliego)",
+       "tipo": "automático",
+       "cita": null
+      },
+      {
+       "criterio": "2. Por año de mantenimiento gratuito y asistencia técnica",
+       "puntos": 30.0,
+       "como_se_calcula": "Según feed (detalle pendiente de extracción del pliego)",
+       "tipo": "automático",
+       "cita": null
+      },
+      {
+       "criterio": "4. Con respecto a la actuación 1. Sistemas digitales asistenciales para dependientes y personas con discapacidad en el ámbito domiciliario. Formación presencial personalizada",
+       "puntos": 10.0,
+       "como_se_calcula": "Según feed (detalle pendiente de extracción del pliego)",
+       "tipo": "automático",
+       "cita": null
+      },
+      {
+       "criterio": "3. Ampliación de la garantía:",
+       "puntos": 10.0,
+       "como_se_calcula": "Según feed (detalle pendiente de extracción del pliego)",
+       "tipo": "automático",
+       "cita": null
+      }
+     ],
+     "formula_precio": "No consta en pliegos",
+     "variables_formula": null,
+     "anormalidad": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "cierre": {
+     "fecha": "2027-01-13",
+     "hora": "23:59",
+     "lugar": "https://contrataciondelestado.es",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "encaje": null,
+    "notas": "Datos del feed CODICE; pendiente de leer los pliegos."
+   }
+  },
+  {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21212106",
+   "expediente": "42469/2026",
+   "organo": "Alcaldía del Ayuntamiento de Castro-Urdiales",
+   "titulo": "Suministro de licencias Citrix y Citrix Management año 2027",
+   "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Gvl1nMVgGyA7u6%2B%2FR7DUoA%3D%3D",
+   "cpv": [
+    "48000000"
+   ],
+   "procedimiento": "Abierto simplificado",
+   "tipo_contrato": "Suministros",
+   "fuente": "placsp",
+   "provincia": "Cantabria",
+   "importe_sin_iva": 40100.0,
+   "importe_con_iva": 48521.0,
+   "valor_estimado": 40100.0,
+   "cierre_fecha": "2027-01-07",
+   "cierre_hora": "23:59:00",
+   "clasificacion": "INCLUIDA",
+   "motivo": "Sin revisar (inclusión por defecto)",
+   "evidencia": "",
+   "criterio_cambia": [],
+   "extraccion": {
+    "expediente": "42469/2026",
+    "estado_extraccion": "pendiente de extracción",
+    "que_piden": {
+     "resumen": "Suministro de licencias Citrix y Citrix Management año 2027",
+     "citas": []
+    },
+    "cuanto_pagan": {
+     "importe_sin_iva": 40100.0,
+     "importe_con_iva": 48521.0,
+     "valor_estimado": 40100.0,
+     "duracion": "1 años",
+     "prorrogas": "No consta en pliegos",
+     "forma_pago": "No consta en pliegos",
+     "lotes": null,
+     "discrepancias_feed": null,
+     "citas": []
+    },
+    "baremo": {
+     "criterios": [
+      {
+       "criterio": "Oferta económica",
+       "puntos": 100.0,
+       "como_se_calcula": "Según feed (detalle pendiente de extracción del pliego)",
+       "tipo": "automático",
+       "cita": null
+      }
+     ],
+     "formula_precio": "No consta en pliegos",
+     "variables_formula": null,
+     "anormalidad": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "cierre": {
+     "fecha": "2027-01-07",
+     "hora": "23:59",
+     "lugar": "https://contrataciondelestado.es",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "encaje": null,
+    "notas": "Datos del feed CODICE; pendiente de leer los pliegos."
+   }
+  },
+  {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21211855",
+   "expediente": "CG-2027/2815/0008",
+   "organo": "Dirección General de IBERMUTUA, Mutua Colaboradora con la Seguridad Social nº 274",
+   "titulo": "Suscripción herramienta ITAM control de licencias",
+   "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=kVfodYbJxi3zAq95uGTrDQ%3D%3D",
+   "cpv": [
+    "48000000"
+   ],
+   "procedimiento": "Abierto simplificado",
+   "tipo_contrato": "Suministros",
+   "fuente": "placsp",
+   "provincia": "España",
+   "importe_sin_iva": 38115.0,
+   "importe_con_iva": 46119.15,
+   "valor_estimado": 38115.0,
+   "cierre_fecha": "2027-01-14",
+   "cierre_hora": "12:00:00",
+   "clasificacion": "INCLUIDA",
+   "motivo": "Sin revisar (inclusión por defecto)",
+   "evidencia": "",
+   "criterio_cambia": [],
+   "extraccion": {
+    "expediente": "CG-2027/2815/0008",
+    "estado_extraccion": "pendiente de extracción",
+    "que_piden": {
+     "resumen": "Suscripción herramienta ITAM control de licencias",
+     "citas": []
+    },
+    "cuanto_pagan": {
+     "importe_sin_iva": 38115.0,
+     "importe_con_iva": 46119.15,
+     "valor_estimado": 38115.0,
+     "duracion": "12 meses",
+     "prorrogas": "No se contemplan prórrogas en este suministro",
+     "forma_pago": "No consta en pliegos",
+     "lotes": null,
+     "discrepancias_feed": null,
+     "citas": []
+    },
+    "baremo": {
+     "criterios": [
+      {
+       "criterio": "Precio",
+       "puntos": 100.0,
+       "como_se_calcula": "Según feed (detalle pendiente de extracción del pliego)",
+       "tipo": "automático",
+       "cita": null
+      }
+     ],
+     "formula_precio": "No consta en pliegos",
+     "variables_formula": null,
+     "anormalidad": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "cierre": {
+     "fecha": "2027-01-14",
+     "hora": "12:00",
+     "lugar": "https://contrataciondelestado.es",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "encaje": null,
+    "notas": "Datos del feed CODICE; pendiente de leer los pliegos."
+   }
+  },
+  {
+   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/21158484",
+   "expediente": "202701006GB",
+   "organo": "BILBAOTIK, S.A.-Dirección general, Presidencia",
+   "titulo": "Suscripciones de software de Autodesk",
+   "link": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso770337/es_doc/index.html",
+   "cpv": [
+    "48300000"
+   ],
+   "procedimiento": "Otros",
+   "tipo_contrato": "Suministros",
+   "fuente": "agregadas",
+   "provincia": null,
+   "importe_sin_iva": 35000.0,
+   "importe_con_iva": null,
+   "valor_estimado": 35000.0,
+   "cierre_fecha": "2026-12-28",
+   "cierre_hora": "13:00:00",
+   "clasificacion": "INCLUIDA",
+   "motivo": "Sin revisar (inclusión por defecto). Revisar: primer anuncio (DOC_CN) del 2026-12-11: posible actualización, no publicación nueva",
+   "evidencia": "",
+   "criterio_cambia": [],
+   "extraccion": {
+    "expediente": "202701006GB",
+    "estado_extraccion": "pendiente de extracción",
+    "que_piden": {
+     "resumen": "Suscripciones de software de Autodesk",
+     "citas": []
+    },
+    "cuanto_pagan": {
+     "importe_sin_iva": 35000.0,
+     "importe_con_iva": null,
+     "valor_estimado": 35000.0,
+     "duracion": "1 años",
+     "prorrogas": "No consta en pliegos",
+     "forma_pago": "No consta en pliegos",
+     "lotes": null,
+     "discrepancias_feed": null,
+     "citas": []
+    },
+    "baremo": {
+     "criterios": [],
+     "formula_precio": "No consta en pliegos",
+     "variables_formula": null,
+     "anormalidad": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "cierre": {
+     "fecha": "2026-12-28",
+     "hora": "13:00",
+     "lugar": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "encaje": null,
+    "notas": "Datos del feed CODICE; pendiente de leer los pliegos."
+   }
+  },
+  {
+   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/21215264",
+   "expediente": "2026-0-90",
+   "organo": "Hospital Universitario 12 de Octubre",
+   "titulo": "Servicio de gestión externa, depósito, custodia, organización, archivo y digitalización de la documentación administrativa del Hospital Universitario 12 de Octubre y sus centros adscritos",
+   "link": "https://contratos-publicos.comunidad.madrid/contrato-publico/servicio-gestion-externa-deposito-custodia-organizacion-archivo-digitalizacion",
+   "cpv": [
+    "72512000"
+   ],
+   "procedimiento": "Abierto simplificado",
+   "tipo_contrato": "Servicios",
+   "fuente": "agregadas",
+   "provincia": null,
+   "importe_sin_iva": 29087.44,
+   "importe_con_iva": null,
+   "valor_estimado": 93079.81,
+   "cierre_fecha": "2027-01-26",
+   "cierre_hora": "18:00:00",
+   "clasificacion": "INCLUIDA",
+   "motivo": "Sin revisar (inclusión por defecto)",
+   "evidencia": "",
+   "criterio_cambia": [
+    "valor_estimado"
+   ],
+   "extraccion": {
+    "expediente": "2026-0-90",
+    "estado_extraccion": "pendiente de extracción",
+    "que_piden": {
+     "resumen": "Servicio de gestión externa, depósito, custodia, organización, archivo y digitalización de la documentación administrativa del Hospital Universitario 12 de Octubre y sus centros adscritos",
+     "citas": []
+    },
+    "cuanto_pagan": {
+     "importe_sin_iva": 29087.44,
+     "importe_con_iva": null,
+     "valor_estimado": 93079.81,
+     "duracion": "12 meses",
+     "prorrogas": "No consta en pliegos",
+     "forma_pago": "No consta en pliegos",
+     "lotes": null,
+     "discrepancias_feed": null,
+     "citas": []
+    },
+    "baremo": {
+     "criterios": [],
+     "formula_precio": "No consta en pliegos",
+     "variables_formula": null,
+     "anormalidad": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "cierre": {
+     "fecha": "2027-01-26",
+     "hora": "18:00",
+     "lugar": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "encaje": null,
+    "notas": "Datos del feed CODICE; pendiente de leer los pliegos."
+   }
+  },
+  {
+   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/21171693",
+   "expediente": "14/2026/PA",
+   "organo": "ARARTEKO Defensoría del Pueblo del País Vasco-Ararteko",
+   "titulo": "Servicio integral de mantenimiento y evolución del sistema de gestión bibliotecaria KOHA del Ararteko, incluida la adaptación de su catálogo público (OPAC) y la sustitución de VUFIND",
+   "link": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso768739/es_doc/index.html",
+   "cpv": [
+    "72267000"
+   ],
+   "procedimiento": "Abierto",
+   "tipo_contrato": "Servicios",
+   "fuente": "agregadas",
+   "provincia": null,
+   "importe_sin_iva": 24793.38,
+   "importe_con_iva": null,
+   "valor_estimado": 24793.38,
+   "cierre_fecha": "2026-12-21",
+   "cierre_hora": "12:00:00",
+   "clasificacion": "INCLUIDA",
+   "motivo": "Sin revisar (inclusión por defecto). Revisar: primer anuncio (DOC_CN) del 2026-12-03: posible actualización, no publicación nueva; plazo del feed (2026-12-21) ya vencido",
+   "evidencia": "",
+   "criterio_cambia": [],
+   "extraccion": {
+    "expediente": "14/2026/PA",
+    "estado_extraccion": "pendiente de extracción",
+    "que_piden": {
+     "resumen": "Servicio integral de mantenimiento y evolución del sistema de gestión bibliotecaria KOHA del Ararteko, incluida la adaptación de su catálogo público (OPAC) y la sustitución de VUFIND",
+     "citas": []
+    },
+    "cuanto_pagan": {
+     "importe_sin_iva": 24793.38,
+     "importe_con_iva": null,
+     "valor_estimado": 24793.38,
+     "duracion": "24 meses",
+     "prorrogas": "No consta en pliegos",
+     "forma_pago": "No consta en pliegos",
+     "lotes": null,
+     "discrepancias_feed": null,
+     "citas": []
+    },
+    "baremo": {
+     "criterios": [],
+     "formula_precio": "No consta en pliegos",
+     "variables_formula": null,
+     "anormalidad": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "cierre": {
+     "fecha": "2026-12-21",
+     "hora": "12:00",
+     "lugar": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "encaje": null,
+    "notas": "Datos del feed CODICE; pendiente de leer los pliegos."
+   }
+  },
+  {
+   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/21055539",
+   "expediente": "84/26",
+   "organo": "Instituto Foral de Bienestar Social-Dirección-Gerencia",
+   "titulo": "Servicio de preparación material y digitalización de documentación para la aplicación ayudas-IFBS.",
+   "link": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso767727/es_doc/index.html",
+   "cpv": [
+    "72312000"
+   ],
+   "procedimiento": "Abierto",
+   "tipo_contrato": "Servicios",
+   "fuente": "agregadas",
+   "provincia": null,
+   "importe_sin_iva": 19800.0,
+   "importe_con_iva": null,
+   "valor_estimado": 102960.0,
+   "cierre_fecha": "2026-12-21",
+   "cierre_hora": "23:59:00",
+   "clasificacion": "INCLUIDA",
+   "motivo": "Sin revisar (inclusión por defecto). Revisar: primer anuncio (DOC_CN) del 2026-12-03: posible actualización, no publicación nueva; plazo del feed (2026-12-21) ya vencido",
+   "evidencia": "",
+   "criterio_cambia": [
+    "valor_estimado"
+   ],
+   "extraccion": {
+    "expediente": "84/26",
+    "estado_extraccion": "pendiente de extracción",
+    "que_piden": {
+     "resumen": "Servicio de preparación material y digitalización de documentación para la aplicación ayudas-IFBS.",
+     "citas": []
+    },
+    "cuanto_pagan": {
+     "importe_sin_iva": 19800.0,
+     "importe_con_iva": null,
+     "valor_estimado": 102960.0,
+     "duracion": "1 años",
+     "prorrogas": "No consta en pliegos",
+     "forma_pago": "No consta en pliegos",
+     "lotes": null,
+     "discrepancias_feed": null,
+     "citas": []
+    },
+    "baremo": {
+     "criterios": [],
+     "formula_precio": "No consta en pliegos",
+     "variables_formula": null,
+     "anormalidad": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "cierre": {
+     "fecha": "2026-12-21",
+     "hora": "23:59",
+     "lugar": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "encaje": null,
+    "notas": "Datos del feed CODICE; pendiente de leer los pliegos."
+   }
+  },
+  {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21211912",
+   "expediente": "SC/11/2026",
+   "organo": "Sindicatura de Comptes de la Comunitat Valenciana",
+   "titulo": "Suministro e implantación de suscripciones de Endpoint Central por tres años",
+   "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=c21drS79cBJq1DdmE7eaXg%3D%3D",
+   "cpv": [
+    "48420000",
+    "72265000",
+    "72263000"
+   ],
+   "procedimiento": "14",
+   "tipo_contrato": "Suministros",
+   "fuente": "placsp",
+   "provincia": "Valencia/València",
+   "importe_sin_iva": 19000.0,
+   "importe_con_iva": 22990.0,
+   "valor_estimado": 19000.0,
+   "cierre_fecha": "2027-01-13",
+   "cierre_hora": "19:00:00",
+   "clasificacion": "INCLUIDA",
+   "motivo": "Sin revisar (inclusión por defecto)",
+   "evidencia": "",
+   "criterio_cambia": [],
+   "extraccion": {
+    "expediente": "SC/11/2026",
+    "estado_extraccion": "pendiente de extracción",
+    "que_piden": {
+     "resumen": "Suministro e implantación de suscripciones de Endpoint Central por tres años",
+     "citas": []
+    },
+    "cuanto_pagan": {
+     "importe_sin_iva": 19000.0,
+     "importe_con_iva": 22990.0,
+     "valor_estimado": 19000.0,
+     "duracion": "3 años",
+     "prorrogas": "No consta en pliegos",
+     "forma_pago": "No consta en pliegos",
+     "lotes": null,
+     "discrepancias_feed": null,
+     "citas": []
+    },
+    "baremo": {
+     "criterios": [
+      {
+       "criterio": "Mejoras técnicas en la oferta",
+       "puntos": 20.0,
+       "como_se_calcula": "Según feed (detalle pendiente de extracción del pliego)",
+       "tipo": "automático",
+       "cita": null
+      },
+      {
+       "criterio": "Precio ofertado",
+       "puntos": 80.0,
+       "como_se_calcula": "Según feed (detalle pendiente de extracción del pliego)",
+       "tipo": "automático",
+       "cita": null
+      }
+     ],
+     "formula_precio": "No consta en pliegos",
+     "variables_formula": null,
+     "anormalidad": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "cierre": {
+     "fecha": "2027-01-13",
+     "hora": "19:00",
+     "lugar": "https://contrataciondelestado.es",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "encaje": null,
+    "notas": "Datos del feed CODICE; pendiente de leer los pliegos."
+   }
+  },
+  {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21193419",
+   "expediente": "11343/2026",
+   "organo": "Alcaldía del Ayuntamiento de Villajoyosa",
+   "titulo": "Suministro, mantenimiento y soporte de la gestión de citas previas y trunos de espera para el Ayuntamiento de Villajoyosa",
+   "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=PkGhNUFiSyrVGIpKDxgsAQ%3D%3D",
+   "cpv": [
+    "72268000",
+    "72267000",
+    "72250000",
+    "30230000",
+    "50312000"
+   ],
+   "procedimiento": "Abierto simplificado",
+   "tipo_contrato": "Servicios",
+   "fuente": "placsp",
+   "provincia": null,
+   "importe_sin_iva": 18000.0,
+   "importe_con_iva": 21780.0,
+   "valor_estimado": 31500.0,
+   "cierre_fecha": "2027-01-07",
+   "cierre_hora": "23:59:00",
+   "clasificacion": "INCLUIDA",
+   "motivo": "Sin revisar (inclusión por defecto). Revisar: primer anuncio (DOC_CN) del 2026-12-23: posible actualización, no publicación nueva",
+   "evidencia": "",
+   "criterio_cambia": [],
+   "extraccion": {
+    "expediente": "11343/2026",
+    "estado_extraccion": "pendiente de extracción",
+    "que_piden": {
+     "resumen": "Suministro, mantenimiento y soporte de la gestión de citas previas y trunos de espera para el Ayuntamiento de Villajoyosa",
+     "citas": []
+    },
+    "cuanto_pagan": {
+     "importe_sin_iva": 18000.0,
+     "importe_con_iva": 21780.0,
+     "valor_estimado": 31500.0,
+     "duracion": "48 meses",
+     "prorrogas": "No consta en pliegos",
+     "forma_pago": "No consta en pliegos",
+     "lotes": null,
+     "discrepancias_feed": null,
+     "citas": []
+    },
+    "baremo": {
+     "criterios": [
+      {
+       "criterio": "Precio",
+       "puntos": 100.0,
+       "como_se_calcula": "Según feed (detalle pendiente de extracción del pliego)",
+       "tipo": "automático",
+       "cita": null
+      }
+     ],
+     "formula_precio": "No consta en pliegos",
+     "variables_formula": null,
+     "anormalidad": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "cierre": {
+     "fecha": "2027-01-07",
+     "hora": "23:59",
+     "lugar": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "encaje": null,
+    "notas": "Datos del feed CODICE; pendiente de leer los pliegos."
+   }
+  },
+  {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21211796",
+   "expediente": "SC/17/2026",
+   "organo": "Sindicatura de Comptes de la Comunitat Valenciana",
+   "titulo": "Servicios de soporte y mantenimiento de dos cabinas de almacenamiento Lenovo Thinksystem",
+   "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=s5avQK%2BIDBnpxJFXpLZ%2B2A%3D%3D",
+   "cpv": [
+    "72610000"
+   ],
+   "procedimiento": "14",
+   "tipo_contrato": "Servicios",
+   "fuente": "placsp",
+   "provincia": "Valencia/València",
+   "importe_sin_iva": 17801.01,
+   "importe_con_iva": 21539.22,
+   "valor_estimado": 17801.01,
+   "cierre_fecha": "2027-01-13",
+   "cierre_hora": "19:00:00",
+   "clasificacion": "INCLUIDA",
+   "motivo": "Sin revisar (inclusión por defecto)",
+   "evidencia": "",
+   "criterio_cambia": [],
+   "extraccion": {
+    "expediente": "SC/17/2026",
+    "estado_extraccion": "pendiente de extracción",
+    "que_piden": {
+     "resumen": "Servicios de soporte y mantenimiento de dos cabinas de almacenamiento Lenovo Thinksystem",
+     "citas": []
+    },
+    "cuanto_pagan": {
+     "importe_sin_iva": 17801.01,
+     "importe_con_iva": 21539.22,
+     "valor_estimado": 17801.01,
+     "duracion": "3 años",
+     "prorrogas": "No consta en pliegos",
+     "forma_pago": "No consta en pliegos",
+     "lotes": null,
+     "discrepancias_feed": null,
+     "citas": []
+    },
+    "baremo": {
+     "criterios": [
+      {
+       "criterio": "Oferta económica",
+       "puntos": 100.0,
+       "como_se_calcula": "Según feed (detalle pendiente de extracción del pliego)",
+       "tipo": "automático",
+       "cita": null
+      }
+     ],
+     "formula_precio": "No consta en pliegos",
+     "variables_formula": null,
+     "anormalidad": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "cierre": {
+     "fecha": "2027-01-13",
+     "hora": "19:00",
+     "lugar": "https://contrataciondelestado.es",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "encaje": null,
+    "notas": "Datos del feed CODICE; pendiente de leer los pliegos."
+   }
+  },
+  {
+   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/21158077",
+   "expediente": "CT010-26-009",
+   "organo": "Verificaciones Industriales de Andalucía, S.A. (VEIASA)",
+   "titulo": "suministro licencias navision",
+   "link": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1042711",
+   "cpv": [
+    "48451000"
+   ],
+   "procedimiento": "Abierto simplificado",
+   "tipo_contrato": "Suministros",
+   "fuente": "agregadas",
+   "provincia": null,
+   "importe_sin_iva": 17500.0,
+   "importe_con_iva": null,
+   "valor_estimado": 17500.0,
+   "cierre_fecha": "2027-01-12",
+   "cierre_hora": "13:00:00",
+   "clasificacion": "INCLUIDA",
+   "motivo": "Sin revisar (inclusión por defecto)",
+   "evidencia": "",
+   "criterio_cambia": [],
+   "extraccion": {
+    "expediente": "CT010-26-009",
+    "estado_extraccion": "pendiente de extracción",
+    "que_piden": {
+     "resumen": "suministro licencias navision",
+     "citas": []
+    },
+    "cuanto_pagan": {
+     "importe_sin_iva": 17500.0,
+     "importe_con_iva": null,
+     "valor_estimado": 17500.0,
+     "duracion": "12 meses",
+     "prorrogas": "No consta en pliegos",
+     "forma_pago": "No consta en pliegos",
+     "lotes": null,
+     "discrepancias_feed": null,
+     "citas": []
+    },
+    "baremo": {
+     "criterios": [],
+     "formula_precio": "No consta en pliegos",
+     "variables_formula": null,
+     "anormalidad": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "cierre": {
+     "fecha": "2027-01-12",
+     "hora": "13:00",
+     "lugar": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "encaje": null,
+    "notas": "Datos del feed CODICE; pendiente de leer los pliegos."
+   }
+  },
+  {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21211834",
+   "expediente": "P/0266/R/26/2",
+   "organo": "Comandancia Guardia Civil de Soria",
+   "titulo": "Prestación de Servicios Médicos en la Cmd. de la G. Civil de Soria para desarrollo de las competencias de la Sanidad de la G. Civil, a fin de mejorar la situación sanitaria de sus centros y dependencias, así como cubrir las funciones establecidas en el artículo 103.2 apartados b), c) y d) y en el artículo 103.4 de la Ley 29/2014, de 28 de noviembre, de Régimen del Personal de la G. Civil.",
+   "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=HGw9Chu82pl70UvEyYJSGw%3D%3D",
+   "cpv": [
+    "85120000"
+   ],
+   "procedimiento": "14",
+   "tipo_contrato": "Servicios",
+   "fuente": "placsp",
+   "provincia": "Soria",
+   "importe_sin_iva": 17395.0,
+   "importe_con_iva": 17395.0,
+   "valor_estimado": 34790.0,
+   "cierre_fecha": "2027-01-14",
+   "cierre_hora": "10:00:00",
+   "clasificacion": "INCLUIDA",
+   "motivo": "Sin revisar (inclusión por defecto)",
+   "evidencia": "",
+   "criterio_cambia": [],
+   "extraccion": {
+    "expediente": "P/0266/R/26/2",
+    "estado_extraccion": "pendiente de extracción",
+    "que_piden": {
+     "resumen": "Prestación de Servicios Médicos en la Cmd. de la G. Civil de Soria para desarrollo de las competencias de la Sanidad de la G. Civil, a fin de mejorar la situación sanitaria de sus centros y dependencias, así como cubrir las funciones establecidas en el artículo 103.2 apartados b), c) y d) y en el artículo 103.4 de la Ley 29/2014, de 28 de noviembre, de Régimen del Personal de la G. Civil.",
+     "citas": []
+    },
+    "cuanto_pagan": {
+     "importe_sin_iva": 17395.0,
+     "importe_con_iva": 17395.0,
+     "valor_estimado": 34790.0,
+     "duracion": "6 meses",
+     "prorrogas": "Duración del contrato: 6 meses, prorrogable hasta un máximo de otros 6 meses más. en base punto 10.2 PCAP",
+     "forma_pago": "No consta en pliegos",
+     "lotes": null,
+     "discrepancias_feed": null,
+     "citas": []
+    },
+    "baremo": {
+     "criterios": [
+      {
+       "criterio": "Especialidad Médica",
+       "puntos": 51.0,
+       "como_se_calcula": "Según feed (detalle pendiente de extracción del pliego)",
+       "tipo": "automático",
+       "cita": null
+      },
+      {
+       "criterio": "Precio",
+       "puntos": 49.0,
+       "como_se_calcula": "Según feed (detalle pendiente de extracción del pliego)",
+       "tipo": "automático",
+       "cita": null
+      }
+     ],
+     "formula_precio": "No consta en pliegos",
+     "variables_formula": null,
+     "anormalidad": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "cierre": {
+     "fecha": "2027-01-14",
+     "hora": "10:00",
+     "lugar": "https://contrataciondelestado.es",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "encaje": null,
+    "notas": "Datos del feed CODICE; pendiente de leer los pliegos."
+   }
+  },
+  {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21211636",
+   "expediente": "P/0248/Y/26/2",
+   "organo": "Comandancia Guardia Civil de Lleida",
+   "titulo": "Prestación de servicios médicos para el desarrollo de las competencias de la Sanidad de la Guardia Civil en la Comandancia de Lleida.",
+   "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=SSGHlf6O5By2gkLQ8TeYKA%3D%3D",
+   "cpv": [
+    "85120000",
+    "85121200",
+    "85121000",
+    "85121100"
+   ],
+   "procedimiento": "14",
+   "tipo_contrato": "Servicios",
+   "fuente": "placsp",
+   "provincia": "Lleida",
+   "importe_sin_iva": 17395.0,
+   "importe_con_iva": 17395.0,
+   "valor_estimado": 34790.0,
+   "cierre_fecha": "2027-01-13",
+   "cierre_hora": "23:59:00",
+   "clasificacion": "INCLUIDA",
+   "motivo": "Sin revisar (inclusión por defecto)",
+   "evidencia": "",
+   "criterio_cambia": [],
+   "extraccion": {
+    "expediente": "P/0248/Y/26/2",
+    "estado_extraccion": "pendiente de extracción",
+    "que_piden": {
+     "resumen": "Prestación de servicios médicos para el desarrollo de las competencias de la Sanidad de la Guardia Civil en la Comandancia de Lleida.",
+     "citas": []
+    },
+    "cuanto_pagan": {
+     "importe_sin_iva": 17395.0,
+     "importe_con_iva": 17395.0,
+     "valor_estimado": 34790.0,
+     "duracion": "6 meses",
+     "prorrogas": "Se prevé una única prórroga de hasta seis meses adicionales, siendo la duración máxima total del contrato de doce meses, incluida la prórroga.",
+     "forma_pago": "No consta en pliegos",
+     "lotes": null,
+     "discrepancias_feed": null,
+     "citas": []
+    },
+    "baremo": {
+     "criterios": [
+      {
+       "criterio": "El precio del contrato (aspecto cuantitativo)",
+       "puntos": 49.0,
+       "como_se_calcula": "Según feed (detalle pendiente de extracción del pliego)",
+       "tipo": "automático",
+       "cita": null
+      },
+      {
+       "criterio": "Especialidad médica de la oferta de facultativos",
+       "puntos": 51.0,
+       "como_se_calcula": "Según feed (detalle pendiente de extracción del pliego)",
+       "tipo": "automático",
+       "cita": null
+      }
+     ],
+     "formula_precio": "No consta en pliegos",
+     "variables_formula": null,
+     "anormalidad": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "cierre": {
+     "fecha": "2027-01-13",
+     "hora": "23:59",
+     "lugar": "https://contrataciondelestado.es",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "encaje": null,
+    "notas": "Datos del feed CODICE; pendiente de leer los pliegos."
+   }
+  },
+  {
+   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/21215329",
+   "expediente": "914967/26",
+   "organo": "Àrea Metropolitana de Barcelona",
+   "titulo": "Contracte administratiu de serveis per al desenvolupament de la formació en mobilitat ciclista per a professionals de l’educació viària de l’Àrea Metropolitana de Barcelona, 2ª edició.",
+   "link": "https://contractaciopublica.cat/ca/detall-publicacio/3cb34d9e-fe6b-4874-be9e-440a937e791a/300982290",
+   "cpv": [
+    "79632000"
+   ],
+   "procedimiento": "Otros",
+   "tipo_contrato": "Servicios",
+   "fuente": "agregadas",
+   "provincia": null,
+   "importe_sin_iva": 16500.0,
+   "importe_con_iva": null,
+   "valor_estimado": 16500.0,
+   "cierre_fecha": "2027-01-13",
+   "cierre_hora": "14:00:00",
+   "clasificacion": "INCLUIDA",
+   "motivo": "Sin revisar (inclusión por defecto)",
+   "evidencia": "",
+   "criterio_cambia": [],
+   "extraccion": {
+    "expediente": "914967/26",
+    "estado_extraccion": "pendiente de extracción",
+    "que_piden": {
+     "resumen": "Contracte administratiu de serveis per al desenvolupament de la formació en mobilitat ciclista per a professionals de l’educació viària de l’Àrea Metropolitana de Barcelona, 2ª edició.",
+     "citas": []
+    },
+    "cuanto_pagan": {
+     "importe_sin_iva": 16500.0,
+     "importe_con_iva": null,
+     "valor_estimado": 16500.0,
+     "duracion": "1 años",
+     "prorrogas": "No consta en pliegos",
+     "forma_pago": "No consta en pliegos",
+     "lotes": null,
+     "discrepancias_feed": null,
+     "citas": []
+    },
+    "baremo": {
+     "criterios": [],
+     "formula_precio": "No consta en pliegos",
+     "variables_formula": null,
+     "anormalidad": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "cierre": {
+     "fecha": "2027-01-13",
+     "hora": "14:00",
+     "lugar": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "encaje": null,
+    "notas": "Datos del feed CODICE; pendiente de leer los pliegos."
+   }
+  },
+  {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21179334",
+   "expediente": "4521/2026",
+   "organo": "Alcaldía del Ayuntamiento de Alcaudete",
+   "titulo": "Gestión de la plataforma municipal de impartición de cursos on line.",
+   "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=%2BUdJ0LgDLtWKeVWTb9Scog%3D%3D",
+   "cpv": [
+    "72000000"
+   ],
+   "procedimiento": "Abierto simplificado",
+   "tipo_contrato": "Servicios",
+   "fuente": "placsp",
+   "provincia": "Jaén",
+   "importe_sin_iva": 14000.0,
+   "importe_con_iva": 14000.0,
+   "valor_estimado": 14000.0,
+   "cierre_fecha": "2027-01-14",
+   "cierre_hora": "14:00:00",
+   "clasificacion": "INCLUIDA",
+   "motivo": "Sin revisar (inclusión por defecto). Revisar: primer anuncio (DOC_CN) del 2026-12-15: posible actualización, no publicación nueva",
+   "evidencia": "",
+   "criterio_cambia": [],
+   "extraccion": {
+    "expediente": "4521/2026",
+    "estado_extraccion": "pendiente de extracción",
+    "que_piden": {
+     "resumen": "Gestión de la plataforma municipal de impartición de cursos on line.",
+     "citas": []
+    },
+    "cuanto_pagan": {
+     "importe_sin_iva": 14000.0,
+     "importe_con_iva": 14000.0,
+     "valor_estimado": 14000.0,
+     "duracion": "4 años",
+     "prorrogas": "No consta en pliegos",
+     "forma_pago": "No consta en pliegos",
+     "lotes": null,
+     "discrepancias_feed": null,
+     "citas": []
+    },
+    "baremo": {
+     "criterios": [
+      {
+       "criterio": "Número de cursos ofertados.",
+       "puntos": 20.0,
+       "como_se_calcula": "Según feed (detalle pendiente de extracción del pliego)",
+       "tipo": "automático",
+       "cita": null
+      },
+      {
+       "criterio": "Número de cursos desarrollados y en propiedad por la empresa licitadora.",
+       "puntos": 20.0,
+       "como_se_calcula": "Según feed (detalle pendiente de extracción del pliego)",
+       "tipo": "automático",
+       "cita": null
+      },
+      {
+       "criterio": "Personalización de la Escuela Virtual con la identidad corporativa del Ayuntamiento de Alcaudete.",
+       "puntos": 5.0,
+       "como_se_calcula": "Según feed (detalle pendiente de extracción del pliego)",
+       "tipo": "automático",
+       "cita": null
+      },
+      {
+       "criterio": "MEJOR OFERTA ECONÓMICA",
+       "puntos": 30.0,
+       "como_se_calcula": "Según feed (detalle pendiente de extracción del pliego)",
+       "tipo": "automático",
+       "cita": null
+      },
+      {
+       "criterio": "Disponibilidad de sistemas para garantizar la seguridad, confidencialidad e integridad de los datos que se manejen, especialmente los de carácter personal.",
+       "puntos": 5.0,
+       "como_se_calcula": "Según feed (detalle pendiente de extracción del pliego)",
+       "tipo": "automático",
+       "cita": null
+      },
+      {
+       "criterio": "Que los cursos sean multimedia interactivos que incorporen Manual en pdf, Guía Didáctica, Ayuda contextual, Ejercicios y casos prácticos y Evaluación orientados al autoaprendizaje.",
+       "puntos": 20.0,
+       "como_se_calcula": "Según feed (detalle pendiente de extracción del pliego)",
+       "tipo": "automático",
+       "cita": null
+      }
+     ],
+     "formula_precio": "No consta en pliegos",
+     "variables_formula": null,
+     "anormalidad": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "cierre": {
+     "fecha": "2027-01-14",
+     "hora": "14:00",
+     "lugar": "https://contrataciondelestado.es",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "encaje": null,
+    "notas": "Datos del feed CODICE; pendiente de leer los pliegos."
+   }
+  },
+  {
+   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/21215287",
+   "expediente": "PL-2026.005",
+   "organo": "Fundació Institució dels Centres de Recerca de Catalunya (Fundació I-CERCA)",
+   "titulo": "L’objecte del contracte és la contractació dels serveis d’auditoria financera dels Comptes Anuals i Liquidació Pressupostària dels exercicis tancats a 31 de desembre de 2026, 2027 i 2028, d’acord amb els principis i normes que li son d’aplicació a la Fundació Institució CERCA.",
+   "link": "https://contractaciopublica.cat/ca/detall-publicacio/3c476216-e82a-43ea-898e-b2131f655a83/300983094",
+   "cpv": [
+    "79212000"
+   ],
+   "procedimiento": "Abierto simplificado",
+   "tipo_contrato": "Servicios",
+   "fuente": "agregadas",
+   "provincia": null,
+   "importe_sin_iva": 13545.0,
+   "importe_con_iva": null,
+   "valor_estimado": 16389.45,
+   "cierre_fecha": "2027-01-12",
+   "cierre_hora": "23:59:59",
+   "clasificacion": "INCLUIDA",
+   "motivo": "Sin revisar (inclusión por defecto)",
+   "evidencia": "",
+   "criterio_cambia": [],
+   "extraccion": {
+    "expediente": "PL-2026.005",
+    "estado_extraccion": "pendiente de extracción",
+    "que_piden": {
+     "resumen": "L’objecte del contracte és la contractació dels serveis d’auditoria financera dels Comptes Anuals i Liquidació Pressupostària dels exercicis tancats a 31 de desembre de 2026, 2027 i 2028, d’acord amb els principis i normes que li son d’aplicació a la Fundació Institució CERCA.",
+     "citas": []
+    },
+    "cuanto_pagan": {
+     "importe_sin_iva": 13545.0,
+     "importe_con_iva": null,
+     "valor_estimado": 16389.45,
+     "duracion": "3 años",
+     "prorrogas": "No consta en pliegos",
+     "forma_pago": "No consta en pliegos",
+     "lotes": null,
+     "discrepancias_feed": null,
+     "citas": []
+    },
+    "baremo": {
+     "criterios": [],
+     "formula_precio": "No consta en pliegos",
+     "variables_formula": null,
+     "anormalidad": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "cierre": {
+     "fecha": "2027-01-12",
+     "hora": "23:59",
+     "lugar": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "encaje": null,
+    "notas": "Datos del feed CODICE; pendiente de leer los pliegos."
+   }
+  },
+  {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21211784",
+   "expediente": "CMAYOR/2026/ARTES/2",
+   "organo": "Vicepresidencia 2ª de la Junta Rectora del Consorcio de Gestión del Centro de Artesanía de la Comunitat Valenciana",
+   "titulo": "Servicio de mantenimiento, soporte técnico-operativo y asistencia continuada para el cumplimiento en materia de protección de datos y Esquema Nacional de Seguridad del Consorcio de Gestión del Centro de Artesanía de la Comunitat Valenciana (26/2).",
+   "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=ojn3bksb%2FgrCfVQHDepjGQ%3D%3D",
+   "cpv": [
+    "72310000",
+    "72322000"
+   ],
+   "procedimiento": "14",
+   "tipo_contrato": "Servicios",
+   "fuente": "placsp",
+   "provincia": "Valencia/València",
+   "importe_sin_iva": 13500.0,
+   "importe_con_iva": 16335.0,
+   "valor_estimado": 22500.0,
+   "cierre_fecha": "2027-01-14",
+   "cierre_hora": "23:59:00",
+   "clasificacion": "INCLUIDA",
+   "motivo": "Sin revisar (inclusión por defecto)",
+   "evidencia": "",
+   "criterio_cambia": [],
+   "extraccion": {
+    "expediente": "CMAYOR/2026/ARTES/2",
+    "estado_extraccion": "pendiente de extracción",
+    "que_piden": {
+     "resumen": "Servicio de mantenimiento, soporte técnico-operativo y asistencia continuada para el cumplimiento en materia de protección de datos y Esquema Nacional de Seguridad del Consorcio de Gestión del Centro de Artesanía de la Comunitat Valenciana (26/2).",
+     "citas": []
+    },
+    "cuanto_pagan": {
+     "importe_sin_iva": 13500.0,
+     "importe_con_iva": 16335.0,
+     "valor_estimado": 22500.0,
+     "duracion": "36 meses",
+     "prorrogas": "Posibilidad de prorrogar el contrato por dos periodos de UN AÑO cada uno, hasta un máximo de DOS AÑOS.",
+     "forma_pago": "No consta en pliegos",
+     "lotes": null,
+     "discrepancias_feed": null,
+     "citas": []
+    },
+    "baremo": {
+     "criterios": [
+      {
+       "criterio": "Experiencia adicional del responsable técnico principal en protección de datos.",
+       "puntos": 25.0,
+       "como_se_calcula": "Según feed (detalle pendiente de extracción del pliego)",
+       "tipo": "automático",
+       "cita": null
+      },
+      {
+       "criterio": "Experiencia adicional del responsable técnico principal en Esquema Nacional de Seguridad.",
+       "puntos": 25.0,
+       "como_se_calcula": "Según feed (detalle pendiente de extracción del pliego)",
+       "tipo": "automático",
+       "cita": null
+      },
+      {
+       "criterio": "Gestor documental en línea",
+       "puntos": 5.0,
+       "como_se_calcula": "Según feed (detalle pendiente de extracción del pliego)",
+       "tipo": "automático",
+       "cita": null
+      },
+      {
+       "criterio": "Tiempo máximo de respuesta a consultas ordinarias",
+       "puntos": 5.0,
+       "como_se_calcula": "Según feed (detalle pendiente de extracción del pliego)",
+       "tipo": "automático",
+       "cita": null
+      },
+      {
+       "criterio": "Oferta económica",
+       "puntos": 40.0,
+       "como_se_calcula": "Según feed (detalle pendiente de extracción del pliego)",
+       "tipo": "automático",
+       "cita": null
+      }
+     ],
+     "formula_precio": "No consta en pliegos",
+     "variables_formula": null,
+     "anormalidad": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "cierre": {
+     "fecha": "2027-01-14",
+     "hora": "23:59",
+     "lugar": "https://contrataciondelestado.es",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "encaje": null,
+    "notas": "Datos del feed CODICE; pendiente de leer los pliegos."
+   }
+  },
+  {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21212047",
+   "expediente": "2026000150/SERV/HAC",
+   "organo": "Concejalía Delegada de Modernización Administrativa y Digitalización del Ayuntamiento de Burgos",
+   "titulo": "Servicio de mantenimiento de la aplicación de control de presencia Evalos 8 (Primion-Digitek)",
+   "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=vzimjID8yKpVkTabT%2FRM8A%3D%3D",
+   "cpv": [
+    "72200000",
+    "72267000"
+   ],
+   "procedimiento": "Abierto simplificado",
+   "tipo_contrato": "Servicios",
+   "fuente": "placsp",
+   "provincia": "Burgos",
+   "importe_sin_iva": 13275.0,
+   "importe_con_iva": 16062.75,
+   "valor_estimado": 22125.0,
+   "cierre_fecha": "2027-01-14",
+   "cierre_hora": "23:59:00",
+   "clasificacion": "INCLUIDA",
+   "motivo": "Sin revisar (inclusión por defecto)",
+   "evidencia": "",
+   "criterio_cambia": [],
+   "extraccion": {
+    "expediente": "2026000150/SERV/HAC",
+    "estado_extraccion": "pendiente de extracción",
+    "que_piden": {
+     "resumen": "Servicio de mantenimiento de la aplicación de control de presencia Evalos 8 (Primion-Digitek)",
+     "citas": []
+    },
+    "cuanto_pagan": {
+     "importe_sin_iva": 13275.0,
+     "importe_con_iva": 16062.75,
+     "valor_estimado": 22125.0,
+     "duracion": "3 años",
+     "prorrogas": "Posibilidad de prórroga anual hasta un máximo de dos años más",
+     "forma_pago": "No consta en pliegos",
+     "lotes": null,
+     "discrepancias_feed": null,
+     "citas": []
+    },
+    "baremo": {
+     "criterios": [
+      {
+       "criterio": "Oferta económica",
+       "puntos": 100.0,
+       "como_se_calcula": "Según feed (detalle pendiente de extracción del pliego)",
+       "tipo": "automático",
+       "cita": null
+      }
+     ],
+     "formula_precio": "No consta en pliegos",
+     "variables_formula": null,
+     "anormalidad": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "cierre": {
+     "fecha": "2027-01-14",
+     "hora": "23:59",
+     "lugar": "https://contrataciondelestado.es",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "encaje": null,
+    "notas": "Datos del feed CODICE; pendiente de leer los pliegos."
+   }
+  },
+  {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21211743",
+   "expediente": "5730/2026",
+   "organo": "Organismo Autónomo Gerencia Municipal de Urbanismo del Ayuntamiento de San Cristóbal de la Laguna",
+   "titulo": "El objeto del presente contrato consiste en la prestación integral de control de acceso, permanencia y salida del personal que incluya una solución técnica que permita gestionar los procedimientos en materia de personal relacionados con vacaciones, permisos, licencias, jornada y horarios de trabajo, a la vez que genere documentos, cuando sea preciso emitirlos.",
+   "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=y%2FWflERYB%2BckJPJS%2BPS9vg%3D%3D",
+   "cpv": [
+    "72212450",
+    "35125200"
+   ],
+   "procedimiento": "14",
+   "tipo_contrato": "Servicios",
+   "fuente": "placsp",
+   "provincia": "Tenerife",
+   "importe_sin_iva": 11720.67,
+   "importe_con_iva": 12541.11,
+   "valor_estimado": 15627.56,
+   "cierre_fecha": "2027-01-13",
+   "cierre_hora": "14:25:00",
+   "clasificacion": "INCLUIDA",
+   "motivo": "Sin revisar (inclusión por defecto)",
+   "evidencia": "",
+   "criterio_cambia": [],
+   "extraccion": {
+    "expediente": "5730/2026",
+    "estado_extraccion": "pendiente de extracción",
+    "que_piden": {
+     "resumen": "El objeto del presente contrato consiste en la prestación integral de control de acceso, permanencia y salida del personal que incluya una solución técnica que permita gestionar los procedimientos en materia de personal relacionados con vacaciones, permisos, licencias, jornada y horarios de trabajo, a la vez que genere documentos, cuando sea preciso emitirlos.",
+     "citas": []
+    },
+    "cuanto_pagan": {
+     "importe_sin_iva": 11720.67,
+     "importe_con_iva": 12541.11,
+     "valor_estimado": 15627.56,
+     "duracion": "3 años",
+     "prorrogas": "1 año más de prórroga",
+     "forma_pago": "No consta en pliegos",
+     "lotes": null,
+     "discrepancias_feed": null,
+     "citas": []
+    },
+    "baremo": {
+     "criterios": [
+      {
+       "criterio": "MEJORAS EN EL PRECIO",
+       "puntos": 60.0,
+       "como_se_calcula": "Según feed (detalle pendiente de extracción del pliego)",
+       "tipo": "automático",
+       "cita": null
+      },
+      {
+       "criterio": "Reducción del tiempo de resolución de incidencias",
+       "puntos": 20.0,
+       "como_se_calcula": "Según feed (detalle pendiente de extracción del pliego)",
+       "tipo": "automático",
+       "cita": null
+      },
+      {
+       "criterio": "Reducción del tiempo de actualización de fichajes",
+       "puntos": 20.0,
+       "como_se_calcula": "Según feed (detalle pendiente de extracción del pliego)",
+       "tipo": "automático",
+       "cita": null
+      }
+     ],
+     "formula_precio": "No consta en pliegos",
+     "variables_formula": null,
+     "anormalidad": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "cierre": {
+     "fecha": "2027-01-13",
+     "hora": "14:25",
+     "lugar": "https://contrataciondelestado.es",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "encaje": null,
+    "notas": "Datos del feed CODICE; pendiente de leer los pliegos."
+   }
+  },
+  {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21212031",
+   "expediente": "2273/2026.- SERVICIO  INFORMÁTICA.",
+   "organo": "Ayuntamiento de Loriguilla",
+   "titulo": "Servicio de asistencia técnica informática al Ayuntamiento de Loriguilla y centros dependientes.",
+   "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=ifGL3YxyfJIadbH3CysQuQ%3D%3D",
+   "cpv": [
+    "50312000",
+    "30210000",
+    "72267000",
+    "72500000"
+   ],
+   "procedimiento": "Abierto simplificado",
+   "tipo_contrato": "Servicios",
+   "fuente": "placsp",
+   "provincia": "Valencia/València",
+   "importe_sin_iva": 10535.52,
+   "importe_con_iva": 12747.98,
+   "valor_estimado": 50991.92,
+   "cierre_fecha": "2027-01-12",
+   "cierre_hora": "19:00:00",
+   "clasificacion": "INCLUIDA",
+   "motivo": "Sin revisar (inclusión por defecto)",
+   "evidencia": "",
+   "criterio_cambia": [],
+   "extraccion": {
+    "expediente": "2273/2026.- SERVICIO  INFORMÁTICA.",
+    "estado_extraccion": "pendiente de extracción",
+    "que_piden": {
+     "resumen": "Servicio de asistencia técnica informática al Ayuntamiento de Loriguilla y centros dependientes.",
+     "citas": []
+    },
+    "cuanto_pagan": {
+     "importe_sin_iva": 10535.52,
+     "importe_con_iva": 12747.98,
+     "valor_estimado": 50991.92,
+     "duracion": "1 años",
+     "prorrogas": "No consta en pliegos",
+     "forma_pago": "No consta en pliegos",
+     "lotes": null,
+     "discrepancias_feed": null,
+     "citas": []
+    },
+    "baremo": {
+     "criterios": [
+      {
+       "criterio": "Mejora importe anual de suministros no inventariables",
+       "puntos": 10.0,
+       "como_se_calcula": "Según feed (detalle pendiente de extracción del pliego)",
+       "tipo": "automático",
+       "cita": null
+      },
+      {
+       "criterio": "Mejora de la asistencia presencial y telemática a los usuarios del servicio",
+       "puntos": 28.0,
+       "como_se_calcula": "Según feed (detalle pendiente de extracción del pliego)",
+       "tipo": "automático",
+       "cita": null
+      },
+      {
+       "criterio": "Medios adscritos al contrato",
+       "puntos": 45.0,
+       "como_se_calcula": "Según feed (detalle pendiente de extracción del pliego)",
+       "tipo": "automático",
+       "cita": null
+      },
+      {
+       "criterio": "Precio",
+       "puntos": 17.0,
+       "como_se_calcula": "Según feed (detalle pendiente de extracción del pliego)",
+       "tipo": "automático",
+       "cita": null
+      }
+     ],
+     "formula_precio": "No consta en pliegos",
+     "variables_formula": null,
+     "anormalidad": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "cierre": {
+     "fecha": "2027-01-12",
+     "hora": "19:00",
+     "lugar": "https://contrataciondelestado.es",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "encaje": null,
+    "notas": "Datos del feed CODICE; pendiente de leer los pliegos."
+   }
+  },
+  {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21211778",
+   "expediente": "AYAL-2026000226",
+   "organo": "Comisión Ejecutiva de la Gerencia Municipal de Urbanismo del Ayuntamiento de Almería",
+   "titulo": "Contrato de suministro de material de oficina, material papel y material fungible de informática para la Gerencia Municipal de Urbanismo de Almería. 3 Lotes.",
+   "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=TKSCkiFmmzKIzo3LHNPGcQ%3D%3D",
+   "cpv": [
+    "30192000",
+    "30192113",
+    "30197630",
+    "30197643",
+    "30197000",
+    "30125110"
+   ],
+   "procedimiento": "Abierto simplificado",
+   "tipo_contrato": "Suministros",
+   "fuente": "placsp",
+   "provincia": "Almería",
+   "importe_sin_iva": 8991.37,
+   "importe_con_iva": 10879.57,
+   "valor_estimado": 28380.03,
+   "cierre_fecha": "2027-01-05",
+   "cierre_hora": "23:59:00",
+   "clasificacion": "INCLUIDA",
+   "motivo": "Sin revisar (inclusión por defecto)",
+   "evidencia": "",
+   "criterio_cambia": [],
+   "extraccion": {
+    "expediente": "AYAL-2026000226",
+    "estado_extraccion": "pendiente de extracción",
+    "que_piden": {
+     "resumen": "Contrato de suministro de material de oficina, material papel y material fungible de informática para la Gerencia Municipal de Urbanismo de Almería. 3 Lotes.",
+     "citas": []
+    },
+    "cuanto_pagan": {
+     "importe_sin_iva": 8991.37,
+     "importe_con_iva": 10879.57,
+     "valor_estimado": 28380.03,
+     "duracion": "1 años",
+     "prorrogas": "No consta en pliegos",
+     "forma_pago": "No consta en pliegos",
+     "lotes": null,
+     "discrepancias_feed": null,
+     "citas": []
+    },
+    "baremo": {
+     "criterios": [
+      {
+       "criterio": "Criterios evaluables mediante fórmulas: mejora en los plazos de entrega",
+       "puntos": 20.0,
+       "como_se_calcula": "Según feed (detalle pendiente de extracción del pliego)",
+       "tipo": "automático",
+       "cita": null
+      },
+      {
+       "criterio": "Criterios evaluables mediante fórmulas: oferta económica",
+       "puntos": 80.0,
+       "como_se_calcula": "Según feed (detalle pendiente de extracción del pliego)",
+       "tipo": "automático",
+       "cita": null
+      }
+     ],
+     "formula_precio": "No consta en pliegos",
+     "variables_formula": null,
+     "anormalidad": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "cierre": {
+     "fecha": "2027-01-05",
+     "hora": "23:59",
+     "lugar": "https://contrataciondelestado.es",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "encaje": null,
+    "notas": "Datos del feed CODICE; pendiente de leer los pliegos."
+   }
+  },
+  {
+   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/21186881",
+   "expediente": "8603_PL26_0020",
+   "organo": "Transporte Sanitario de Navarra Bidean, S.L.",
+   "titulo": "Servicio de desarrollo del sistema de información",
+   "link": "https://hacienda.navarra.es/sicpportal/mtoAnunciosModalidad.aspx?cod=261209150709DE0FCE0F",
+   "cpv": [
+    "72600000"
+   ],
+   "procedimiento": "Abierto",
+   "tipo_contrato": "Servicios",
+   "fuente": "agregadas",
+   "provincia": null,
+   "importe_sin_iva": 7197.82,
+   "importe_con_iva": null,
+   "valor_estimado": 8637.38,
+   "cierre_fecha": null,
+   "cierre_hora": null,
+   "clasificacion": "INCLUIDA",
+   "motivo": "Sin revisar (inclusión por defecto). Revisar: primer anuncio (DOC_CN) del 2026-12-10: posible actualización, no publicación nueva",
+   "evidencia": "",
+   "criterio_cambia": [],
+   "extraccion": {
+    "expediente": "8603_PL26_0020",
+    "estado_extraccion": "pendiente de extracción",
+    "que_piden": {
+     "resumen": "Servicio de desarrollo del sistema de información",
+     "citas": []
+    },
+    "cuanto_pagan": {
+     "importe_sin_iva": 7197.82,
+     "importe_con_iva": null,
+     "valor_estimado": 8637.38,
+     "duracion": "2 meses",
+     "prorrogas": "No consta en pliegos",
+     "forma_pago": "No consta en pliegos",
+     "lotes": null,
+     "discrepancias_feed": null,
+     "citas": []
+    },
+    "baremo": {
+     "criterios": [],
+     "formula_precio": "No consta en pliegos",
+     "variables_formula": null,
+     "anormalidad": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "cierre": {
+     "fecha": null,
+     "hora": null,
+     "lugar": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "encaje": null,
+    "notas": "Datos del feed CODICE; pendiente de leer los pliegos."
+   }
+  },
+  {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21212141",
+   "expediente": "174834T/2026",
+   "organo": "Consejo de Administración de la Empresa Municipal de Aguas de Gijón SA",
+   "titulo": "Renovación, durante doce meses, de la cobertura Bentley SELECT correspondiente a tres (3) licencias preexistentes de Bentley MicroStation de titularidad de EMASA, con actualizaciones, soporte técnico y acceso a los recursos de formación incluidos en el programa",
+   "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=vOZKEQcmq6KOUi78BmzhOQ%3D%3D",
+   "cpv": [
+    "72267100"
+   ],
+   "procedimiento": "14",
+   "tipo_contrato": "Servicios",
+   "fuente": "placsp",
+   "provincia": "Asturias",
+   "importe_sin_iva": 6800.0,
+   "importe_con_iva": 8228.0,
+   "valor_estimado": 6800.0,
+   "cierre_fecha": "2027-01-12",
+   "cierre_hora": "23:59:00",
+   "clasificacion": "INCLUIDA",
+   "motivo": "Sin revisar (inclusión por defecto)",
+   "evidencia": "",
+   "criterio_cambia": [],
+   "extraccion": {
+    "expediente": "174834T/2026",
+    "estado_extraccion": "pendiente de extracción",
+    "que_piden": {
+     "resumen": "Renovación, durante doce meses, de la cobertura Bentley SELECT correspondiente a tres (3) licencias preexistentes de Bentley MicroStation de titularidad de EMASA, con actualizaciones, soporte técnico y acceso a los recursos de formación incluidos en el programa",
+     "citas": []
+    },
+    "cuanto_pagan": {
+     "importe_sin_iva": 6800.0,
+     "importe_con_iva": 8228.0,
+     "valor_estimado": 6800.0,
+     "duracion": "12 meses",
+     "prorrogas": "No consta en pliegos",
+     "forma_pago": "No consta en pliegos",
+     "lotes": null,
+     "discrepancias_feed": null,
+     "citas": []
+    },
+    "baremo": {
+     "criterios": [
+      {
+       "criterio": "Oferta económica",
+       "puntos": 100.0,
+       "como_se_calcula": "Según feed (detalle pendiente de extracción del pliego)",
+       "tipo": "automático",
+       "cita": null
+      }
+     ],
+     "formula_precio": "No consta en pliegos",
+     "variables_formula": null,
+     "anormalidad": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "cierre": {
+     "fecha": "2027-01-12",
+     "hora": "23:59",
+     "lugar": "https://contrataciondelestado.es",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "encaje": null,
+    "notas": "Datos del feed CODICE; pendiente de leer los pliegos."
+   }
+  },
+  {
+   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/21158624",
+   "expediente": "2026IKIS0002",
+   "organo": "Mancomunidad Urola Kosta-Presidencia",
+   "titulo": "Licencia, formación y asistencia técnica para el uso de la herramienta de vigilancia tecnológica e inteligencia competitiva de la Mancomunidad Urola Kosta",
+   "link": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso767594/es_doc/index.html",
+   "cpv": [
+    "48000000"
+   ],
+   "procedimiento": "Abierto simplificado",
+   "tipo_contrato": "Servicios",
+   "fuente": "agregadas",
+   "provincia": null,
+   "importe_sin_iva": 5166.93,
+   "importe_con_iva": null,
+   "valor_estimado": 25834.65,
+   "cierre_fecha": "2027-01-12",
+   "cierre_hora": "18:00:00",
+   "clasificacion": "INCLUIDA",
+   "motivo": "Sin revisar (inclusión por defecto). Revisar: primer anuncio (DOC_CN) del 2026-12-10: posible actualización, no publicación nueva",
+   "evidencia": "",
+   "criterio_cambia": [],
+   "extraccion": {
+    "expediente": "2026IKIS0002",
+    "estado_extraccion": "pendiente de extracción",
+    "que_piden": {
+     "resumen": "Licencia, formación y asistencia técnica para el uso de la herramienta de vigilancia tecnológica e inteligencia competitiva de la Mancomunidad Urola Kosta",
+     "citas": []
+    },
+    "cuanto_pagan": {
+     "importe_sin_iva": 5166.93,
+     "importe_con_iva": null,
+     "valor_estimado": 25834.65,
+     "duracion": "1 años",
+     "prorrogas": "No consta en pliegos",
+     "forma_pago": "No consta en pliegos",
+     "lotes": null,
+     "discrepancias_feed": null,
+     "citas": []
+    },
+    "baremo": {
+     "criterios": [],
+     "formula_precio": "No consta en pliegos",
+     "variables_formula": null,
+     "anormalidad": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "cierre": {
+     "fecha": "2027-01-12",
+     "hora": "18:00",
+     "lugar": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "encaje": null,
+    "notas": "Datos del feed CODICE; pendiente de leer los pliegos."
+   }
+  },
+  {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21211700",
+   "expediente": "MY26/53700/SE/122",
+   "organo": "Rectorado de la Universitat Politècnica de València",
+   "titulo": "Contratación del servicio de mantenimiento, actualización y soporte técnico del software de gestión GSBASE y aplicaciones asociadas del Instituto de Tecnología Química (ITQ)",
+   "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=R0f3ZgieO3CdkQsA7ROvsg%3D%3D",
+   "cpv": [
+    "72267100"
+   ],
+   "procedimiento": "Abierto",
+   "tipo_contrato": "Servicios",
+   "fuente": "placsp",
+   "provincia": "Valencia/València",
+   "importe_sin_iva": 4850.0,
+   "importe_con_iva": 5868.5,
+   "valor_estimado": 24250.0,
+   "cierre_fecha": "2027-01-19",
+   "cierre_hora": "23:59:00",
+   "clasificacion": "INCLUIDA",
+   "motivo": "Sin revisar (inclusión por defecto)",
+   "evidencia": "",
+   "criterio_cambia": [],
+   "extraccion": {
+    "expediente": "MY26/53700/SE/122",
+    "estado_extraccion": "pendiente de extracción",
+    "que_piden": {
+     "resumen": "Contratación del servicio de mantenimiento, actualización y soporte técnico del software de gestión GSBASE y aplicaciones asociadas del Instituto de Tecnología Química (ITQ)",
+     "citas": []
+    },
+    "cuanto_pagan": {
+     "importe_sin_iva": 4850.0,
+     "importe_con_iva": 5868.5,
+     "valor_estimado": 24250.0,
+     "duracion": "1 años",
+     "prorrogas": "Se admite prórroga: Si, de forma obligatoria para el contratista.\r\nDuración máxima del periodo de cada prorroga: 1 año",
+     "forma_pago": "No consta en pliegos",
+     "lotes": null,
+     "discrepancias_feed": null,
+     "citas": []
+    },
+    "baremo": {
+     "criterios": [
+      {
+       "criterio": "Oferta económica",
+       "puntos": 100.0,
+       "como_se_calcula": "Según feed (detalle pendiente de extracción del pliego)",
+       "tipo": "automático",
+       "cita": null
+      }
+     ],
+     "formula_precio": "No consta en pliegos",
+     "variables_formula": null,
+     "anormalidad": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "cierre": {
+     "fecha": "2027-01-19",
+     "hora": "23:59",
+     "lugar": "https://contrataciondelestado.es",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "encaje": null,
+    "notas": "Datos del feed CODICE; pendiente de leer los pliegos."
+   }
+  },
+  {
+   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/21215195",
+   "expediente": "CONSER-0346/2026",
+   "organo": "Ajuntament de Reus",
+   "titulo": "Serveis professionals per a la redacció tècnica i la dinamització participada del Pla Estratègic de Participació de l’Ajuntament de Reus, incloent la sistematització dels resultats de la diagnosi prèvia, el disseny metodològic de la fase participada (presencial i digital), la dinamització de tallers i instruments participatius, el tractament i la síntesi de les aportacions ciutadanes, la redacció del document final amb eixos, objectius, línies d’actuació, accions concretes, responsables i indicadors.",
+   "link": "https://contractaciopublica.cat/ca/detall-publicacio/846ed457-1a80-44e0-880d-43fefcb9bf57/300981812",
+   "cpv": [
+    "72224000",
+    "72315000"
+   ],
+   "procedimiento": "Otros",
+   "tipo_contrato": "Servicios",
+   "fuente": "agregadas",
+   "provincia": null,
+   "importe_sin_iva": 4750.0,
+   "importe_con_iva": null,
+   "valor_estimado": 4750.0,
+   "cierre_fecha": "2027-01-18",
+   "cierre_hora": "23:59:00",
+   "clasificacion": "INCLUIDA",
+   "motivo": "Sin revisar (inclusión por defecto)",
+   "evidencia": "",
+   "criterio_cambia": [],
+   "extraccion": {
+    "expediente": "CONSER-0346/2026",
+    "estado_extraccion": "pendiente de extracción",
+    "que_piden": {
+     "resumen": "Serveis professionals per a la redacció tècnica i la dinamització participada del Pla Estratègic de Participació de l’Ajuntament de Reus, incloent la sistematització dels resultats de la diagnosi prèvia, el disseny metodològic de la fase participada (presencial i digital), la dinamització de tallers i instruments participatius, el tractament i la síntesi de les aportacions ciutadanes, la redacció del document final amb eixos, objectius, línies d’actuació, accions concretes, responsables i indicadors.",
+     "citas": []
+    },
+    "cuanto_pagan": {
+     "importe_sin_iva": 4750.0,
+     "importe_con_iva": null,
+     "valor_estimado": 4750.0,
+     "duracion": "6 meses",
+     "prorrogas": "No consta en pliegos",
+     "forma_pago": "No consta en pliegos",
+     "lotes": null,
+     "discrepancias_feed": null,
+     "citas": []
+    },
+    "baremo": {
+     "criterios": [],
+     "formula_precio": "No consta en pliegos",
+     "variables_formula": null,
+     "anormalidad": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "cierre": {
+     "fecha": "2027-01-18",
+     "hora": "23:59",
+     "lugar": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "encaje": null,
+    "notas": "Datos del feed CODICE; pendiente de leer los pliegos."
+   }
+  }
+ ],
+ "excluidas": [],
+ "sobre_umbral": 30
+}
