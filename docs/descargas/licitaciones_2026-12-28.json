@@ -3,34 +3,34 @@
  "embudo": [
   {
    "paso": "Entradas descargadas (todas las versiones, ambos feeds)",
-   "n": 4170
+   "n": 7400
   },
   {
    "paso": "Licitaciones únicas (deduplicado por id)",
-   "n": 4005
+   "n": 6934
   },
   {
    "paso": "Publicadas ese día (primer DOC_CN en perfil)",
-   "n": 395
+   "n": 399
   },
   {
    "paso": "Casos límite de fecha (DOC_CN repetido o solo PIN) revisados",
-   "n": 179
+   "n": 184
   },
   {
    "paso": "Temática web/software/IA (CPV 72/48 o palabras clave)",
-   "n": 68
+   "n": 71
   },
   {
    "paso": "Con importe sin IVA < 70.000 € (candidatas revisadas)",
-   "n": 38
+   "n": 39
   },
   {
    "paso": "INCLUIDAS tras revisión manual con evidencia",
-   "n": 38
+   "n": 39
   }
  ],
- "resumen": "El 2026-12-28 se publicaron **38 licitaciones** de desarrollo web, software o IA con presupuesto base de licitación inferior a 70.000 € sin IVA, por un total de 1.218.839,53 € sin IVA. Por origen: 25 de perfiles de PLACSP y 13 de plataformas autonómicas agregadas. El primer cierre es el 2026-12-28. De 38 candidatas, **38 están sin revisar** y se incluyen por defecto (ejecución automática: pueden contener falsos positivos), 0 excluidas con evidencia y 30 temáticas quedaron fuera por importe. Extracción pendiente en: 26-803, AYAL-2026000226, CMAYOR/2026/ARTES/2, SC/17/2026, P/0266/R/26/2, 2026/0079, CG-2027/2815/0008, PO26-0109, SC/11/2026, 18180/2026, 2273/2026.- SERVICIO  INFORMÁTICA., 2026000150/SERV/HAC, 2026/000951-PeA, 42469/2026, 174834T/2026, P/0248/Y/26/2, 13055/2026, MY26/53700/SE/122, MY26/ASIC/S/119, 5730/2026, CONSER-0346/2026, 002_26000172, 2026-0-90, CT010-26-009, PL-2026.005, 914967/26, 15-4-9.01-0031/2027, LIC 04-2026-Expte. 26-00016, 4521/2026, SER-26-0390-MIC, 11343/2026, 515/2026, 2026IKIS0002, 202617, 202701006GB, 14/2026/PA, 84/26, 8603_PL26_0020. Encaje con Impulsax: pendiente 38 (26-803, AYAL-2026000226, CMAYOR/2026/ARTES/2, SC/17/2026, P/0266/R/26/2, 2026/0079, CG-2027/2815/0008, PO26-0109, SC/11/2026, 18180/2026, 2273/2026.- SERVICIO  INFORMÁTICA., 2026000150/SERV/HAC, 2026/000951-PeA, 42469/2026, 174834T/2026, P/0248/Y/26/2, 13055/2026, MY26/53700/SE/122, MY26/ASIC/S/119, 5730/2026, CONSER-0346/2026, 002_26000172, 2026-0-90, CT010-26-009, PL-2026.005, 914967/26, 15-4-9.01-0031/2027, LIC 04-2026-Expte. 26-00016, 4521/2026, SER-26-0390-MIC, 11343/2026, 515/2026, 2026IKIS0002, 202617, 202701006GB, 14/2026/PA, 84/26, 8603_PL26_0020).",
+ "resumen": "El 2026-12-28 se publicaron **39 licitaciones** de desarrollo web, software o IA con presupuesto base de licitación inferior a 70.000 € sin IVA, por un total de 1.227.239,53 € sin IVA. Por origen: 26 de perfiles de PLACSP y 13 de plataformas autonómicas agregadas. El primer cierre es el 2026-12-28. De 39 candidatas, **39 están sin revisar** y se incluyen por defecto (ejecución automática: pueden contener falsos positivos), 0 excluidas con evidencia y 32 temáticas quedaron fuera por importe. Extracción pendiente en: 26-803, AYAL-2026000226, CMAYOR/2026/ARTES/2, SC/17/2026, P/0266/R/26/2, 2026/0079, CG-2027/2815/0008, PO26-0109, SC/11/2026, 18180/2026, 2273/2026.- SERVICIO  INFORMÁTICA., 2026000150/SERV/HAC, 2026/000951-PeA, 42469/2026, 174834T/2026, 13055/2026, 2026000084, P/0248/Y/26/2, MY26/53700/SE/122, MY26/ASIC/S/119, 5730/2026, CONSER-0346/2026, 002_26000172, 2026-0-90, CT010-26-009, PL-2026.005, 914967/26, 15-4-9.01-0031/2027, LIC 04-2026-Expte. 26-00016, 4521/2026, SER-26-0390-MIC, 11343/2026, 515/2026, 2026IKIS0002, 202617, 202701006GB, 14/2026/PA, 84/26, 8603_PL26_0020. Encaje con Impulsax: pendiente 39 (26-803, AYAL-2026000226, CMAYOR/2026/ARTES/2, SC/17/2026, P/0266/R/26/2, 2026/0079, CG-2027/2815/0008, PO26-0109, SC/11/2026, 18180/2026, 2273/2026.- SERVICIO  INFORMÁTICA., 2026000150/SERV/HAC, 2026/000951-PeA, 42469/2026, 174834T/2026, 13055/2026, 2026000084, P/0248/Y/26/2, MY26/53700/SE/122, MY26/ASIC/S/119, 5730/2026, CONSER-0346/2026, 002_26000172, 2026-0-90, CT010-26-009, PL-2026.005, 914967/26, 15-4-9.01-0031/2027, LIC 04-2026-Expte. 26-00016, 4521/2026, SER-26-0390-MIC, 11343/2026, 515/2026, 2026IKIS0002, 202617, 202701006GB, 14/2026/PA, 84/26, 8603_PL26_0020).",
  "metodologia": {
   "Fuentes": {
    "Feed PLACSP (perfiles)": "Sindicación 643, licitacionesPerfilesContratanteCompleto3: ZIP mensual (y siguiente, parcial) + feed vivo como respaldo. Cabecera Accept: application/atom+xml y User-Agent de navegador (sin ello el WAF devuelve 'Request Rejected').",
@@ -50,8 +50,8 @@
   },
   "Cobertura": {
    "Contraste con el buscador web": "No se contrastó (no hay listado del buscador web guardado).",
-   "Última actualización vista en el feed placsp": "2026-12-28T20:03:00.665+01:00 (NO cubre el día completo: se reprocesará)",
-   "Última actualización vista en el feed agregadas": "2026-12-29T02:00:02.485+01:00"
+   "Última actualización vista en el feed placsp": "2026-12-29T20:06:01.636+01:00",
+   "Última actualización vista en el feed agregadas": "2026-12-30T02:00:10.317+01:00"
   }
  },
  "cobertura": {},
@@ -2479,6 +2479,80 @@
    }
   },
   {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21223205",
+   "expediente": "2026000084",
+   "organo": "Junta de Gobierno del Ayuntamiento de Dos Hermanas",
+   "titulo": "Servicio de grabación audiovisual de las sesiones plenarias para videoactas.",
+   "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=ajjXZqEYl239pbnDwlaUlg%3D%3D",
+   "cpv": [
+    "72510000"
+   ],
+   "procedimiento": "Abierto simplificado",
+   "tipo_contrato": "Servicios",
+   "fuente": "placsp",
+   "provincia": "Sevilla",
+   "importe_sin_iva": 8400.0,
+   "importe_con_iva": 10164.0,
+   "valor_estimado": 18480.0,
+   "cierre_fecha": "2027-01-12",
+   "cierre_hora": "23:59:00",
+   "clasificacion": "INCLUIDA",
+   "motivo": "Sin revisar (inclusión por defecto)",
+   "evidencia": "",
+   "criterio_cambia": [],
+   "extraccion": {
+    "expediente": "2026000084",
+    "estado_extraccion": "pendiente de extracción",
+    "que_piden": {
+     "resumen": "Servicio de grabación audiovisual de las sesiones plenarias para videoactas.",
+     "citas": []
+    },
+    "cuanto_pagan": {
+     "importe_sin_iva": 8400.0,
+     "importe_con_iva": 10164.0,
+     "valor_estimado": 18480.0,
+     "duracion": "2 años",
+     "prorrogas": "Se establece la posibilidad de realizar dos prórrogas de un año cada una, por lo que la duración máxima del contrato será de cuatro años.",
+     "forma_pago": "No consta en pliegos",
+     "lotes": null,
+     "discrepancias_feed": null,
+     "citas": []
+    },
+    "baremo": {
+     "criterios": [
+      {
+       "criterio": "Proposición económica",
+       "puntos": 80.0,
+       "como_se_calcula": "Según feed (detalle pendiente de extracción del pliego)",
+       "tipo": "automático",
+       "cita": null
+      },
+      {
+       "criterio": "Mejoras automáticas",
+       "puntos": 20.0,
+       "como_se_calcula": "Según feed (detalle pendiente de extracción del pliego)",
+       "tipo": "automático",
+       "cita": null
+      }
+     ],
+     "formula_precio": "No consta en pliegos",
+     "variables_formula": null,
+     "anormalidad": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "cierre": {
+     "fecha": "2027-01-12",
+     "hora": "23:59",
+     "lugar": "https://contrataciondelestado.es",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "encaje": null,
+    "notas": "Datos del feed CODICE; pendiente de leer los pliegos."
+   }
+  },
+  {
    "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/21186881",
    "expediente": "8603_PL26_0020",
    "organo": "Transporte Sanitario de Navarra Bidean, S.L.",
@@ -2792,5 +2866,5 @@
   }
  ],
  "excluidas": [],
- "sobre_umbral": 30
+ "sobre_umbral": 32
 }

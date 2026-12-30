@@ -2,19 +2,19 @@
 
 ## Resumen ejecutivo
 
-El 2026-12-28 se publicaron **38 licitaciones** de desarrollo web, software o IA con presupuesto base de licitación inferior a 70.000 € sin IVA, por un total de 1.218.839,53 € sin IVA. Por origen: 25 de perfiles de PLACSP y 13 de plataformas autonómicas agregadas. El primer cierre es el 2026-12-28. De 38 candidatas, **38 están sin revisar** y se incluyen por defecto (ejecución automática: pueden contener falsos positivos), 0 excluidas con evidencia y 30 temáticas quedaron fuera por importe. Extracción pendiente en: 26-803, AYAL-2026000226, CMAYOR/2026/ARTES/2, SC/17/2026, P/0266/R/26/2, 2026/0079, CG-2027/2815/0008, PO26-0109, SC/11/2026, 18180/2026, 2273/2026.- SERVICIO  INFORMÁTICA., 2026000150/SERV/HAC, 2026/000951-PeA, 42469/2026, 174834T/2026, P/0248/Y/26/2, 13055/2026, MY26/53700/SE/122, MY26/ASIC/S/119, 5730/2026, CONSER-0346/2026, 002_26000172, 2026-0-90, CT010-26-009, PL-2026.005, 914967/26, 15-4-9.01-0031/2027, LIC 04-2026-Expte. 26-00016, 4521/2026, SER-26-0390-MIC, 11343/2026, 515/2026, 2026IKIS0002, 202617, 202701006GB, 14/2026/PA, 84/26, 8603_PL26_0020. Encaje con Impulsax: pendiente 38 (26-803, AYAL-2026000226, CMAYOR/2026/ARTES/2, SC/17/2026, P/0266/R/26/2, 2026/0079, CG-2027/2815/0008, PO26-0109, SC/11/2026, 18180/2026, 2273/2026.- SERVICIO  INFORMÁTICA., 2026000150/SERV/HAC, 2026/000951-PeA, 42469/2026, 174834T/2026, P/0248/Y/26/2, 13055/2026, MY26/53700/SE/122, MY26/ASIC/S/119, 5730/2026, CONSER-0346/2026, 002_26000172, 2026-0-90, CT010-26-009, PL-2026.005, 914967/26, 15-4-9.01-0031/2027, LIC 04-2026-Expte. 26-00016, 4521/2026, SER-26-0390-MIC, 11343/2026, 515/2026, 2026IKIS0002, 202617, 202701006GB, 14/2026/PA, 84/26, 8603_PL26_0020).
+El 2026-12-28 se publicaron **39 licitaciones** de desarrollo web, software o IA con presupuesto base de licitación inferior a 70.000 € sin IVA, por un total de 1.227.239,53 € sin IVA. Por origen: 26 de perfiles de PLACSP y 13 de plataformas autonómicas agregadas. El primer cierre es el 2026-12-28. De 39 candidatas, **39 están sin revisar** y se incluyen por defecto (ejecución automática: pueden contener falsos positivos), 0 excluidas con evidencia y 32 temáticas quedaron fuera por importe. Extracción pendiente en: 26-803, AYAL-2026000226, CMAYOR/2026/ARTES/2, SC/17/2026, P/0266/R/26/2, 2026/0079, CG-2027/2815/0008, PO26-0109, SC/11/2026, 18180/2026, 2273/2026.- SERVICIO  INFORMÁTICA., 2026000150/SERV/HAC, 2026/000951-PeA, 42469/2026, 174834T/2026, 13055/2026, 2026000084, P/0248/Y/26/2, MY26/53700/SE/122, MY26/ASIC/S/119, 5730/2026, CONSER-0346/2026, 002_26000172, 2026-0-90, CT010-26-009, PL-2026.005, 914967/26, 15-4-9.01-0031/2027, LIC 04-2026-Expte. 26-00016, 4521/2026, SER-26-0390-MIC, 11343/2026, 515/2026, 2026IKIS0002, 202617, 202701006GB, 14/2026/PA, 84/26, 8603_PL26_0020. Encaje con Impulsax: pendiente 39 (26-803, AYAL-2026000226, CMAYOR/2026/ARTES/2, SC/17/2026, P/0266/R/26/2, 2026/0079, CG-2027/2815/0008, PO26-0109, SC/11/2026, 18180/2026, 2273/2026.- SERVICIO  INFORMÁTICA., 2026000150/SERV/HAC, 2026/000951-PeA, 42469/2026, 174834T/2026, 13055/2026, 2026000084, P/0248/Y/26/2, MY26/53700/SE/122, MY26/ASIC/S/119, 5730/2026, CONSER-0346/2026, 002_26000172, 2026-0-90, CT010-26-009, PL-2026.005, 914967/26, 15-4-9.01-0031/2027, LIC 04-2026-Expte. 26-00016, 4521/2026, SER-26-0390-MIC, 11343/2026, 515/2026, 2026IKIS0002, 202617, 202701006GB, 14/2026/PA, 84/26, 8603_PL26_0020).
 
 ### Embudo
 
 | Paso | Nº |
 |---|---:|
-| Entradas descargadas (todas las versiones, ambos feeds) | 4170 |
-| Licitaciones únicas (deduplicado por id) | 4005 |
-| Publicadas ese día (primer DOC_CN en perfil) | 395 |
-| Casos límite de fecha (DOC_CN repetido o solo PIN) revisados | 179 |
-| Temática web/software/IA (CPV 72/48 o palabras clave) | 68 |
-| Con importe sin IVA < 70.000 € (candidatas revisadas) | 38 |
-| INCLUIDAS tras revisión manual con evidencia | 38 |
+| Entradas descargadas (todas las versiones, ambos feeds) | 7400 |
+| Licitaciones únicas (deduplicado por id) | 6934 |
+| Publicadas ese día (primer DOC_CN en perfil) | 399 |
+| Casos límite de fecha (DOC_CN repetido o solo PIN) revisados | 184 |
+| Temática web/software/IA (CPV 72/48 o palabras clave) | 71 |
+| Con importe sin IVA < 70.000 € (candidatas revisadas) | 39 |
+| INCLUIDAS tras revisión manual con evidencia | 39 |
 
 ### Tabla general
 
@@ -53,11 +53,12 @@ El 2026-12-28 se publicaron **38 licitaciones** de desarrollo web, software o IA
 | 31 | [5730/2026](https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=y%2FWflERYB%2BckJPJS%2BPS9vg%3D%3D) | Organismo Autónomo Gerencia Municipal de Urbanismo del Ayuntamiento de San Cristóbal de la Laguna | El objeto del presente contrato consiste en la prestación integral de control de acceso, permanencia y salida del person | 11.720,67 € | 12.541,11 € | 2027-01-13 14:25 | PLACSP | pendiente |
 | 32 | [2273/2026.- SERVICIO  INFORMÁTICA.](https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=ifGL3YxyfJIadbH3CysQuQ%3D%3D) | Ayuntamiento de Loriguilla | Servicio de asistencia técnica informática al Ayuntamiento de Loriguilla y centros dependientes. | 10.535,52 € | 12.747,98 € | 2027-01-12 19:00 | PLACSP | pendiente |
 | 33 | [AYAL-2026000226](https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=TKSCkiFmmzKIzo3LHNPGcQ%3D%3D) | Comisión Ejecutiva de la Gerencia Municipal de Urbanismo del Ayuntamiento de Almería | Contrato de suministro de material de oficina, material papel y material fungible de informática para la Gerencia Munici | 8.991,37 € | 10.879,57 € | 2027-01-05 23:59 | PLACSP | pendiente |
-| 34 | [8603_PL26_0020](https://hacienda.navarra.es/sicpportal/mtoAnunciosModalidad.aspx?cod=261209150709DE0FCE0F) | Transporte Sanitario de Navarra Bidean, S.L. | Servicio de desarrollo del sistema de información | 7.197,82 € | — | — | Autonómica | pendiente |
-| 35 | [174834T/2026](https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=vOZKEQcmq6KOUi78BmzhOQ%3D%3D) | Consejo de Administración de la Empresa Municipal de Aguas de Gijón SA | Renovación, durante doce meses, de la cobertura Bentley SELECT correspondiente a tres (3) licencias preexistentes de Ben | 6.800,00 € | 8.228,00 € | 2027-01-12 23:59 | PLACSP | pendiente |
-| 36 | [2026IKIS0002](https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso767594/es_doc/index.html) | Mancomunidad Urola Kosta-Presidencia | Licencia, formación y asistencia técnica para el uso de la herramienta de vigilancia tecnológica e inteligencia competit | 5.166,93 € | — | 2027-01-12 18:00 | Autonómica | pendiente |
-| 37 | [MY26/53700/SE/122](https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=R0f3ZgieO3CdkQsA7ROvsg%3D%3D) | Rectorado de la Universitat Politècnica de València | Contratación del servicio de mantenimiento, actualización y soporte técnico del software de gestión GSBASE y aplicacione | 4.850,00 € | 5.868,50 € | 2027-01-19 23:59 | PLACSP | pendiente |
-| 38 | [CONSER-0346/2026](https://contractaciopublica.cat/ca/detall-publicacio/846ed457-1a80-44e0-880d-43fefcb9bf57/300981812) | Ajuntament de Reus | Serveis professionals per a la redacció tècnica i la dinamització participada del Pla Estratègic de Participació de l’Aj | 4.750,00 € | — | 2027-01-18 23:59 | Autonómica | pendiente |
+| 34 | [2026000084](https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=ajjXZqEYl239pbnDwlaUlg%3D%3D) | Junta de Gobierno del Ayuntamiento de Dos Hermanas | Servicio de grabación audiovisual de las sesiones plenarias para videoactas. | 8.400,00 € | 10.164,00 € | 2027-01-12 23:59 | PLACSP | pendiente |
+| 35 | [8603_PL26_0020](https://hacienda.navarra.es/sicpportal/mtoAnunciosModalidad.aspx?cod=261209150709DE0FCE0F) | Transporte Sanitario de Navarra Bidean, S.L. | Servicio de desarrollo del sistema de información | 7.197,82 € | — | — | Autonómica | pendiente |
+| 36 | [174834T/2026](https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=vOZKEQcmq6KOUi78BmzhOQ%3D%3D) | Consejo de Administración de la Empresa Municipal de Aguas de Gijón SA | Renovación, durante doce meses, de la cobertura Bentley SELECT correspondiente a tres (3) licencias preexistentes de Ben | 6.800,00 € | 8.228,00 € | 2027-01-12 23:59 | PLACSP | pendiente |
+| 37 | [2026IKIS0002](https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso767594/es_doc/index.html) | Mancomunidad Urola Kosta-Presidencia | Licencia, formación y asistencia técnica para el uso de la herramienta de vigilancia tecnológica e inteligencia competit | 5.166,93 € | — | 2027-01-12 18:00 | Autonómica | pendiente |
+| 38 | [MY26/53700/SE/122](https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=R0f3ZgieO3CdkQsA7ROvsg%3D%3D) | Rectorado de la Universitat Politècnica de València | Contratación del servicio de mantenimiento, actualización y soporte técnico del software de gestión GSBASE y aplicacione | 4.850,00 € | 5.868,50 € | 2027-01-19 23:59 | PLACSP | pendiente |
+| 39 | [CONSER-0346/2026](https://contractaciopublica.cat/ca/detall-publicacio/846ed457-1a80-44e0-880d-43fefcb9bf57/300981812) | Ajuntament de Reus | Serveis professionals per a la redacció tècnica i la dinamització participada del Pla Estratègic de Participació de l’Aj | 4.750,00 € | — | 2027-01-18 23:59 | Autonómica | pendiente |
 
 ## 1. Contratación del suministro y servicios necesarios para la implantación piloto y validación de una solución integral de atención digital y gestión de turnos en los Centros Asistenciales de umivale Activa.
 
@@ -1537,7 +1538,52 @@ Contrato de suministro de material de oficina, material papel y material fungibl
 
 > Nota: Datos del feed CODICE; pendiente de leer los pliegos.
 
-## 34. Servicio de desarrollo del sistema de información
+## 34. Servicio de grabación audiovisual de las sesiones plenarias para videoactas.
+
+- **Expediente:** 2026000084
+- **Órgano de contratación:** Junta de Gobierno del Ayuntamiento de Dos Hermanas (Dos Hermanas > Ayuntamientos > Sevilla > Andalucía > ENTIDADES LOCALES > Sector Público)
+- **Enlace:** https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=ajjXZqEYl239pbnDwlaUlg%3D%3D
+- **CPV:** 72510000 · **Procedimiento:** Abierto simplificado · **Tipo:** Servicios
+- **Por qué entra:** Sin revisar (inclusión por defecto)
+- **Estado de la extracción:** pendiente de extracción
+
+### Qué piden
+
+Servicio de grabación audiovisual de las sesiones plenarias para videoactas.
+
+*Fuente: *
+
+### Cuánto pagan
+
+- Importe sin IVA: **8.400,00 €** · con IVA: **10.164,00 €** · valor estimado: 18.480,00 €
+- Duración: 2 años
+- Prórrogas: Se establece la posibilidad de realizar dos prórrogas de un año cada una, por lo que la duración máxima del contrato será de cuatro años.
+- Forma de pago: No consta en pliegos
+
+*Fuente: *
+
+### Baremo
+
+| Criterio | Puntos | Cómo se calcula | Tipo |
+|---|---:|---|---|
+| Proposición económica | 80 | Según feed (detalle pendiente de extracción del pliego) | automático |
+| Mejoras automáticas | 20 | Según feed (detalle pendiente de extracción del pliego) | automático |
+
+- **Fórmula del precio:** No consta en pliegos
+- **Ofertas anormalmente bajas:** No consta en pliegos
+
+*Fuente: *
+
+### Cierre
+
+- **Fecha y hora:** 2027-01-12 23:59
+- **Dónde se presenta:** https://contrataciondelestado.es
+
+*Fuente: *
+
+> Nota: Datos del feed CODICE; pendiente de leer los pliegos.
+
+## 35. Servicio de desarrollo del sistema de información
 
 - **Expediente:** 8603_PL26_0020
 - **Órgano de contratación:** Transporte Sanitario de Navarra Bidean, S.L. (TRANSPORTE SANITARIO DE NAVARRA BIDEAN SL)
@@ -1580,7 +1626,7 @@ Servicio de desarrollo del sistema de información
 
 > Nota: Datos del feed CODICE; pendiente de leer los pliegos.
 
-## 35. Renovación, durante doce meses, de la cobertura Bentley SELECT correspondiente a tres (3) licencias preexistentes de Bentley MicroStation de titularidad de EMASA, con actualizaciones, soporte técnico y acceso a los recursos de formación incluidos en el programa
+## 36. Renovación, durante doce meses, de la cobertura Bentley SELECT correspondiente a tres (3) licencias preexistentes de Bentley MicroStation de titularidad de EMASA, con actualizaciones, soporte técnico y acceso a los recursos de formación incluidos en el programa
 
 - **Expediente:** 174834T/2026
 - **Órgano de contratación:** Consejo de Administración de la Empresa Municipal de Aguas de Gijón SA (Empresa Municipal de Aguas de Gijón SA > Gijón > Asturias > SOCIEDADES, FUNDACIONES Y CONSORCIOS ENTIDADES LOCALES > OTRAS ENTIDADES DEL SECTOR PÚBLICO > Sector Público)
@@ -1624,7 +1670,7 @@ Renovación, durante doce meses, de la cobertura Bentley SELECT correspondiente 
 
 > Nota: Datos del feed CODICE; pendiente de leer los pliegos.
 
-## 36. Licencia, formación y asistencia técnica para el uso de la herramienta de vigilancia tecnológica e inteligencia competitiva de la Mancomunidad Urola Kosta
+## 37. Licencia, formación y asistencia técnica para el uso de la herramienta de vigilancia tecnológica e inteligencia competitiva de la Mancomunidad Urola Kosta
 
 - **Expediente:** 2026IKIS0002
 - **Órgano de contratación:** Mancomunidad Urola Kosta-Presidencia (Mancomunidad Urola Kosta > Mancomunidad Urola Kosta)
@@ -1667,7 +1713,7 @@ Licencia, formación y asistencia técnica para el uso de la herramienta de vigi
 
 > Nota: Datos del feed CODICE; pendiente de leer los pliegos.
 
-## 37. Contratación del servicio de mantenimiento, actualización y soporte técnico del software de gestión GSBASE y aplicaciones asociadas del Instituto de Tecnología Química (ITQ)
+## 38. Contratación del servicio de mantenimiento, actualización y soporte técnico del software de gestión GSBASE y aplicaciones asociadas del Instituto de Tecnología Química (ITQ)
 
 - **Expediente:** MY26/53700/SE/122
 - **Órgano de contratación:** Rectorado de la Universitat Politècnica de València (Universitat Politècnica de Valencia > Comunidad Valenciana > UNIVERSIDADES > OTRAS ENTIDADES DEL SECTOR PÚBLICO > Sector Público)
@@ -1712,7 +1758,7 @@ Duración máxima del periodo de cada prorroga: 1 año
 
 > Nota: Datos del feed CODICE; pendiente de leer los pliegos.
 
-## 38. Serveis professionals per a la redacció tècnica i la dinamització participada del Pla Estratègic de Participació de l’Ajuntament de Reus, incloent la sistematització dels resultats de la diagnosi prèvia, el disseny metodològic de la fase participada (presencial i digital), la dinamització de tallers i instruments participatius, el tractament i la síntesi de les aportacions ciutadanes, la redacció del document final amb eixos, objectius, línies d’actuació, accions concretes, responsables i indicadors.
+## 39. Serveis professionals per a la redacció tècnica i la dinamització participada del Pla Estratègic de Participació de l’Ajuntament de Reus, incloent la sistematització dels resultats de la diagnosi prèvia, el disseny metodològic de la fase participada (presencial i digital), la dinamització de tallers i instruments participatius, el tractament i la síntesi de les aportacions ciutadanes, la redacció del document final amb eixos, objectius, línies d’actuació, accions concretes, responsables i indicadors.
 
 - **Expediente:** CONSER-0346/2026
 - **Órgano de contratación:** Ajuntament de Reus (Entitats de l'administració local)
@@ -1778,8 +1824,8 @@ Serveis professionals per a la redacció tècnica i la dinamització participada
 **Cobertura**
 
 - *Contraste con el buscador web:* No se contrastó (no hay listado del buscador web guardado).
-- *Última actualización vista en el feed placsp:* 2026-12-28T20:03:00.665+01:00 (NO cubre el día completo: se reprocesará)
-- *Última actualización vista en el feed agregadas:* 2026-12-29T02:00:02.485+01:00
+- *Última actualización vista en el feed placsp:* 2026-12-29T20:06:01.636+01:00
+- *Última actualización vista en el feed agregadas:* 2026-12-30T02:00:10.317+01:00
 
 
 ## Descartadas tras revisión (temática o fecha)
@@ -1787,4 +1833,4 @@ Serveis professionals per a la redacció tècnica i la dinamització participada
 | Expediente | Título | Motivo |
 |---|---|---|
 
-Las 30 licitaciones temáticas de ese día con importe ≥ 70.000 € figuran en la hoja *Descartadas* del Excel.
+Las 32 licitaciones temáticas de ese día con importe ≥ 70.000 € figuran en la hoja *Descartadas* del Excel.
