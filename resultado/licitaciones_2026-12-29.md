@@ -2,17 +2,17 @@
 
 ## Resumen ejecutivo
 
-El 2026-12-29 se publicaron **31 licitaciones** de desarrollo web, software o IA con presupuesto base de licitación inferior a 70.000 € sin IVA, por un total de 2.092.931,58 € sin IVA. Por origen: 25 de perfiles de PLACSP y 6 de plataformas autonómicas agregadas. El primer cierre es el 2026-12-29. De 32 candidatas, **31 están sin revisar** y se incluyen por defecto (ejecución automática: pueden contener falsos positivos), 1 excluidas con evidencia y 68 temáticas quedaron fuera por importe. Extracción pendiente en: 2026SU00043, 2638/2026, 2515/2026, 887/2026, 2026/PA/062, NSP 81/2026, 210/2026, 49/2026, 2026/SVS/001295, 2050/2026, BCN-184/2026, 2026000421/AYTO/SERV/ABR_SMPL, 2026-01734, AYAL-2026000247, P9100004B-2026/000034-PCAB, 26-818, P/0255/Y/26/2, CC2026/345, 790/2026, 2026-01200, 2026-00495, 20702/2026, PcPG/2026/829954, 2026/3525, 2026-03 ICN2, 04101/2026/218-SU, 2026/0000000148, SU-19/22, 20261204, 2026/584 MANTENIMIENTO WEB, NK 09/26. Encaje con Impulsax: pendiente 31 (2026SU00043, 2638/2026, 2515/2026, 887/2026, 2026/PA/062, NSP 81/2026, 210/2026, 49/2026, 2026/SVS/001295, 2050/2026, BCN-184/2026, 2026000421/AYTO/SERV/ABR_SMPL, 2026-01734, AYAL-2026000247, P9100004B-2026/000034-PCAB, 26-818, P/0255/Y/26/2, CC2026/345, 790/2026, 2026-01200, 2026-00495, 20702/2026, PcPG/2026/829954, 2026/3525, 2026-03 ICN2, 04101/2026/218-SU, 2026/0000000148, SU-19/22, 20261204, 2026/584 MANTENIMIENTO WEB, NK 09/26).
+El 2026-12-29 se publicaron **31 licitaciones** de desarrollo web, software o IA con presupuesto base de licitación inferior a 70.000 € sin IVA, por un total de 2.092.931,58 € sin IVA. Por origen: 25 de perfiles de PLACSP y 6 de plataformas autonómicas agregadas. El primer cierre es el 2026-12-29. De 32 candidatas, **31 están sin revisar** y se incluyen por defecto (ejecución automática: pueden contener falsos positivos), 1 excluidas con evidencia y 71 temáticas quedaron fuera por importe. Extracción pendiente en: 2026SU00043, 2638/2026, 2515/2026, 887/2026, 2026/PA/062, NSP 81/2026, 210/2026, 49/2026, 2026/SVS/001295, 2050/2026, BCN-184/2026, 2026000421/AYTO/SERV/ABR_SMPL, 2026-01734, AYAL-2026000247, P9100004B-2026/000034-PCAB, 26-818, P/0255/Y/26/2, CC2026/345, 790/2026, 2026-01200, 2026-00495, 20702/2026, PcPG/2026/829954, 2026/3525, 2026-03 ICN2, 04101/2026/218-SU, 2026/0000000148, SU-19/22, 20261204, 2026/584 MANTENIMIENTO WEB, NK 09/26. Encaje con Impulsax: pendiente 31 (2026SU00043, 2638/2026, 2515/2026, 887/2026, 2026/PA/062, NSP 81/2026, 210/2026, 49/2026, 2026/SVS/001295, 2050/2026, BCN-184/2026, 2026000421/AYTO/SERV/ABR_SMPL, 2026-01734, AYAL-2026000247, P9100004B-2026/000034-PCAB, 26-818, P/0255/Y/26/2, CC2026/345, 790/2026, 2026-01200, 2026-00495, 20702/2026, PcPG/2026/829954, 2026/3525, 2026-03 ICN2, 04101/2026/218-SU, 2026/0000000148, SU-19/22, 20261204, 2026/584 MANTENIMIENTO WEB, NK 09/26).
 
 ### Embudo
 
 | Paso | Nº |
 |---|---:|
-| Entradas descargadas (todas las versiones, ambos feeds) | 6457 |
-| Licitaciones únicas (deduplicado por id) | 6202 |
-| Publicadas ese día (primer DOC_CN en perfil) | 543 |
-| Casos límite de fecha (DOC_CN repetido o solo PIN) revisados | 202 |
-| Temática web/software/IA (CPV 72/48 o palabras clave) | 100 |
+| Entradas descargadas (todas las versiones, ambos feeds) | 9517 |
+| Licitaciones únicas (deduplicado por id) | 8800 |
+| Publicadas ese día (primer DOC_CN en perfil) | 551 |
+| Casos límite de fecha (DOC_CN repetido o solo PIN) revisados | 209 |
+| Temática web/software/IA (CPV 72/48 o palabras clave) | 103 |
 | Con importe sin IVA < 70.000 € (candidatas revisadas) | 32 |
 | INCLUIDAS tras revisión manual con evidencia | 31 |
 
@@ -1138,7 +1138,7 @@ Suministro en régimen de arrendamiento con opción de compra / renovación y ma
 - **Expediente:** 887/2026
 - **Órgano de contratación:** Alcaldia del Ayuntamiento de Cijuela (Cijuela > Ayuntamientos > Granada > Andalucía > ENTIDADES LOCALES > Sector Público)
 - **Enlace:** https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=9hl3gZAistJVYjgxA4nMUw%3D%3D
-- **CPV:** 72300000, 72150000, 79140000, 72240000 · **Procedimiento:** Abierto simplificado · **Tipo:** Servicios
+- **CPV:** 72300000, 79140000, 72240000, 72150000 · **Procedimiento:** Abierto simplificado · **Tipo:** Servicios
 - **Por qué entra:** Sin revisar (inclusión por defecto)
 - **Estado de la extracción:** pendiente de extracción
 
@@ -1464,8 +1464,8 @@ Suministro de licencias microsoft m365, capacidad cloud y unified support enterp
 **Cobertura**
 
 - *Contraste con el buscador web:* No se contrastó (no hay listado del buscador web guardado).
-- *Última actualización vista en el feed placsp:* 2026-12-29T20:06:01.636+01:00 (NO cubre el día completo: se reprocesará)
-- *Última actualización vista en el feed agregadas:* 2026-12-30T02:00:10.317+01:00
+- *Última actualización vista en el feed placsp:* 2026-12-30T19:55:20.215+01:00
+- *Última actualización vista en el feed agregadas:* 2026-12-31T02:11:44.012+01:00
 
 
 ## Descartadas tras revisión (temática o fecha)
@@ -1474,4 +1474,4 @@ Suministro de licencias microsoft m365, capacidad cloud y unified support enterp
 |---|---|---|
 | [P4103400J-2026/000463-PCA](https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=emg7X5g3yjydkQsA7ROvsg%3D%3D) | Suministro, instalación, integración y puesta en servicio de las soluciones de territorio  | Total de 675.000 €. Único lote por debajo de 70 k€: el C (68.471,13 €), que es equipamiento de red, tótems y megafonía IP (hardware y telecomunicaciones). El lote de software (E, Plataforma Municipal de Gestión Urbana) cuesta 96.038,57 € y supera el umbral. |
 
-Las 68 licitaciones temáticas de ese día con importe ≥ 70.000 € figuran en la hoja *Descartadas* del Excel.
+Las 71 licitaciones temáticas de ese día con importe ≥ 70.000 € figuran en la hoja *Descartadas* del Excel.

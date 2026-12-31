@@ -3,11 +3,11 @@
  "embudo": [
   {
    "paso": "Entradas descargadas (todas las versiones, ambos feeds)",
-   "n": 7400
+   "n": 10460
   },
   {
    "paso": "Licitaciones únicas (deduplicado por id)",
-   "n": 6934
+   "n": 9507
   },
   {
    "paso": "Publicadas ese día (primer DOC_CN en perfil)",
@@ -50,8 +50,8 @@
   },
   "Cobertura": {
    "Contraste con el buscador web": "No se contrastó (no hay listado del buscador web guardado).",
-   "Última actualización vista en el feed placsp": "2026-12-29T20:06:01.636+01:00",
-   "Última actualización vista en el feed agregadas": "2026-12-30T02:00:10.317+01:00"
+   "Última actualización vista en el feed placsp": "2026-12-30T19:55:20.215+01:00",
+   "Última actualización vista en el feed agregadas": "2026-12-31T02:11:44.012+01:00"
   }
  },
  "cobertura": {},
@@ -2175,7 +2175,7 @@
    "importe_sin_iva": 13275.0,
    "importe_con_iva": 16062.75,
    "valor_estimado": 22125.0,
-   "cierre_fecha": "2027-01-14",
+   "cierre_fecha": "2027-01-18",
    "cierre_hora": "23:59:00",
    "clasificacion": "INCLUIDA",
    "motivo": "Sin revisar (inclusión por defecto)",
@@ -2216,7 +2216,7 @@
      "citas": []
     },
     "cierre": {
-     "fecha": "2027-01-14",
+     "fecha": "2027-01-18",
      "hora": "23:59",
      "lugar": "https://contrataciondelestado.es",
      "cruce_feed": null,

@@ -8,8 +8,8 @@ El 2026-12-28 se publicaron **39 licitaciones** de desarrollo web, software o IA
 
 | Paso | Nº |
 |---|---:|
-| Entradas descargadas (todas las versiones, ambos feeds) | 7400 |
-| Licitaciones únicas (deduplicado por id) | 6934 |
+| Entradas descargadas (todas las versiones, ambos feeds) | 10460 |
+| Licitaciones únicas (deduplicado por id) | 9507 |
 | Publicadas ese día (primer DOC_CN en perfil) | 399 |
 | Casos límite de fecha (DOC_CN repetido o solo PIN) revisados | 184 |
 | Temática web/software/IA (CPV 72/48 o palabras clave) | 71 |
@@ -49,7 +49,7 @@ El 2026-12-28 se publicaron **39 licitaciones** de desarrollo web, software o IA
 | 27 | [4521/2026](https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=%2BUdJ0LgDLtWKeVWTb9Scog%3D%3D) | Alcaldía del Ayuntamiento de Alcaudete | Gestión de la plataforma municipal de impartición de cursos on line. | 14.000,00 € | 14.000,00 € | 2027-01-14 14:00 | PLACSP | pendiente |
 | 28 | [PL-2026.005](https://contractaciopublica.cat/ca/detall-publicacio/3c476216-e82a-43ea-898e-b2131f655a83/300983094) | Fundació Institució dels Centres de Recerca de Catalunya (Fundació I-CERCA) | L’objecte del contracte és la contractació dels serveis d’auditoria financera dels Comptes Anuals i Liquidació Pressupos | 13.545,00 € | — | 2027-01-12 23:59 | Autonómica | pendiente |
 | 29 | [CMAYOR/2026/ARTES/2](https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=ojn3bksb%2FgrCfVQHDepjGQ%3D%3D) | Vicepresidencia 2ª de la Junta Rectora del Consorcio de Gestión del Centro de Artesanía de la Comunitat Valenciana | Servicio de mantenimiento, soporte técnico-operativo y asistencia continuada para el cumplimiento en materia de protecci | 13.500,00 € | 16.335,00 € | 2027-01-14 23:59 | PLACSP | pendiente |
-| 30 | [2026000150/SERV/HAC](https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=vzimjID8yKpVkTabT%2FRM8A%3D%3D) | Concejalía Delegada de Modernización Administrativa y Digitalización del Ayuntamiento de Burgos | Servicio de mantenimiento de la aplicación de control de presencia Evalos 8 (Primion-Digitek) | 13.275,00 € | 16.062,75 € | 2027-01-14 23:59 | PLACSP | pendiente |
+| 30 | [2026000150/SERV/HAC](https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=vzimjID8yKpVkTabT%2FRM8A%3D%3D) | Concejalía Delegada de Modernización Administrativa y Digitalización del Ayuntamiento de Burgos | Servicio de mantenimiento de la aplicación de control de presencia Evalos 8 (Primion-Digitek) | 13.275,00 € | 16.062,75 € | 2027-01-18 23:59 | PLACSP | pendiente |
 | 31 | [5730/2026](https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=y%2FWflERYB%2BckJPJS%2BPS9vg%3D%3D) | Organismo Autónomo Gerencia Municipal de Urbanismo del Ayuntamiento de San Cristóbal de la Laguna | El objeto del presente contrato consiste en la prestación integral de control de acceso, permanencia y salida del person | 11.720,67 € | 12.541,11 € | 2027-01-13 14:25 | PLACSP | pendiente |
 | 32 | [2273/2026.- SERVICIO  INFORMÁTICA.](https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=ifGL3YxyfJIadbH3CysQuQ%3D%3D) | Ayuntamiento de Loriguilla | Servicio de asistencia técnica informática al Ayuntamiento de Loriguilla y centros dependientes. | 10.535,52 € | 12.747,98 € | 2027-01-12 19:00 | PLACSP | pendiente |
 | 33 | [AYAL-2026000226](https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=TKSCkiFmmzKIzo3LHNPGcQ%3D%3D) | Comisión Ejecutiva de la Gerencia Municipal de Urbanismo del Ayuntamiento de Almería | Contrato de suministro de material de oficina, material papel y material fungible de informática para la Gerencia Munici | 8.991,37 € | 10.879,57 € | 2027-01-05 23:59 | PLACSP | pendiente |
@@ -1393,7 +1393,7 @@ Servicio de mantenimiento de la aplicación de control de presencia Evalos 8 (Pr
 
 ### Cierre
 
-- **Fecha y hora:** 2027-01-14 23:59
+- **Fecha y hora:** 2027-01-18 23:59
 - **Dónde se presenta:** https://contrataciondelestado.es
 
 *Fuente: *
@@ -1824,8 +1824,8 @@ Serveis professionals per a la redacció tècnica i la dinamització participada
 **Cobertura**
 
 - *Contraste con el buscador web:* No se contrastó (no hay listado del buscador web guardado).
-- *Última actualización vista en el feed placsp:* 2026-12-29T20:06:01.636+01:00
-- *Última actualización vista en el feed agregadas:* 2026-12-30T02:00:10.317+01:00
+- *Última actualización vista en el feed placsp:* 2026-12-30T19:55:20.215+01:00
+- *Última actualización vista en el feed agregadas:* 2026-12-31T02:11:44.012+01:00
 
 
 ## Descartadas tras revisión (temática o fecha)
