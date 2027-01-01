@@ -1,0 +1,325 @@
+{
+ "fecha": "2026-12-31",
+ "embudo": [
+  {
+   "paso": "Entradas descargadas (todas las versiones, ambos feeds)",
+   "n": 4450
+  },
+  {
+   "paso": "Licitaciones únicas (deduplicado por id)",
+   "n": 4297
+  },
+  {
+   "paso": "Publicadas ese día (primer DOC_CN en perfil)",
+   "n": 181
+  },
+  {
+   "paso": "Casos límite de fecha (DOC_CN repetido o solo PIN) revisados",
+   "n": 67
+  },
+  {
+   "paso": "Temática web/software/IA (CPV 72/48 o palabras clave)",
+   "n": 43
+  },
+  {
+   "paso": "Con importe sin IVA < 70.000 € (candidatas revisadas)",
+   "n": 4
+  },
+  {
+   "paso": "INCLUIDAS tras revisión manual con evidencia",
+   "n": 4
+  }
+ ],
+ "resumen": "El 2026-12-31 se publicaron **4 licitaciones** de desarrollo web, software o IA con presupuesto base de licitación inferior a 70.000 € sin IVA, por un total de 1.049.035,12 € sin IVA. Por origen: 4 de perfiles de PLACSP y 0 de plataformas autonómicas agregadas. El primer cierre es el 2027-01-11. De 4 candidatas, **4 están sin revisar** y se incluyen por defecto (ejecución automática: pueden contener falsos positivos), 0 excluidas con evidencia y 39 temáticas quedaron fuera por importe. Extracción pendiente en: S-05252-2026, S-05429-2026, TVAA-2026-00296, 2027_002. Encaje con Impulsax: pendiente 4 (S-05252-2026, S-05429-2026, TVAA-2026-00296, 2027_002).",
+ "metodologia": {
+  "Fuentes": {
+   "Feed PLACSP (perfiles)": "Sindicación 643, licitacionesPerfilesContratanteCompleto3: ZIP mensual (y siguiente, parcial) + feed vivo como respaldo. Cabecera Accept: application/atom+xml y User-Agent de navegador (sin ello el WAF devuelve 'Request Rejected').",
+   "Feed plataformas autonómicas": "Sindicación 1044, PlataformasAgregadasSinMenores (Cataluña, Euskadi, Madrid, Andalucía, Galicia, Navarra, La Rioja…).",
+   "Contratos menores": "No se mezclan: la sindicación 1143 queda fuera y en 643/1044 se descarta el procedimiento 6.",
+   "TED/DOUE": "No aplica: por debajo de 70.000 € no hay obligación de publicar en el DOUE (los umbrales armonizados son muy superiores), salvo que el valor estimado con prórrogas supere el umbral (caso de 006_26001719, que por eso se anuncia también en el DOUE). Todo contrato del sector público español sale en PLACSP o en su plataforma autonómica, agregada en 1044.",
+   "Caché": "data/raw/ (ZIPs y páginas .atom). Descargas secuenciales con pausa; no se repite lo ya descargado."
+  },
+  "Reglas": {
+   "Fecha de publicación": "Primer DOC_CN del medio 'Perfil del contratante' (si no hay, el primer DOC_CN). Un DOC_CN repetido ese día (las autonómicas lo reemiten al actualizar) no cuenta como publicación nueva; esos casos límite se revisaron uno a uno.",
+   "Deduplicación": "Por <id> de entrada, con la versión de <updated> más reciente (se conserva también la primera).",
+   "Temática": "CPV 72* o 48*, o palabras clave en título, descripción y lotes (castellano, catalán, gallego y euskera). Después, revisión manual de cada candidata con evidencia: config/decisiones.json.",
+   "Importe": "Presupuesto base de licitación sin IVA < 70.000 €. Si otro criterio (con IVA o valor estimado) cambiaría el resultado, se indica en la columna de notas.",
+   "Clasificación": "Solo INCLUIDA o EXCLUIDA. Ante duda razonable, se incluye.",
+   "Extracción": "Texto de los PDF con PyMuPDF y marcas de página. Los 4 bloques se validan con pydantic (src/extract_pliegos.py) según prompts/extraccion_pliego.md. Sin dato: 'No consta en pliegos'.",
+   "Cruces": "Baremo frente a AwardingCriteria y cierre frente a TenderSubmissionDeadlinePeriod del feed, anotados en cada licitación."
+  },
+  "Cobertura": {
+   "Contraste con el buscador web": "No se contrastó (no hay listado del buscador web guardado).",
+   "Última actualización vista en el feed placsp": "2026-12-31T19:53:49.819+01:00 (NO cubre el día completo: se reprocesará)",
+   "Última actualización vista en el feed agregadas": "2027-01-01T01:00:14.264+01:00"
+  }
+ },
+ "cobertura": {},
+ "incluidas": [
+  {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21233014",
+   "expediente": "2027_002",
+   "organo": "Rectorado de la Universidad Miguel Hernández de Elche",
+   "titulo": "Suministro de una unidad dinámica molecular e interactómica celular basada en microscopia FLIM-FCS/FCLS/FCCS/FRET  para la Universidad Miguel Hernández de Elche (Proyecto EQC2025-009332-P) financiada por MICIU/AEI/10.13039/501100011033 y por FEDER, UE.",
+   "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=OxVOtojWX2sl5NjlNci%2BtA%3D%3D",
+   "cpv": [
+    "38510000",
+    "38000000"
+   ],
+   "procedimiento": "Abierto",
+   "tipo_contrato": "Suministros",
+   "fuente": "placsp",
+   "provincia": "Alicante/Alacant",
+   "importe_sin_iva": 955000.0,
+   "importe_con_iva": 1155550.0,
+   "valor_estimado": 955000.0,
+   "cierre_fecha": null,
+   "cierre_hora": null,
+   "clasificacion": "INCLUIDA",
+   "motivo": "Sin revisar (inclusión por defecto)",
+   "evidencia": "",
+   "criterio_cambia": [],
+   "extraccion": {
+    "expediente": "2027_002",
+    "estado_extraccion": "pendiente de extracción",
+    "que_piden": {
+     "resumen": "Suministro de una unidad dinámica molecular e interactómica celular basada en microscopia FLIM-FCS/FCLS/FCCS/FRET  para la Universidad Miguel Hernández de Elche (Proyecto EQC2025-009332-P) financiada por MICIU/AEI/10.13039/501100011033 y por FEDER, UE.",
+     "citas": []
+    },
+    "cuanto_pagan": {
+     "importe_sin_iva": 955000.0,
+     "importe_con_iva": 1155550.0,
+     "valor_estimado": 955000.0,
+     "duracion": "No consta en pliegos",
+     "prorrogas": "No consta en pliegos",
+     "forma_pago": "No consta en pliegos",
+     "lotes": null,
+     "discrepancias_feed": null,
+     "citas": []
+    },
+    "baremo": {
+     "criterios": [],
+     "formula_precio": "No consta en pliegos",
+     "variables_formula": null,
+     "anormalidad": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "cierre": {
+     "fecha": null,
+     "hora": null,
+     "lugar": "https://contrataciondelestado.es",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "encaje": null,
+    "notas": "Datos del feed CODICE; pendiente de leer los pliegos."
+   }
+  },
+  {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21241470",
+   "expediente": "S-05252-2026",
+   "organo": "Compras de la Corporación de Radio y Televisión Española S.A.",
+   "titulo": "Sistema de transmisión de streaming de video para RNE",
+   "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=a0kH6lQ1QJJWhbmkna2nXQ%3D%3D",
+   "cpv": [
+    "72268000",
+    "48517000",
+    "50324100"
+   ],
+   "procedimiento": "Abierto simplificado",
+   "tipo_contrato": "Servicios",
+   "fuente": "placsp",
+   "provincia": "Madrid",
+   "importe_sin_iva": 48850.0,
+   "importe_con_iva": 59108.5,
+   "valor_estimado": 48850.0,
+   "cierre_fecha": "2027-01-18",
+   "cierre_hora": "14:00:00",
+   "clasificacion": "INCLUIDA",
+   "motivo": "Sin revisar (inclusión por defecto)",
+   "evidencia": "",
+   "criterio_cambia": [],
+   "extraccion": {
+    "expediente": "S-05252-2026",
+    "estado_extraccion": "pendiente de extracción",
+    "que_piden": {
+     "resumen": "Sistema de transmisión de streaming de video para RNE",
+     "citas": []
+    },
+    "cuanto_pagan": {
+     "importe_sin_iva": 48850.0,
+     "importe_con_iva": 59108.5,
+     "valor_estimado": 48850.0,
+     "duracion": "720 días",
+     "prorrogas": "No consta en pliegos",
+     "forma_pago": "No consta en pliegos",
+     "lotes": null,
+     "discrepancias_feed": null,
+     "citas": []
+    },
+    "baremo": {
+     "criterios": [
+      {
+       "criterio": "Precio",
+       "puntos": 100.0,
+       "como_se_calcula": "Según feed (detalle pendiente de extracción del pliego)",
+       "tipo": "automático",
+       "cita": null
+      }
+     ],
+     "formula_precio": "No consta en pliegos",
+     "variables_formula": null,
+     "anormalidad": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "cierre": {
+     "fecha": "2027-01-18",
+     "hora": "14:00",
+     "lugar": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "encaje": null,
+    "notas": "Datos del feed CODICE; pendiente de leer los pliegos."
+   }
+  },
+  {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21241410",
+   "expediente": "TVAA-2026-00296",
+   "organo": "Televisión Autonómica de Aragón, S.A.U.",
+   "titulo": "Servicio de soporte y mantenimiento del sistema Brainstorm",
+   "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=2yjwj3BIydDN3k3tjedSGw%3D%3D",
+   "cpv": [
+    "72267000"
+   ],
+   "procedimiento": "Abierto simplificado",
+   "tipo_contrato": "Servicios",
+   "fuente": "placsp",
+   "provincia": "Zaragoza",
+   "importe_sin_iva": 38000.0,
+   "importe_con_iva": 45980.0,
+   "valor_estimado": 57000.0,
+   "cierre_fecha": "2027-01-11",
+   "cierre_hora": "23:59:00",
+   "clasificacion": "INCLUIDA",
+   "motivo": "Sin revisar (inclusión por defecto)",
+   "evidencia": "",
+   "criterio_cambia": [],
+   "extraccion": {
+    "expediente": "TVAA-2026-00296",
+    "estado_extraccion": "pendiente de extracción",
+    "que_piden": {
+     "resumen": "Servicio de soporte y mantenimiento del sistema Brainstorm",
+     "citas": []
+    },
+    "cuanto_pagan": {
+     "importe_sin_iva": 38000.0,
+     "importe_con_iva": 45980.0,
+     "valor_estimado": 57000.0,
+     "duracion": "2 años",
+     "prorrogas": "No consta en pliegos",
+     "forma_pago": "No consta en pliegos",
+     "lotes": null,
+     "discrepancias_feed": null,
+     "citas": []
+    },
+    "baremo": {
+     "criterios": [
+      {
+       "criterio": "Precio",
+       "puntos": 100.0,
+       "como_se_calcula": "Según feed (detalle pendiente de extracción del pliego)",
+       "tipo": "automático",
+       "cita": null
+      }
+     ],
+     "formula_precio": "No consta en pliegos",
+     "variables_formula": null,
+     "anormalidad": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "cierre": {
+     "fecha": "2027-01-11",
+     "hora": "23:59",
+     "lugar": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "encaje": null,
+    "notas": "Datos del feed CODICE; pendiente de leer los pliegos."
+   }
+  },
+  {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21241484",
+   "expediente": "S-05429-2026",
+   "organo": "Compras de la Corporación de Radio y Televisión Española S.A.",
+   "titulo": "Soporte y mantenimiento de Dante Domain Manager",
+   "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=3pbJuCiu4n0mMOlAXxDEjw%3D%3D",
+   "cpv": [
+    "72267100"
+   ],
+   "procedimiento": "Abierto simplificado",
+   "tipo_contrato": "Servicios",
+   "fuente": "placsp",
+   "provincia": "Madrid",
+   "importe_sin_iva": 7185.12,
+   "importe_con_iva": 8694.0,
+   "valor_estimado": 7185.12,
+   "cierre_fecha": "2027-01-18",
+   "cierre_hora": "14:00:00",
+   "clasificacion": "INCLUIDA",
+   "motivo": "Sin revisar (inclusión por defecto)",
+   "evidencia": "",
+   "criterio_cambia": [],
+   "extraccion": {
+    "expediente": "S-05429-2026",
+    "estado_extraccion": "pendiente de extracción",
+    "que_piden": {
+     "resumen": "Soporte y mantenimiento de Dante Domain Manager",
+     "citas": []
+    },
+    "cuanto_pagan": {
+     "importe_sin_iva": 7185.12,
+     "importe_con_iva": 8694.0,
+     "valor_estimado": 7185.12,
+     "duracion": "1440 días",
+     "prorrogas": "No consta en pliegos",
+     "forma_pago": "No consta en pliegos",
+     "lotes": null,
+     "discrepancias_feed": null,
+     "citas": []
+    },
+    "baremo": {
+     "criterios": [
+      {
+       "criterio": "Precio",
+       "puntos": 100.0,
+       "como_se_calcula": "Según feed (detalle pendiente de extracción del pliego)",
+       "tipo": "automático",
+       "cita": null
+      }
+     ],
+     "formula_precio": "No consta en pliegos",
+     "variables_formula": null,
+     "anormalidad": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "cierre": {
+     "fecha": "2027-01-18",
+     "hora": "14:00",
+     "lugar": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "encaje": null,
+    "notas": "Datos del feed CODICE; pendiente de leer los pliegos."
+   }
+  }
+ ],
+ "excluidas": [],
+ "sobre_umbral": 39
+}

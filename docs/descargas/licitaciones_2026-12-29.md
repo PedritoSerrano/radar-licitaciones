@@ -8,10 +8,10 @@ El 2026-12-29 se publicaron **31 licitaciones** de desarrollo web, software o IA
 
 | Paso | Nº |
 |---|---:|
-| Entradas descargadas (todas las versiones, ambos feeds) | 9517 |
-| Licitaciones únicas (deduplicado por id) | 8800 |
+| Entradas descargadas (todas las versiones, ambos feeds) | 10242 |
+| Licitaciones únicas (deduplicado por id) | 9364 |
 | Publicadas ese día (primer DOC_CN en perfil) | 551 |
-| Casos límite de fecha (DOC_CN repetido o solo PIN) revisados | 209 |
+| Casos límite de fecha (DOC_CN repetido o solo PIN) revisados | 210 |
 | Temática web/software/IA (CPV 72/48 o palabras clave) | 103 |
 | Con importe sin IVA < 70.000 € (candidatas revisadas) | 32 |
 | INCLUIDAS tras revisión manual con evidencia | 31 |
@@ -1464,8 +1464,8 @@ Suministro de licencias microsoft m365, capacidad cloud y unified support enterp
 **Cobertura**
 
 - *Contraste con el buscador web:* No se contrastó (no hay listado del buscador web guardado).
-- *Última actualización vista en el feed placsp:* 2026-12-30T19:55:20.215+01:00
-- *Última actualización vista en el feed agregadas:* 2026-12-31T02:11:44.012+01:00
+- *Última actualización vista en el feed placsp:* 2026-12-31T19:53:49.819+01:00
+- *Última actualización vista en el feed agregadas:* 2027-01-01T01:00:14.264+01:00
 
 
 ## Descartadas tras revisión (temática o fecha)

@@ -3,34 +3,34 @@
  "embudo": [
   {
    "paso": "Entradas descargadas (todas las versiones, ambos feeds)",
-   "n": 7172
+   "n": 7897
   },
   {
    "paso": "Licitaciones únicas (deduplicado por id)",
-   "n": 6738
+   "n": 7332
   },
   {
    "paso": "Publicadas ese día (primer DOC_CN en perfil)",
-   "n": 546
+   "n": 555
   },
   {
    "paso": "Casos límite de fecha (DOC_CN repetido o solo PIN) revisados",
-   "n": 149
+   "n": 151
   },
   {
    "paso": "Temática web/software/IA (CPV 72/48 o palabras clave)",
-   "n": 73
+   "n": 74
   },
   {
    "paso": "Con importe sin IVA < 70.000 € (candidatas revisadas)",
-   "n": 30
+   "n": 31
   },
   {
    "paso": "INCLUIDAS tras revisión manual con evidencia",
-   "n": 30
+   "n": 31
   }
  ],
- "resumen": "El 2026-12-30 se publicaron **30 licitaciones** de desarrollo web, software o IA con presupuesto base de licitación inferior a 70.000 € sin IVA, por un total de 2.050.160,99 € sin IVA. Por origen: 20 de perfiles de PLACSP y 10 de plataformas autonómicas agregadas. El primer cierre es el 2027-01-13. De 30 candidatas, **30 están sin revisar** y se incluyen por defecto (ejecución automática: pueden contener falsos positivos), 0 excluidas con evidencia y 43 temáticas quedaron fuera por importe. Extracción pendiente en: 1366/2026, CCV/2026/00922, PSS/2026/0000155168, PN20261009 PROG1, 2554/2026, 2026/000918-PeAB, 26-766, CSERV 16/2026, PSU/2026/0000133375, 2026/040108-66, 25350/2026, 32/2025/P15003, 75P/26, 7204/2026, 1869/2026, SUMIN/ABR/2026000148, PcPG/2026/829983, 8004330008-2026-0011032, 12000821, B086-2026-00014, KON_IOS_0006_2026, LIC-2026-102, 2026T0120001, 004A/DGPA/2026, Exp. 31-2026, 2026.49, 54/2026, 2027_002, 2026000150/SERV/HAC, 002612/2026. Encaje con Impulsax: pendiente 30 (1366/2026, CCV/2026/00922, PSS/2026/0000155168, PN20261009 PROG1, 2554/2026, 2026/000918-PeAB, 26-766, CSERV 16/2026, PSU/2026/0000133375, 2026/040108-66, 25350/2026, 32/2025/P15003, 75P/26, 7204/2026, 1869/2026, SUMIN/ABR/2026000148, PcPG/2026/829983, 8004330008-2026-0011032, 12000821, B086-2026-00014, KON_IOS_0006_2026, LIC-2026-102, 2026T0120001, 004A/DGPA/2026, Exp. 31-2026, 2026.49, 54/2026, 2027_002, 2026000150/SERV/HAC, 002612/2026).",
+ "resumen": "El 2026-12-30 se publicaron **31 licitaciones** de desarrollo web, software o IA con presupuesto base de licitación inferior a 70.000 € sin IVA, por un total de 2.092.086,99 € sin IVA. Por origen: 21 de perfiles de PLACSP y 10 de plataformas autonómicas agregadas. El primer cierre es el 2027-01-13. De 31 candidatas, **31 están sin revisar** y se incluyen por defecto (ejecución automática: pueden contener falsos positivos), 0 excluidas con evidencia y 43 temáticas quedaron fuera por importe. Extracción pendiente en: 1366/2026, CCV/2026/00922, PSS/2026/0000155168, PN20261009 PROG1, 2554/2026, 2026/000918-PeAB, 26-766, CSERV 16/2026, PSU/2026/0000133375, 2026/040108-66, 25350/2026, 32/2025/P15003, 75P/26, 7204/2026, 1869/2026, SUMIN/ABR/2026000148, 2026Cd800428, PcPG/2026/829983, 8004330008-2026-0011032, 12000821, B086-2026-00014, KON_IOS_0006_2026, LIC-2026-102, 2026T0120001, 004A/DGPA/2026, Exp. 31-2026, 2026.49, 54/2026, 2027_002, 2026000150/SERV/HAC, 002612/2026. Encaje con Impulsax: pendiente 31 (1366/2026, CCV/2026/00922, PSS/2026/0000155168, PN20261009 PROG1, 2554/2026, 2026/000918-PeAB, 26-766, CSERV 16/2026, PSU/2026/0000133375, 2026/040108-66, 25350/2026, 32/2025/P15003, 75P/26, 7204/2026, 1869/2026, SUMIN/ABR/2026000148, 2026Cd800428, PcPG/2026/829983, 8004330008-2026-0011032, 12000821, B086-2026-00014, KON_IOS_0006_2026, LIC-2026-102, 2026T0120001, 004A/DGPA/2026, Exp. 31-2026, 2026.49, 54/2026, 2027_002, 2026000150/SERV/HAC, 002612/2026).",
  "metodologia": {
   "Fuentes": {
    "Feed PLACSP (perfiles)": "Sindicación 643, licitacionesPerfilesContratanteCompleto3: ZIP mensual (y siguiente, parcial) + feed vivo como respaldo. Cabecera Accept: application/atom+xml y User-Agent de navegador (sin ello el WAF devuelve 'Request Rejected').",
@@ -50,8 +50,8 @@
   },
   "Cobertura": {
    "Contraste con el buscador web": "No se contrastó (no hay listado del buscador web guardado).",
-   "Última actualización vista en el feed placsp": "2026-12-30T19:55:20.215+01:00 (NO cubre el día completo: se reprocesará)",
-   "Última actualización vista en el feed agregadas": "2026-12-31T02:11:44.012+01:00"
+   "Última actualización vista en el feed placsp": "2026-12-31T19:53:49.819+01:00",
+   "Última actualización vista en el feed agregadas": "2027-01-01T01:00:14.264+01:00"
   }
  },
  "cobertura": {},
@@ -273,14 +273,14 @@
    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Qd0VV%2F7BxzvyoM4us5k4vw%3D%3D",
    "cpv": [
     "48100000",
-    "48500000",
     "48700000",
-    "48900000",
     "48300000",
-    "48800000",
     "48600000",
     "48400000",
-    "48200000"
+    "48900000",
+    "48200000",
+    "48500000",
+    "48800000"
    ],
    "procedimiento": "Abierto",
    "tipo_contrato": "Suministros",
@@ -864,6 +864,82 @@
       {
        "criterio": "RECURSOS PERSONALES Y MATERIALES",
        "puntos": 15.0,
+       "como_se_calcula": "Según feed (detalle pendiente de extracción del pliego)",
+       "tipo": "automático",
+       "cita": null
+      }
+     ],
+     "formula_precio": "No consta en pliegos",
+     "variables_formula": null,
+     "anormalidad": "No consta en pliegos",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "cierre": {
+     "fecha": "2027-01-14",
+     "hora": "23:59",
+     "lugar": "https://contrataciondelestado.es",
+     "cruce_feed": null,
+     "citas": []
+    },
+    "encaje": null,
+    "notas": "Datos del feed CODICE; pendiente de leer los pliegos."
+   }
+  },
+  {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21241558",
+   "expediente": "2026Cd800428",
+   "organo": "Consejo de Seguridad Nuclear",
+   "titulo": "Servicio de monitorización, administración y mantenimiento de ciertas aplicaciones de la Sala de Emergencias del Consejo de Seguridad Nuclear y de su Sala de Emergencias de respaldo, así como de su infraestructura física y lógica",
+   "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Jrl0oUZMpvHpxJFXpLZ%2B2A%3D%3D",
+   "cpv": [
+    "72514300"
+   ],
+   "procedimiento": "Abierto simplificado",
+   "tipo_contrato": "Servicios",
+   "fuente": "placsp",
+   "provincia": "Madrid",
+   "importe_sin_iva": 41926.0,
+   "importe_con_iva": 50730.46,
+   "valor_estimado": 83852.0,
+   "cierre_fecha": "2027-01-14",
+   "cierre_hora": "23:59:00",
+   "clasificacion": "INCLUIDA",
+   "motivo": "Sin revisar (inclusión por defecto)",
+   "evidencia": "",
+   "criterio_cambia": [
+    "valor_estimado"
+   ],
+   "extraccion": {
+    "expediente": "2026Cd800428",
+    "estado_extraccion": "pendiente de extracción",
+    "que_piden": {
+     "resumen": "Servicio de monitorización, administración y mantenimiento de ciertas aplicaciones de la Sala de Emergencias del Consejo de Seguridad Nuclear y de su Sala de Emergencias de respaldo, así como de su infraestructura física y lógica",
+     "citas": []
+    },
+    "cuanto_pagan": {
+     "importe_sin_iva": 41926.0,
+     "importe_con_iva": 50730.46,
+     "valor_estimado": 83852.0,
+     "duracion": "1 años",
+     "prorrogas": "No consta en pliegos",
+     "forma_pago": "No consta en pliegos",
+     "lotes": null,
+     "discrepancias_feed": null,
+     "citas": []
+    },
+    "baremo": {
+     "criterios": [
+      {
+       "criterio": "Memoria técnica",
+       "puntos": 25.0,
+       "como_se_calcula": "Según feed (detalle pendiente de extracción del pliego)",
+       "tipo": "juicio de valor",
+       "cita": null
+      },
+      {
+       "criterio": "Oferta económica",
+       "puntos": 75.0,
        "como_se_calcula": "Según feed (detalle pendiente de extracción del pliego)",
        "tipo": "automático",
        "cita": null
